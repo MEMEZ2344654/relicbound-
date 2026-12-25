@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "relicbound:item/runesteel_chestplate",
-    "layer1": "relicbound:item/runesteel_chestplate_main",
-    "layer2": "relicbound:item/runesteel_chestplate_accent"
-  }
-}

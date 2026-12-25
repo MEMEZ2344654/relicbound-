@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "relicbound:item/tidewarden_chestplate",
-    "layer1": "relicbound:item/tidewarden_chestplate_main",
-    "layer2": "relicbound:item/tidewarden_chestplate_accent"
-  }
-}

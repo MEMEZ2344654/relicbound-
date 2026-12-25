@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "relicbound:item/stormcaller_helmet",
-    "layer1": "relicbound:item/stormcaller_helmet_main",
-    "layer2": "relicbound:item/stormcaller_helmet_accent"
-  }
-}
