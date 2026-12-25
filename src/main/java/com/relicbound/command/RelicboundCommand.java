@@ -1,0 +1,56 @@
+package com.relicbound.command;
+
+import com.mojang.brigadier.Command;
+import com.mojang.brigadier.CommandDispatcher;
+import com.mojang.brigadier.builder.LiteralArgumentBuilder;
+import com.mojang.brigadier.exceptions.CommandSyntaxException;
+import com.mojang.brigadier.exceptions.SimpleCommandExceptionType;
+import com.relicbound.Relicbound;
+import com.relicbound.block.ModBlocks;
+import com.relicbound.item.ModItems;
+import com.relicbound.loot.GearRoller;
+import com.relicbound.rarity.Rarity;
+import com.relicbound.util.ModVersion;
+import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.Commands;
+import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.item.ItemStack;
+
+/** The {@code /relicbound} command. Later systems add their own subcommands here. */
+public final class RelicboundCommand {
+    private static final SimpleCommandExceptionType NOT_GEAR =
+        new SimpleCommandExceptionType(Component.translatable("commands.relicbound.rarity.not_gear"));
+
+    private RelicboundCommand() {
+    }
+
+    public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
+        LiteralArgumentBuilder<CommandSourceStack> rarityCommand = Commands.literal("rarity")
+            .requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS));
+        for (Rarity rarity : Rarity.values()) {
+            rarityCommand.then(Commands.literal(rarity.getSerializedName()).executes(context -> setRarity(context.getSource(), rarity)));
+        }
+        dispatcher.register(Commands.literal(Relicbound.MOD_ID)
+            .then(Commands.literal("info").executes(context -> showInfo(context.getSource())))
+            .then(rarityCommand));
+    }
+
+    private static int showInfo(CommandSourceStack source) {
+        source.sendSuccess(() -> Component.translatable(
+            "commands.relicbound.info", ModVersion.get(), ModBlocks.count(), ModItems.count()), false);
+        return Command.SINGLE_SUCCESS;
+    }
+
+    /** Rolls the held item again with the given rarity. */
+    private static int setRarity(CommandSourceStack source, Rarity rarity) throws CommandSyntaxException {
+        ServerPlayer player = source.getPlayerOrException();
+        ItemStack stack = player.getMainHandItem();
+        if (!GearRoller.canRoll(stack)) {
+            throw NOT_GEAR.create();
+        }
+        GearRoller.roll(stack, rarity, player.getRandom());
+        source.sendSuccess(() -> Component.translatable("commands.relicbound.rarity.success", stack.getHoverName(), rarity.displayName()), true);
+        return Command.SINGLE_SUCCESS;
+    }
+}

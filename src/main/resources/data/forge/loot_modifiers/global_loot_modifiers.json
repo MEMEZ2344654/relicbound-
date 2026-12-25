@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "entries": [
+    "relicbound:chest_gear",
+    "relicbound:mob_gear",
+    "relicbound:boss_gear",
+    "relicbound:roll_rarity"
+  ]
+}
