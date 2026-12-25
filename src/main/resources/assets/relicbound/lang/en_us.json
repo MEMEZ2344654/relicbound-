@@ -1,0 +1,7 @@
+{
+  "itemGroup.relicbound.main": "Relicbound",
+  "item.relicbound.runesteel_blend": "Runesteel Blend",
+  "item.relicbound.runesteel_ingot": "Runesteel Ingot",
+  "block.relicbound.runesteel_block": "Block of Runesteel",
+  "commands.relicbound.info": "Relicbound %s: %s blocks and %s items loaded"
+}
