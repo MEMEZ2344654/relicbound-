@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "relicbound:item/tidewarden_helmet",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      },
+      {
+        "type": "minecraft:dye",
+        "default": -14717016
+      },
+      {
+        "type": "relicbound:armor_accent"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "armor_bench_forge": {
+    "subtitle": "subtitles.relicbound.armor_bench_forge",
+    "sounds": [
+      "relicbound:armor_bench_forge"
+    ]
+  },
+  "armor_bench_upgrade": {
+    "subtitle": "subtitles.relicbound.armor_bench_upgrade",
+    "sounds": [
+      "relicbound:armor_bench_upgrade"
+    ]
+  },
+  "armor_box_open": {
+    "subtitle": "subtitles.relicbound.armor_box_open",
+    "sounds": [
+      "relicbound:armor_box_open"
+    ]
+  },
+  "armor_box_close": {
+    "subtitle": "subtitles.relicbound.armor_box_close",
+    "sounds": [
+      "relicbound:armor_box_close"
+    ]
+  }
+}

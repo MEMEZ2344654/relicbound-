@@ -1,0 +1,26 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "relicbound:tidewarden"
+      },
+      {
+        "dyeable": {
+          "color_when_undyed": -14717016
+        },
+        "texture": "relicbound:tidewarden_main"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "relicbound:tidewarden"
+      },
+      {
+        "dyeable": {
+          "color_when_undyed": -14717016
+        },
+        "texture": "relicbound:tidewarden_main"
+      }
+    ]
+  }
+}
