@@ -1,0 +1,32 @@
+{
+  "parent": "relicbound:armor/first_set",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:ember_core"
+    },
+    "title": {
+      "translate": "advancements.relicbound.unlock_emberforged.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.unlock_emberforged.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:blaze"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
