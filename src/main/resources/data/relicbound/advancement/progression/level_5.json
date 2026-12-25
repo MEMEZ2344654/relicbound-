@@ -1,0 +1,25 @@
+{
+  "parent": "relicbound:armor/root",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:experience_bottle"
+    },
+    "title": {
+      "translate": "advancements.relicbound.level_5.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.level_5.description"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "relicbound:rewards/level_5"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+# Changelog
+
+This project follows [Semantic Versioning](https://semver.org/).
+
+## [0.4.0] - Unreleased
+
+Stage 4: levels and skills. Servers and players must update together.
+
+### Added
+
+- Player levels up to 50, with XP from combat, bosses, mining, fishing, breeding and advancements.
+- Six stats to put points into.
+- Four skill trees with 28 skills, including eight new abilities.
+- Character screen on the K key and skill ability on the G key.
+- Boss tracking, shared between nearby players.
+- Milestone rewards, new advancements, a level bar and a level-up banner.
+- Settings for XP, level requirements and the price of a point reset.
+- `/relicbound level`, `/relicbound xp` and `/relicbound reset` commands for operators.
+
+### Changed
+
+- Rare and better gear, and all armor sets except Runesteel, need a player level before their powers work.
+
+## [0.3.0] - 2026-12-25
+
+Stage 3: rarities and loot. Servers and players must update together.
+
+### Added
+
+- Nine rarities for weapons, tools and armor, each with its own color, tooltip frame and trait.
+- 50 random affixes, including five new abilities for held items.
+- Gear drops in chests, from monsters and from three bosses.
+- Rune of Fate, which rerolls gear.
+- Drop beams, a chime for precious drops and colored slot markers.
+- Settings for the chance of every rarity and for gear drops.
+- `/relicbound rarity` command for operators.
+
+### Changed
+
+- Using an armor ability no longer puts the chestplate itself on cooldown.
+
+## [0.2.0] - 2026-12-25
+
+Stage 2: the armor system. Servers and players must update together.
+
+### Added
+
+- Armor Bench with a live 3D preview, for crafting, upgrading and customizing armor.
+- Five armor sets with their own 3D models: Runesteel, Emberforged, Stormcaller, Tidewarden and Voidwalker.
+- A full set bonus and an active ability for every set, with a cooldown display next to the hotbar.
+- Armor upgrades up to level 5.
+- Main color, accent color, ready-made emblems and an emblem editor.
+- Armor boxes that turn into armor displays when placed.
+- Rune Plate, Ember Core, Storm Shard, Tide Pearl and Void Essence.
+- Advancements that unlock armor sets.
+- Server settings for unlocks, cooldowns and damage between players.
+
+### Fixed
+
+- `upload.bat` no longer stops in Git's viewer when many files changed.
+
+## [0.1.0] - 2026-12-25
+
+Stage 1: project foundation.
+
+### Added
+
+- Forge 61.2.6 project for Minecraft 1.21.11 and Java 21.
+- Runesteel Blend, Runesteel Ingot and Block of Runesteel, with textures, recipes, loot and tags.
+- Relicbound creative tab.
+- `/relicbound info` command.
+- Common config file with a startup log setting.
+- `build.bat` and `upload.bat` for Windows, and a GitHub Actions build.
