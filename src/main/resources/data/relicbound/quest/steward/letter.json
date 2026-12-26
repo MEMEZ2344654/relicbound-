@@ -1,0 +1,13 @@
+{
+  "givers": [
+    "steward"
+  ],
+  "type": "deliver",
+  "target": "merchant",
+  "rewards": {
+    "xp": 50,
+    "emeralds": 4,
+    "reputation": 8,
+    "prosperity": 10
+  }
+}

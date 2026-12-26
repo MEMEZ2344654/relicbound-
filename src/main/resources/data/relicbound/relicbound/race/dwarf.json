@@ -1,0 +1,166 @@
+{
+  "order": 30,
+  "rarity": "gold",
+  "color": 14721098,
+  "icon": "minecraft:anvil",
+  "trial": "mined_ore",
+  "affinity": {
+    "armor": "emberforged",
+    "artifact": "titans_fist"
+  },
+  "forms": [
+    {
+      "name": "dwarf",
+      "stats": {
+        "strength": 3,
+        "precision": -2,
+        "vitality": 8,
+        "agility": -5,
+        "luck": 3
+      },
+      "looks": [
+        "beard"
+      ],
+      "size": 0.86
+    },
+    {
+      "name": "runic_dwarf",
+      "stats": {
+        "strength": 5,
+        "precision": -1,
+        "vitality": 12,
+        "agility": -4,
+        "wisdom": 2,
+        "luck": 5
+      },
+      "looks": [
+        "beard"
+      ],
+      "size": 0.88,
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "ember_foundry": 1
+        },
+        "trial": 60,
+        "items": [
+          {
+            "item": "relicbound:flame_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "forge_ancestor",
+      "stats": {
+        "strength": 9,
+        "vitality": 18,
+        "agility": -3,
+        "wisdom": 4,
+        "luck": 8
+      },
+      "looks": [
+        "braided_beard",
+        "rune_marks"
+      ],
+      "size": 0.9,
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:cinderforge_colossus": 2
+        },
+        "trial": 200,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:flame_essence",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "born_miner",
+      "attributes": [
+        {
+          "attribute": "minecraft:block_break_speed",
+          "amount": 0.2,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    },
+    {
+      "name": "at_home_below",
+      "level": 8,
+      "when": "underground",
+      "affixes": {
+        "damage": 0.06,
+        "damage_reduction": 0.06
+      }
+    },
+    {
+      "name": "forge_blood",
+      "stage": 1,
+      "attributes": [
+        {
+          "attribute": "minecraft:burning_time",
+          "amount": -0.4,
+          "operation": "add_multiplied_base"
+        }
+      ],
+      "extra_damage": {
+        "minecraft:is_fire": 0.7
+      }
+    },
+    {
+      "name": "mountain_skin",
+      "stage": 2,
+      "attributes": [
+        {
+          "attribute": "minecraft:armor",
+          "amount": 3
+        },
+        {
+          "attribute": "minecraft:armor_toughness",
+          "amount": 2
+        },
+        {
+          "attribute": "minecraft:knockback_resistance",
+          "amount": 0.25
+        }
+      ]
+    },
+    {
+      "name": "short_legs",
+      "weakness": true,
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": -0.05,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    }
+  ],
+  "abilities": [
+    {
+      "name": "stone_stance"
+    },
+    {
+      "name": "earthbreaker",
+      "stage": 1,
+      "level": 15
+    },
+    {
+      "name": "anvil_of_the_ancestors",
+      "stage": 2,
+      "level": 35
+    }
+  ]
+}

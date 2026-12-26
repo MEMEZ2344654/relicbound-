@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:compass",
+    "S": "relicbound:cursed_shard",
+    "E": "minecraft:ender_pearl"
+  },
+  "pattern": [
+    " S ",
+    "SCE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:whispering_compass"
+  }
+}

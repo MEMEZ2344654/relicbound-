@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/skyreach",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:tempest_core"
+    },
+    "title": {
+      "translate": "advancements.relicbound.tempest_herald.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.tempest_herald.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

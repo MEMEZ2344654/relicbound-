@@ -1,0 +1,154 @@
+{
+  "order": 90,
+  "rarity": "epic",
+  "color": 8251616,
+  "icon": "minecraft:amethyst_shard",
+  "trial": "with_magic",
+  "affinity": {
+    "armor": "gloamweaver",
+    "artifact": "hourglass_of_regret",
+    "realm": "skyreach"
+  },
+  "forms": [
+    {
+      "name": "spirit",
+      "stats": {
+        "strength": -4,
+        "precision": 2,
+        "vitality": -5,
+        "agility": 3,
+        "wisdom": 9,
+        "luck": 2
+      },
+      "looks": [
+        "orbs"
+      ],
+      "skin": "spirit"
+    },
+    {
+      "name": "greater_spirit",
+      "stats": {
+        "strength": -3,
+        "precision": 4,
+        "vitality": -4,
+        "agility": 5,
+        "wisdom": 14,
+        "luck": 4
+      },
+      "looks": [
+        "orbs"
+      ],
+      "skin": "spirit",
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "hollow_sanctum": 1
+        },
+        "trial": 25,
+        "items": [
+          {
+            "item": "relicbound:fey_essence",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "name": "primordial_spirit",
+      "stats": {
+        "strength": -1,
+        "precision": 7,
+        "vitality": -2,
+        "agility": 8,
+        "wisdom": 20,
+        "luck": 6
+      },
+      "looks": [
+        "orbs",
+        "crystal_crown"
+      ],
+      "skin": "spirit",
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:tempest_herald": 1
+        },
+        "stories": [
+          "relicbound:sage/realm_1"
+        ],
+        "trial": 70,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:fey_essence",
+            "count": 10
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "weightless",
+      "attributes": [
+        {
+          "attribute": "minecraft:jump_strength",
+          "amount": 0.15,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:fall_damage_multiplier",
+          "amount": -0.5
+        }
+      ]
+    },
+    {
+      "name": "arcane_form",
+      "level": 8,
+      "extra_damage": {
+        "minecraft:witch_resistant_to": 0.65
+      }
+    },
+    {
+      "name": "clear_mind",
+      "stage": 1,
+      "when": "healthy",
+      "affixes": {
+        "damage": 0.1
+      }
+    },
+    {
+      "name": "part_of_the_world",
+      "stage": 2,
+      "health_per_second": 0.2
+    },
+    {
+      "name": "fading",
+      "weakness": true,
+      "attributes": [
+        {
+          "attribute": "minecraft:armor",
+          "amount": -0.2,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    }
+  ],
+  "abilities": [
+    {
+      "name": "phase_step"
+    },
+    {
+      "name": "elemental_burst",
+      "level": 5
+    },
+    {
+      "name": "world_song",
+      "stage": 2,
+      "level": 35
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "order": 0,
+  "rarity": "common",
+  "color": 14726284,
+  "icon": "minecraft:book",
+  "trial": "finished_quest",
+  "shop_prices": -0.1,
+  "affinity": {
+    "armor": "runesteel",
+    "artifact": "hourglass_of_regret"
+  },
+  "forms": [
+    {
+      "name": "human",
+      "stats": {
+        "strength": 2,
+        "precision": 2,
+        "vitality": 2,
+        "agility": 2,
+        "wisdom": 4,
+        "luck": 3
+      }
+    },
+    {
+      "name": "high_human",
+      "stats": {
+        "strength": 4,
+        "precision": 4,
+        "vitality": 4,
+        "agility": 4,
+        "wisdom": 7,
+        "luck": 5
+      },
+      "requirements": {
+        "level": 15,
+        "reputation": 60,
+        "trial": 8,
+        "items": [
+          {
+            "item": "relicbound:light_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "ascended_human",
+      "stats": {
+        "strength": 7,
+        "precision": 7,
+        "vitality": 7,
+        "agility": 7,
+        "wisdom": 10,
+        "luck": 8
+      },
+      "looks": [
+        "halo"
+      ],
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:hollow_archmage": 1
+        },
+        "stories": [
+          "relicbound:steward/story_3"
+        ],
+        "trial": 20,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:light_essence",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "quick_learner",
+      "affixes": {
+        "experience": 0.1
+      }
+    },
+    {
+      "name": "good_neighbor",
+      "level": 8,
+      "affixes": {
+        "rarity_find": 0.06
+      }
+    },
+    {
+      "name": "stubborn_heart",
+      "stage": 1,
+      "when": "wounded",
+      "affixes": {
+        "damage_reduction": 0.15
+      }
+    },
+    {
+      "name": "beyond_limits",
+      "stage": 2,
+      "affixes": {
+        "damage": 0.08,
+        "crit_chance": 0.05
+      }
+    },
+    {
+      "name": "jack_of_all_trades",
+      "weakness": true
+    }
+  ],
+  "abilities": [
+    {
+      "name": "rally"
+    },
+    {
+      "name": "unbroken",
+      "stage": 1,
+      "level": 15
+    },
+    {
+      "name": "limit_break",
+      "stage": 2,
+      "level": 35
+    }
+  ]
+}

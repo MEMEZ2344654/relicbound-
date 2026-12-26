@@ -1,0 +1,26 @@
+{
+  "parent": "relicbound:progression/level_10",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:gold_ingot"
+    },
+    "title": {
+      "translate": "advancements.relicbound.level_20.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.level_20.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "relicbound:rewards/level_20"
+    ]
+  }
+}

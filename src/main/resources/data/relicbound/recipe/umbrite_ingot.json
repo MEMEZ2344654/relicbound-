@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "group": "umbrite_ingot",
+  "ingredient": "relicbound:raw_umbrite",
+  "result": {
+    "id": "relicbound:umbrite_ingot"
+  }
+}

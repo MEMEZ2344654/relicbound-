@@ -1,0 +1,25 @@
+{
+  "givers": [
+    "hunter",
+    "sage"
+  ],
+  "type": "slay",
+  "target": "minecraft:spider",
+  "min_count": 8,
+  "max_count": 14,
+  "weight": 30,
+  "rewards": {
+    "xp": 130,
+    "emeralds": 4,
+    "reputation": 12,
+    "prosperity": 10,
+    "items": [
+      {
+        "item": "relicbound:fey_essence"
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:elf"
+  }
+}

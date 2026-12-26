@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:blaze_rod",
+    "minecraft:magma_cream",
+    "minecraft:gold_ingot",
+    "relicbound:runesteel_ingot"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:ember_core"
+  }
+}

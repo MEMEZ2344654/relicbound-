@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "relicbound:block/spoils_chest"
+    },
+    "facing=east": {
+      "model": "relicbound:block/spoils_chest",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "relicbound:block/spoils_chest",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "relicbound:block/spoils_chest",
+      "y": 270
+    }
+  }
+}
