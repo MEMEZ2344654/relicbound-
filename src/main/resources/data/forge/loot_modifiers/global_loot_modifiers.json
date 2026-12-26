@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "entries": [
+    "relicbound:chest_gear",
+    "relicbound:mob_gear",
+    "relicbound:boss_gear",
+    "relicbound:rusted_key_mobs",
+    "relicbound:rusted_key_chests",
+    "relicbound:runed_key_chests",
+    "relicbound:runed_key_bosses",
+    "relicbound:nightmare_key_bosses",
+    "relicbound:cursed_shard_mobs",
+    "relicbound:cursed_shard_chests",
+    "relicbound:cursed_shard_dungeons",
+    "relicbound:artifact_chests",
+    "relicbound:artifact_vaults",
+    "relicbound:roll_rarity"
+  ]
+}

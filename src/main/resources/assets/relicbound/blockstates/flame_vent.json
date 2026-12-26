@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "late=false,lit=false": {
+      "model": "relicbound:block/flame_vent"
+    },
+    "late=false,lit=true": {
+      "model": "relicbound:block/flame_vent_lit"
+    },
+    "late=true,lit=false": {
+      "model": "relicbound:block/flame_vent"
+    },
+    "late=true,lit=true": {
+      "model": "relicbound:block/flame_vent_lit"
+    }
+  }
+}

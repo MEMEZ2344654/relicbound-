@@ -1,0 +1,112 @@
+# Changelog
+
+This project follows [Semantic Versioning](https://semver.org/).
+
+## [0.6.0] - Unreleased
+
+Stage 6: cursed artifacts. Servers and players must update together.
+
+### Added
+
+- Eight cursed artifacts, each with powers, an ability and a curse.
+- Artifact inventory on the B key with three slots to wear them and a pouch. Abilities on Z, H and J.
+- Artifact levels, and upgrades at the Cursed Altar that make the power stronger or the curse weaker.
+- Two kinds of cursed shrines in newly generated land, and the Whispering Compass to find them.
+- Two new bosses, the Bloodthorn Tyrant and the Abyssal Watcher, with rewards for every player.
+- Cursed Shards and Cursed Hearts.
+- Settings for artifacts and monoliths, and the `/relicbound artifact` command for operators.
+
+### Fixed
+
+- The Dungeon Gate did not let you choose another dungeon while one was open. Opening another one now replaces it if nobody is inside, and an open dungeon can be given up.
+- A won dungeon now closes soon after everyone took their reward and left.
+
+## [0.5.0] - 2026-12-25
+
+Stage 5: dungeons and bosses. Servers and players must update together.
+
+### Added
+
+- Three dungeons in three difficulties, built at random every time in a dimension of their own.
+- Dungeon Gate with a screen to choose, open and join dungeons.
+- Rusted, Runed and Nightmare Keys, found on monsters and in chests or crafted. Vault Keys for locked treasure rooms.
+- Three bosses with their own attacks and health bar, and six dungeon mobs.
+- Spikes, flame vents, dart launchers, three kinds of puzzles and secret rooms.
+- Shared lives instead of losing items, and a reward for every player.
+- Three boss weapons, each with an ability that nothing else has.
+- Crypt, foundry and sanctum bricks to build with.
+- Settings for dungeons and keys, and the `/relicbound dungeons close` command for operators.
+
+### Changed
+
+- The three new bosses count toward the advancement for defeating every boss.
+
+## [0.4.0] - 2026-12-25
+
+Stage 4: levels and skills. Servers and players must update together.
+
+### Added
+
+- Player levels up to 50, with XP from combat, bosses, mining, fishing, breeding and advancements.
+- Six stats to put points into.
+- Four skill trees with 28 skills, including eight new abilities.
+- Character screen on the K key and skill ability on the G key.
+- Boss tracking, shared between nearby players.
+- Milestone rewards, new advancements, a level bar and a level-up banner.
+- Settings for XP, level requirements and the price of a point reset.
+- `/relicbound level`, `/relicbound xp` and `/relicbound reset` commands for operators.
+
+### Changed
+
+- Rare and better gear, and all armor sets except Runesteel, need a player level before their powers work.
+
+## [0.3.0] - 2026-12-25
+
+Stage 3: rarities and loot. Servers and players must update together.
+
+### Added
+
+- Nine rarities for weapons, tools and armor, each with its own color, tooltip frame and trait.
+- 50 random affixes, including five new abilities for held items.
+- Gear drops in chests, from monsters and from three bosses.
+- Rune of Fate, which rerolls gear.
+- Drop beams, a chime for precious drops and colored slot markers.
+- Settings for the chance of every rarity and for gear drops.
+- `/relicbound rarity` command for operators.
+
+### Changed
+
+- Using an armor ability no longer puts the chestplate itself on cooldown.
+
+## [0.2.0] - 2026-12-25
+
+Stage 2: the armor system. Servers and players must update together.
+
+### Added
+
+- Armor Bench with a live 3D preview, for crafting, upgrading and customizing armor.
+- Five armor sets with their own 3D models: Runesteel, Emberforged, Stormcaller, Tidewarden and Voidwalker.
+- A full set bonus and an active ability for every set, with a cooldown display next to the hotbar.
+- Armor upgrades up to level 5.
+- Main color, accent color, ready-made emblems and an emblem editor.
+- Armor boxes that turn into armor displays when placed.
+- Rune Plate, Ember Core, Storm Shard, Tide Pearl and Void Essence.
+- Advancements that unlock armor sets.
+- Server settings for unlocks, cooldowns and damage between players.
+
+### Fixed
+
+- `upload.bat` no longer stops in Git's viewer when many files changed.
+
+## [0.1.0] - 2026-12-25
+
+Stage 1: project foundation.
+
+### Added
+
+- Forge 61.2.6 project for Minecraft 1.21.11 and Java 21.
+- Runesteel Blend, Runesteel Ingot and Block of Runesteel, with textures, recipes, loot and tags.
+- Relicbound creative tab.
+- `/relicbound info` command.
+- Common config file with a startup log setting.
+- `build.bat` and `upload.bat` for Windows, and a GitHub Actions build.

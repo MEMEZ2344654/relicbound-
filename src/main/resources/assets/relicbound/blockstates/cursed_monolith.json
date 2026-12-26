@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "kind=tyrant,state=ready": {
+      "model": "relicbound:block/cursed_monolith_tyrant_ready"
+    },
+    "kind=tyrant,state=awake": {
+      "model": "relicbound:block/cursed_monolith_tyrant_awake"
+    },
+    "kind=tyrant,state=spent": {
+      "model": "relicbound:block/cursed_monolith_tyrant_spent"
+    },
+    "kind=watcher,state=ready": {
+      "model": "relicbound:block/cursed_monolith_watcher_ready"
+    },
+    "kind=watcher,state=awake": {
+      "model": "relicbound:block/cursed_monolith_watcher_awake"
+    },
+    "kind=watcher,state=spent": {
+      "model": "relicbound:block/cursed_monolith_watcher_spent"
+    }
+  }
+}

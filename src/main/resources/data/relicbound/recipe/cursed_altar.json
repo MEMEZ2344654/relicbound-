@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "S": "relicbound:cursed_shard",
+    "O": "minecraft:obsidian"
+  },
+  "pattern": [
+    "ASA",
+    "OOO",
+    " O "
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:cursed_altar"
+  }
+}
