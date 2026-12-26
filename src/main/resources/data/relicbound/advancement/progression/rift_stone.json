@@ -1,0 +1,27 @@
+{
+  "parent": "relicbound:armor/root",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:rift_stone"
+    },
+    "title": {
+      "translate": "advancements.relicbound.rift_stone.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.rift_stone.description"
+    }
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:rift_stone"
+          }
+        ]
+      }
+    }
+  }
+}

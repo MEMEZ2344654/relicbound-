@@ -1,0 +1,185 @@
+{
+  "order": 140,
+  "rarity": "mythic",
+  "color": 15759914,
+  "icon": "minecraft:dragon_breath",
+  "trial": "worthy_prey",
+  "affinity": {
+    "armor": "skybreaker",
+    "artifact": "titans_fist",
+    "realm": "skyreach"
+  },
+  "forms": [
+    {
+      "name": "dragonborn",
+      "stats": {
+        "strength": 6,
+        "vitality": 6,
+        "agility": -2,
+        "wisdom": 1
+      },
+      "looks": [
+        "dragon_horns",
+        "dragon_tail",
+        "scales",
+        "bat_wings"
+      ],
+      "skin": "dragonborn",
+      "size": 1.02,
+      "flight": 8
+    },
+    {
+      "name": "draconic_guardian",
+      "stats": {
+        "strength": 10,
+        "vitality": 11,
+        "agility": -1,
+        "wisdom": 3,
+        "luck": 1
+      },
+      "looks": [
+        "dragon_horns",
+        "dragon_tail",
+        "scales",
+        "bat_wings"
+      ],
+      "skin": "dragonborn",
+      "size": 1.05,
+      "flight": 15,
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "ember_foundry": 2
+        },
+        "trial": 25,
+        "items": [
+          {
+            "item": "relicbound:flame_essence",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "name": "dragon_sovereign",
+      "stats": {
+        "strength": 16,
+        "precision": 2,
+        "vitality": 17,
+        "agility": 1,
+        "wisdom": 6,
+        "luck": 3
+      },
+      "looks": [
+        "dragon_horns",
+        "dragon_tail",
+        "scales",
+        "great_bat_wings"
+      ],
+      "skin": "dragonborn",
+      "size": 1.08,
+      "flight": 30,
+      "requirements": {
+        "level": 38,
+        "bosses": {
+          "relicbound:tempest_herald": 1,
+          "relicbound:rootfather": 1
+        },
+        "trial": 80,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:flame_essence",
+            "count": 10
+          },
+          {
+            "item": "minecraft:dragon_breath",
+            "count": 4
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "dragon_scales",
+      "attributes": [
+        {
+          "attribute": "minecraft:armor",
+          "amount": 2
+        },
+        {
+          "attribute": "minecraft:armor_toughness",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "name": "inner_fire",
+      "level": 8,
+      "affixes": {
+        "ignite": 0.1
+      },
+      "extra_damage": {
+        "minecraft:is_fire": 0.6
+      }
+    },
+    {
+      "name": "guardians_resolve",
+      "stage": 1,
+      "when": "healthy",
+      "attributes": [
+        {
+          "attribute": "minecraft:knockback_resistance",
+          "amount": 0.2
+        }
+      ],
+      "affixes": {
+        "damage_reduction": 0.08
+      }
+    },
+    {
+      "name": "sovereign_presence",
+      "stage": 2,
+      "affixes": {
+        "damage": 0.06,
+        "giant_slayer": 0.15
+      }
+    },
+    {
+      "name": "cold_blooded",
+      "weakness": true,
+      "when": "wet",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": -0.08,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:attack_speed",
+          "amount": -0.06,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    }
+  ],
+  "abilities": [
+    {
+      "name": "dragon_breath"
+    },
+    {
+      "name": "wing_buffet",
+      "stage": 1,
+      "level": 15
+    },
+    {
+      "name": "sovereign_roar",
+      "stage": 2,
+      "level": 38
+    }
+  ]
+}

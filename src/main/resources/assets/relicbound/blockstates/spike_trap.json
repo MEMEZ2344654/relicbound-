@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "extended=false": {
+      "model": "relicbound:block/spike_trap"
+    },
+    "extended=true": {
+      "model": "relicbound:block/spike_trap_extended"
+    }
+  }
+}

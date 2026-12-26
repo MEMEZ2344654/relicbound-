@@ -1,0 +1,152 @@
+{
+  "order": 10,
+  "rarity": "uncommon",
+  "color": 8312442,
+  "icon": "minecraft:oak_sapling",
+  "trial": "long_shot",
+  "affinity": {
+    "armor": "gloamweaver",
+    "artifact": "stormheart_idol",
+    "realm": "gloamwild"
+  },
+  "forms": [
+    {
+      "name": "elf",
+      "stats": {
+        "precision": 7,
+        "vitality": -4,
+        "agility": 5,
+        "wisdom": 2
+      },
+      "looks": [
+        "elf_ears"
+      ]
+    },
+    {
+      "name": "high_elf",
+      "stats": {
+        "strength": 1,
+        "precision": 12,
+        "vitality": -3,
+        "agility": 8,
+        "wisdom": 4
+      },
+      "looks": [
+        "elf_ears"
+      ],
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "forgotten_crypt": 1
+        },
+        "trial": 15,
+        "items": [
+          {
+            "item": "relicbound:fey_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "spirit_elf",
+      "stats": {
+        "strength": 2,
+        "precision": 17,
+        "vitality": -2,
+        "agility": 12,
+        "wisdom": 8,
+        "luck": 2
+      },
+      "looks": [
+        "elf_ears",
+        "crystal_crown"
+      ],
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:rootfather": 1
+        },
+        "trial": 40,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:fey_essence",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "keen_eye",
+      "affixes": {
+        "crit_chance": 0.04
+      }
+    },
+    {
+      "name": "forest_walker",
+      "level": 8,
+      "when": "forest",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.08,
+          "operation": "add_multiplied_base"
+        }
+      ],
+      "affixes": {
+        "damage_reduction": 0.05
+      }
+    },
+    {
+      "name": "long_draw",
+      "stage": 1,
+      "affixes": {
+        "sharpshooter": 1
+      }
+    },
+    {
+      "name": "spirit_step",
+      "stage": 2,
+      "attributes": [
+        {
+          "attribute": "minecraft:jump_strength",
+          "amount": 0.15,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:safe_fall_distance",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "name": "slender_bones",
+      "weakness": true,
+      "extra_damage": {
+        "minecraft:is_fall": 1.35,
+        "minecraft:is_explosion": 1.25
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "name": "windstep"
+    },
+    {
+      "name": "moonlit_volley",
+      "stage": 1,
+      "level": 15
+    },
+    {
+      "name": "spirit_arrows",
+      "stage": 2,
+      "level": 35
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "axis=x,realm=gloamwild": {
+      "model": "relicbound:block/rift_portal_gloamwild"
+    },
+    "axis=z,realm=gloamwild": {
+      "model": "relicbound:block/rift_portal_gloamwild",
+      "y": 90
+    },
+    "axis=x,realm=skyreach": {
+      "model": "relicbound:block/rift_portal_skyreach"
+    },
+    "axis=z,realm=skyreach": {
+      "model": "relicbound:block/rift_portal_skyreach",
+      "y": 90
+    },
+    "axis=x,realm=umbral_expanse": {
+      "model": "relicbound:block/rift_portal_umbral_expanse"
+    },
+    "axis=z,realm=umbral_expanse": {
+      "model": "relicbound:block/rift_portal_umbral_expanse",
+      "y": 90
+    }
+  }
+}

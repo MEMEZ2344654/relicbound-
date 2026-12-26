@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "relicbound:umbral_dust",
+    "B": "relicbound:raw_umbrite",
+    "C": "minecraft:ender_eye"
+  },
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:void_effigy"
+  }
+}

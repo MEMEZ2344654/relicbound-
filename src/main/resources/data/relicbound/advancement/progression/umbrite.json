@@ -1,0 +1,27 @@
+{
+  "parent": "relicbound:progression/umbral_expanse",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:umbrite_ingot"
+    },
+    "title": {
+      "translate": "advancements.relicbound.umbrite.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.umbrite.description"
+    }
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:umbrite_ingot"
+          }
+        ]
+      }
+    }
+  }
+}

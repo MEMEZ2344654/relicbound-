@@ -1,0 +1,164 @@
+{
+  "order": 60,
+  "rarity": "rare",
+  "color": 14192714,
+  "icon": "minecraft:rabbit_foot",
+  "trial": "while_sprinting",
+  "affinity": {
+    "armor": "tidewarden",
+    "artifact": "grave_lantern",
+    "realm": "gloamwild"
+  },
+  "forms": [
+    {
+      "name": "beastkin",
+      "stats": {
+        "strength": 4,
+        "vitality": 2,
+        "agility": 7,
+        "wisdom": -4
+      },
+      "looks": [
+        "beast_ears",
+        "beast_tail"
+      ],
+      "skin": "beast_fur"
+    },
+    {
+      "name": "beast_warrior",
+      "stats": {
+        "strength": 7,
+        "precision": 1,
+        "vitality": 4,
+        "agility": 11,
+        "wisdom": -3,
+        "luck": 1
+      },
+      "looks": [
+        "beast_ears",
+        "beast_tail"
+      ],
+      "skin": "beast_fur",
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "forgotten_crypt": 1
+        },
+        "trial": 25,
+        "items": [
+          {
+            "item": "relicbound:wild_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "primal_beast_lord",
+      "stats": {
+        "strength": 12,
+        "precision": 2,
+        "vitality": 7,
+        "agility": 16,
+        "wisdom": -2,
+        "luck": 2
+      },
+      "looks": [
+        "beast_ears",
+        "beast_tail",
+        "mane"
+      ],
+      "skin": "beast_fur",
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:rootfather": 1
+        },
+        "trial": 70,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:wild_essence",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "fleet_of_foot",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.05,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:step_height",
+          "amount": 0.5
+        }
+      ]
+    },
+    {
+      "name": "claws",
+      "level": 8,
+      "attributes": [
+        {
+          "attribute": "minecraft:attack_speed",
+          "amount": 0.08,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    },
+    {
+      "name": "cat_reflexes",
+      "stage": 1,
+      "attributes": [
+        {
+          "attribute": "minecraft:safe_fall_distance",
+          "amount": 5
+        },
+        {
+          "attribute": "minecraft:jump_strength",
+          "amount": 0.12,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    },
+    {
+      "name": "pack_leader",
+      "stage": 2,
+      "when": "outnumbered",
+      "affixes": {
+        "damage": 0.15,
+        "damage_reduction": 0.1
+      }
+    },
+    {
+      "name": "wild_heart",
+      "weakness": true,
+      "extra_damage": {
+        "minecraft:is_fire": 1.35
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "name": "pounce"
+    },
+    {
+      "name": "feral_howl",
+      "stage": 1,
+      "level": 15
+    },
+    {
+      "name": "primal_fury",
+      "stage": 2,
+      "level": 35
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "slay",
+  "target": "relicbound:rune_acolyte",
+  "min_count": 4,
+  "max_count": 6,
+  "needs": {
+    "min_level": 20,
+    "race": "relicbound:spirit",
+    "race_stage": 1
+  },
+  "weight": 30,
+  "rewards": {
+    "xp": 440,
+    "emeralds": 14,
+    "reputation": 18,
+    "prosperity": 10,
+    "gear": 3,
+    "items": [
+      {
+        "item": "relicbound:fey_essence",
+        "count": 3
+      }
+    ]
+  }
+}

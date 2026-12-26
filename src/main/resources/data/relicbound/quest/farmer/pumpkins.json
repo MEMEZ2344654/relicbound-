@@ -1,0 +1,19 @@
+{
+  "givers": [
+    "farmer"
+  ],
+  "type": "gather",
+  "target": "minecraft:pumpkin",
+  "min_count": 8,
+  "max_count": 16,
+  "needs": {
+    "village_level": 3
+  },
+  "emeralds_per_item": 0.25,
+  "rewards": {
+    "xp": 45,
+    "emeralds": 2,
+    "reputation": 8,
+    "prosperity": 10
+  }
+}

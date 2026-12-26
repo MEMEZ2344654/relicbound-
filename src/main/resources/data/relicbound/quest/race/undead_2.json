@@ -1,0 +1,25 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "dungeon",
+  "target": "forgotten_crypt",
+  "weight": 30,
+  "rewards": {
+    "xp": 420,
+    "emeralds": 12,
+    "reputation": 18,
+    "prosperity": 10,
+    "gear": 2,
+    "items": [
+      {
+        "item": "relicbound:night_essence",
+        "count": 3
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:undead",
+    "race_stage": 1
+  }
+}

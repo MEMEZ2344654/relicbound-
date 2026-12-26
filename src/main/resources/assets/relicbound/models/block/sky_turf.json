@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "relicbound:block/sky_turf_top",
+    "side": "relicbound:block/sky_turf_side",
+    "bottom": "relicbound:block/skystone"
+  }
+}

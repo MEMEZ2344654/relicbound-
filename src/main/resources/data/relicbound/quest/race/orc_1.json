@@ -1,0 +1,25 @@
+{
+  "givers": [
+    "hunter",
+    "guard"
+  ],
+  "type": "slay",
+  "target": "minecraft:pillager",
+  "min_count": 5,
+  "max_count": 9,
+  "weight": 30,
+  "rewards": {
+    "xp": 150,
+    "emeralds": 5,
+    "reputation": 14,
+    "prosperity": 10,
+    "items": [
+      {
+        "item": "relicbound:wild_essence"
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:orc"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "givers": [
+    "sage",
+    "guard"
+  ],
+  "type": "slay",
+  "target": "relicbound:stormguard",
+  "min_count": 4,
+  "max_count": 6,
+  "needs": {
+    "min_level": 25,
+    "race": "relicbound:dragonborn",
+    "race_stage": 1
+  },
+  "weight": 30,
+  "rewards": {
+    "xp": 480,
+    "emeralds": 18,
+    "reputation": 18,
+    "prosperity": 10,
+    "gear": 3,
+    "items": [
+      {
+        "item": "relicbound:flame_essence",
+        "count": 3
+      }
+    ]
+  }
+}
