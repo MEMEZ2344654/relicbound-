@@ -1,0 +1,19 @@
+{
+  "givers": [
+    "farmer"
+  ],
+  "type": "gather",
+  "target": "minecraft:bone_meal",
+  "min_count": 24,
+  "max_count": 48,
+  "needs": {
+    "village_level": 3
+  },
+  "emeralds_per_item": 0.08,
+  "rewards": {
+    "xp": 40,
+    "emeralds": 2,
+    "reputation": 8,
+    "prosperity": 10
+  }
+}

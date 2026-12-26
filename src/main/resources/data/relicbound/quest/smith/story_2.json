@@ -1,0 +1,26 @@
+{
+  "givers": [
+    "blacksmith"
+  ],
+  "type": "slay",
+  "target": "relicbound:forge_sentinel",
+  "min_count": 3,
+  "max_count": 3,
+  "needs": {
+    "min_level": 10,
+    "village_level": 2
+  },
+  "story": true,
+  "requires": "relicbound:smith/story_1",
+  "rewards": {
+    "xp": 300,
+    "emeralds": 10,
+    "reputation": 20,
+    "prosperity": 30,
+    "items": [
+      {
+        "item": "relicbound:ember_core"
+      }
+    ]
+  }
+}

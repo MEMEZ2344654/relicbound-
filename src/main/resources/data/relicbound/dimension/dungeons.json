@@ -1,0 +1,18 @@
+{
+  "type": "relicbound:dungeons",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "relicbound:dungeon",
+      "lakes": false,
+      "features": false,
+      "layers": [
+        {
+          "block": "minecraft:air",
+          "height": 1
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "givers": [
+    "hunter"
+  ],
+  "type": "slay",
+  "target": "#minecraft:zombies",
+  "min_count": 25,
+  "max_count": 25,
+  "needs": {
+    "village_level": 3
+  },
+  "story": true,
+  "rewards": {
+    "xp": 150,
+    "emeralds": 6,
+    "reputation": 15,
+    "prosperity": 20
+  }
+}

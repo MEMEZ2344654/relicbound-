@@ -1,0 +1,20 @@
+{
+  "parent": "relicbound:progression/first_dungeon",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:gravebreaker"
+    },
+    "title": {
+      "translate": "advancements.relicbound.forgotten_crypt.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.forgotten_crypt.description"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

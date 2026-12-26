@@ -1,0 +1,26 @@
+{
+  "parent": "relicbound:progression/level_20",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:diamond"
+    },
+    "title": {
+      "translate": "advancements.relicbound.level_30.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.level_30.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "relicbound:rewards/level_30"
+    ]
+  }
+}

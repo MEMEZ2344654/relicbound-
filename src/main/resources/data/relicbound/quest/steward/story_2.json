@@ -1,0 +1,26 @@
+{
+  "givers": [
+    "steward"
+  ],
+  "type": "slay",
+  "target": "#minecraft:undead",
+  "min_count": 20,
+  "max_count": 20,
+  "needs": {
+    "min_level": 3
+  },
+  "story": true,
+  "requires": "relicbound:steward/story_1",
+  "rewards": {
+    "xp": 150,
+    "emeralds": 10,
+    "reputation": 20,
+    "prosperity": 40,
+    "items": [
+      {
+        "item": "relicbound:rusted_key",
+        "count": 2
+      }
+    ]
+  }
+}

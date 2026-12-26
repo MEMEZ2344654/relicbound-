@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_runed_key": {
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:runed_key"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "relicbound:nightmare_key"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_runed_key"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "relicbound:nightmare_key"
+    ]
+  }
+}

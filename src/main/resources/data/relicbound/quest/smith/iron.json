@@ -1,0 +1,19 @@
+{
+  "givers": [
+    "blacksmith"
+  ],
+  "type": "gather",
+  "target": "minecraft:iron_ingot",
+  "min_count": 16,
+  "max_count": 32,
+  "needs": {
+    "village_level": 2
+  },
+  "emeralds_per_item": 0.2,
+  "rewards": {
+    "xp": 60,
+    "emeralds": 2,
+    "reputation": 8,
+    "prosperity": 10
+  }
+}

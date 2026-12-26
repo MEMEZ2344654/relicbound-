@@ -1,0 +1,16 @@
+{
+  "givers": [
+    "merchant"
+  ],
+  "type": "deliver",
+  "target": "blacksmith",
+  "needs": {
+    "village_level": 2
+  },
+  "rewards": {
+    "xp": 60,
+    "emeralds": 6,
+    "reputation": 8,
+    "prosperity": 10
+  }
+}

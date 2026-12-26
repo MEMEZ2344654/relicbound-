@@ -1,0 +1,26 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "slay",
+  "target": "relicbound:hollow_archmage",
+  "needs": {
+    "min_level": 20,
+    "village_level": 4
+  },
+  "story": true,
+  "requires": "relicbound:sage/story_2",
+  "rewards": {
+    "xp": 800,
+    "emeralds": 20,
+    "reputation": 45,
+    "prosperity": 50,
+    "gear": 3,
+    "items": [
+      {
+        "item": "relicbound:scroll_of_insight",
+        "count": 3
+      }
+    ]
+  }
+}

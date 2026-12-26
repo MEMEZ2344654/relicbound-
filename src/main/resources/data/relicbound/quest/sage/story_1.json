@@ -1,0 +1,18 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "gather",
+  "target": "relicbound:cursed_heart",
+  "needs": {
+    "min_level": 8,
+    "village_level": 4
+  },
+  "story": true,
+  "rewards": {
+    "xp": 300,
+    "emeralds": 8,
+    "reputation": 20,
+    "prosperity": 25
+  }
+}

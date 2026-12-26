@@ -1,0 +1,23 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "dungeon",
+  "target": "hollow_sanctum",
+  "needs": {
+    "min_level": 20,
+    "village_level": 4
+  },
+  "weight": 6,
+  "rewards": {
+    "xp": 450,
+    "emeralds": 14,
+    "reputation": 20,
+    "prosperity": 35,
+    "items": [
+      {
+        "item": "relicbound:runed_key"
+      }
+    ]
+  }
+}

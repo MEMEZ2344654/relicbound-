@@ -1,0 +1,19 @@
+{
+  "givers": [
+    "merchant"
+  ],
+  "type": "gather",
+  "target": "minecraft:gold_ingot",
+  "min_count": 8,
+  "max_count": 8,
+  "needs": {
+    "village_level": 2
+  },
+  "story": true,
+  "rewards": {
+    "xp": 90,
+    "emeralds": 4,
+    "reputation": 12,
+    "prosperity": 15
+  }
+}

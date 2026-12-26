@@ -1,0 +1,9 @@
+{
+  "type": "relicbound:key_drop",
+  "conditions": [],
+  "tables": [
+    "entities/"
+  ],
+  "chance": 0.012,
+  "item": "relicbound:rusted_key"
+}

@@ -1,0 +1,16 @@
+{
+  "givers": [
+    "merchant"
+  ],
+  "type": "gather",
+  "target": "minecraft:glass",
+  "min_count": 16,
+  "max_count": 32,
+  "emeralds_per_item": 0.12,
+  "rewards": {
+    "xp": 40,
+    "emeralds": 3,
+    "reputation": 8,
+    "prosperity": 10
+  }
+}

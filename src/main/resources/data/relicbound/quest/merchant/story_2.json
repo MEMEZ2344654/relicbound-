@@ -1,0 +1,26 @@
+{
+  "givers": [
+    "merchant"
+  ],
+  "type": "slay",
+  "target": "#minecraft:raiders",
+  "min_count": 6,
+  "max_count": 6,
+  "needs": {
+    "min_level": 8,
+    "village_level": 2
+  },
+  "story": true,
+  "requires": "relicbound:merchant/story_1",
+  "rewards": {
+    "xp": 200,
+    "emeralds": 8,
+    "reputation": 15,
+    "prosperity": 20,
+    "items": [
+      {
+        "item": "minecraft:golden_apple"
+      }
+    ]
+  }
+}

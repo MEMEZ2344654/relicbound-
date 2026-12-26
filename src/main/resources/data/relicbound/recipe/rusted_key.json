@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "relicbound:runesteel_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:bone"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:rusted_key"
+  }
+}

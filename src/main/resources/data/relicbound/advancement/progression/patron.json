@@ -1,0 +1,20 @@
+{
+  "parent": "relicbound:progression/first_village",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:gold_ingot"
+    },
+    "title": {
+      "translate": "advancements.relicbound.patron.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.patron.description"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

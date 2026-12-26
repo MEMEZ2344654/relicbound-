@@ -1,0 +1,23 @@
+{
+  "givers": [
+    "steward"
+  ],
+  "type": "dungeon",
+  "target": "ember_foundry",
+  "needs": {
+    "min_level": 10
+  },
+  "story": true,
+  "requires": "relicbound:steward/story_2",
+  "rewards": {
+    "xp": 500,
+    "emeralds": 20,
+    "reputation": 40,
+    "prosperity": 80,
+    "items": [
+      {
+        "item": "relicbound:homeward_bell"
+      }
+    ]
+  }
+}

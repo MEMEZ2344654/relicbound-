@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/forgotten_crypt",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:cindermaul"
+    },
+    "title": {
+      "translate": "advancements.relicbound.ember_foundry.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.ember_foundry.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

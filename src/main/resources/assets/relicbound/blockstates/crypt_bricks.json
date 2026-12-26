@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "relicbound:block/crypt_bricks"
+    }
+  }
+}

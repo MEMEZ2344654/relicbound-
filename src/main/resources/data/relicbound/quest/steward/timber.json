@@ -1,0 +1,16 @@
+{
+  "givers": [
+    "steward"
+  ],
+  "type": "gather",
+  "target": "#minecraft:logs",
+  "min_count": 32,
+  "max_count": 64,
+  "emeralds_per_item": 0.08,
+  "rewards": {
+    "xp": 50,
+    "emeralds": 2,
+    "reputation": 8,
+    "prosperity": 18
+  }
+}
