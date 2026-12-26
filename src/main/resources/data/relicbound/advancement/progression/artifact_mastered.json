@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/artifact_upgraded",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:hourglass_of_regret"
+    },
+    "title": {
+      "translate": "advancements.relicbound.artifact_mastered.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.artifact_mastered.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

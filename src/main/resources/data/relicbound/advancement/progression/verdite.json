@@ -1,0 +1,27 @@
+{
+  "parent": "relicbound:progression/gloamwild",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:verdite_ingot"
+    },
+    "title": {
+      "translate": "advancements.relicbound.verdite.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.verdite.description"
+    }
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:verdite_ingot"
+          }
+        ]
+      }
+    }
+  }
+}

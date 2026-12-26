@@ -1,0 +1,20 @@
+{
+  "givers": [
+    "farmer"
+  ],
+  "type": "gather",
+  "target": "relicbound:glimmerbloom",
+  "min_count": 6,
+  "max_count": 10,
+  "needs": {
+    "min_level": 15,
+    "village_level": 3
+  },
+  "weight": 7,
+  "rewards": {
+    "xp": 200,
+    "emeralds": 8,
+    "reputation": 12,
+    "prosperity": 16
+  }
+}

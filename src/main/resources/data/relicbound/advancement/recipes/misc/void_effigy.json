@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_umbral_dust": {
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:umbral_dust"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "relicbound:void_effigy"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_umbral_dust"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "relicbound:void_effigy"
+    ]
+  }
+}

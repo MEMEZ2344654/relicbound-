@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "relicbound:item/umbral_sovereign_leggings",
+    "layer1": "relicbound:item/umbral_sovereign_leggings_main",
+    "layer2": "relicbound:item/umbral_sovereign_leggings_accent"
+  }
+}

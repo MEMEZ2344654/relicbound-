@@ -1,0 +1,20 @@
+{
+  "givers": [
+    "merchant",
+    "sage"
+  ],
+  "type": "gather",
+  "target": "minecraft:ender_pearl",
+  "min_count": 4,
+  "max_count": 8,
+  "needs": {
+    "min_level": 6
+  },
+  "emeralds_per_item": 1.2,
+  "rewards": {
+    "xp": 90,
+    "emeralds": 4,
+    "reputation": 8,
+    "prosperity": 10
+  }
+}

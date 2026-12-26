@@ -1,0 +1,19 @@
+{
+  "givers": [
+    "steward"
+  ],
+  "type": "dungeon",
+  "target": "forgotten_crypt",
+  "weight": 7,
+  "rewards": {
+    "xp": 200,
+    "emeralds": 8,
+    "reputation": 15,
+    "prosperity": 30,
+    "items": [
+      {
+        "item": "relicbound:rusted_key"
+      }
+    ]
+  }
+}

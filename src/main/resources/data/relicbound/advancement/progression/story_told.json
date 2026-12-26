@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/first_quest",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:lucky_coin"
+    },
+    "title": {
+      "translate": "advancements.relicbound.story_told.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.story_told.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

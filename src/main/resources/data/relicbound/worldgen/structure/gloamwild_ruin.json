@@ -1,0 +1,9 @@
+{
+  "type": "relicbound:realm_site",
+  "biomes": "#relicbound:is_gloamwild",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "realm": "gloamwild",
+  "arena": false
+}

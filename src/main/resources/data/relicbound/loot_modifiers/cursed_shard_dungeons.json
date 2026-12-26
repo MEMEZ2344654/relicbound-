@@ -1,0 +1,10 @@
+{
+  "type": "relicbound:artifact_drop",
+  "conditions": [],
+  "tables": [
+    "dungeon/chest/"
+  ],
+  "chance": 0.35,
+  "items": "relicbound:loot/cursed_shards",
+  "max_count": 2
+}

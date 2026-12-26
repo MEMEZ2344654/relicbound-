@@ -1,0 +1,24 @@
+{
+  "parent": "relicbound:progression/rootfather",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:cloud"
+    },
+    "title": {
+      "translate": "advancements.relicbound.skyreach.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.skyreach.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "entered": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "relicbound:skyreach"
+      }
+    }
+  }
+}

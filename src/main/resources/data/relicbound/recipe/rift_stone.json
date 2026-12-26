@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "O": "minecraft:obsidian",
+    "A": "minecraft:amethyst_shard",
+    "R": "relicbound:runesteel_ingot"
+  },
+  "pattern": [
+    "OAO",
+    "ARA",
+    "OAO"
+  ],
+  "result": {
+    "count": 4,
+    "id": "relicbound:rift_stone"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "relicbound:armor/unlock_skybreaker",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:unmade_fragment"
+    },
+    "title": {
+      "translate": "advancements.relicbound.unlock_umbral_sovereign.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.unlock_umbral_sovereign.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:unmade_fragment"
+          }
+        ]
+      }
+    }
+  }
+}

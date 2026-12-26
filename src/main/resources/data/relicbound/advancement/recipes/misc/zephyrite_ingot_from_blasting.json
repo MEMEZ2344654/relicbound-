@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_zephyrite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:raw_zephyrite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "relicbound:zephyrite_ingot_from_blasting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_zephyrite"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "relicbound:zephyrite_ingot_from_blasting"
+    ]
+  }
+}

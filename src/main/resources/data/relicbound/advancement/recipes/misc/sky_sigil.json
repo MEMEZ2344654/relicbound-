@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_wildheart": {
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:wildheart"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "relicbound:sky_sigil"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_wildheart"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "relicbound:sky_sigil"
+    ]
+  }
+}

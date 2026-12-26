@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "relicbound:block/glyph_stone_top",
+    "side": "relicbound:block/glyph_stone_1"
+  }
+}

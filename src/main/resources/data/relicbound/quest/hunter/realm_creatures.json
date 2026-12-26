@@ -1,0 +1,25 @@
+{
+  "givers": [
+    "hunter"
+  ],
+  "type": "slay",
+  "target": "#relicbound:realm_creatures",
+  "min_count": 10,
+  "max_count": 18,
+  "needs": {
+    "min_level": 15,
+    "village_level": 3
+  },
+  "rewards": {
+    "xp": 320,
+    "emeralds": 12,
+    "reputation": 14,
+    "prosperity": 18,
+    "items": [
+      {
+        "item": "relicbound:cursed_shard",
+        "count": 2
+      }
+    ]
+  }
+}

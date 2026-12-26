@@ -1,0 +1,9 @@
+{
+  "type": "relicbound:artifact_drop",
+  "conditions": [],
+  "tables": [
+    "dungeon/vault/"
+  ],
+  "chance": 0.12,
+  "items": "relicbound:artifacts"
+}

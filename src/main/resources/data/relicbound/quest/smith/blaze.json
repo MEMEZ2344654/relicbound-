@@ -1,0 +1,22 @@
+{
+  "givers": [
+    "blacksmith"
+  ],
+  "type": "gather",
+  "target": "minecraft:blaze_rod",
+  "min_count": 4,
+  "max_count": 8,
+  "needs": {
+    "min_level": 10,
+    "village_level": 2
+  },
+  "weight": 6,
+  "emeralds_per_item": 1.5,
+  "rewards": {
+    "xp": 140,
+    "emeralds": 4,
+    "reputation": 12,
+    "prosperity": 16,
+    "gear": 1
+  }
+}

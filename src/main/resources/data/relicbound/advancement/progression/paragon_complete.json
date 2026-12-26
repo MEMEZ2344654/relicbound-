@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/paragon",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:beacon"
+    },
+    "title": {
+      "translate": "advancements.relicbound.paragon_complete.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.paragon_complete.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

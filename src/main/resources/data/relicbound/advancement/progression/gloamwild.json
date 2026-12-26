@@ -1,0 +1,24 @@
+{
+  "parent": "relicbound:progression/rift_stone",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:gloamcap_block"
+    },
+    "title": {
+      "translate": "advancements.relicbound.gloamwild.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.gloamwild.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "entered": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "relicbound:gloamwild"
+      }
+    }
+  }
+}

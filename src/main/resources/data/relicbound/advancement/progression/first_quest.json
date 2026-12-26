@@ -1,0 +1,20 @@
+{
+  "parent": "relicbound:progression/first_village",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:sealed_parcel"
+    },
+    "title": {
+      "translate": "advancements.relicbound.first_quest.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.first_quest.description"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

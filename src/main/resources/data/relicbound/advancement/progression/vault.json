@@ -1,0 +1,20 @@
+{
+  "parent": "relicbound:progression/dungeon_gate",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:vault_key"
+    },
+    "title": {
+      "translate": "advancements.relicbound.vault.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.vault.description"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

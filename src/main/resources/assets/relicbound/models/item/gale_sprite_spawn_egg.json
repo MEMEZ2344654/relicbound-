@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "relicbound:item/gale_sprite_spawn_egg"
+  }
+}

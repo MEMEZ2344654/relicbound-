@@ -1,0 +1,20 @@
+{
+  "parent": "relicbound:progression/skyreach",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:gale_feather"
+    },
+    "title": {
+      "translate": "advancements.relicbound.fell_from_skyreach.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.fell_from_skyreach.description"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

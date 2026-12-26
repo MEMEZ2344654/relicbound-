@@ -1,0 +1,32 @@
+{
+  "parent": "relicbound:armor/unlock_emberforged",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:void_essence"
+    },
+    "title": {
+      "translate": "advancements.relicbound.unlock_voidwalker.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.unlock_voidwalker.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:ender_dragon"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

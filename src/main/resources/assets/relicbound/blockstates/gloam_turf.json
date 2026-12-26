@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "relicbound:block/gloam_turf"
+      },
+      {
+        "model": "relicbound:block/gloam_turf",
+        "y": 90
+      },
+      {
+        "model": "relicbound:block/gloam_turf",
+        "y": 180
+      },
+      {
+        "model": "relicbound:block/gloam_turf",
+        "y": 270
+      }
+    ]
+  }
+}

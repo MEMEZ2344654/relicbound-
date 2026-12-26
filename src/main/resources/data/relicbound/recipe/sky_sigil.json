@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "V": "relicbound:verdite_ingot",
+    "F": "minecraft:feather",
+    "H": "relicbound:wildheart"
+  },
+  "pattern": [
+    "FVF",
+    "VHV",
+    "FVF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:sky_sigil"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "slay",
+  "target": "relicbound:abyssal_watcher",
+  "needs": {
+    "min_level": 12,
+    "village_level": 4
+  },
+  "story": true,
+  "requires": "relicbound:sage/story_1",
+  "rewards": {
+    "xp": 500,
+    "emeralds": 10,
+    "reputation": 25,
+    "prosperity": 35,
+    "items": [
+      {
+        "item": "relicbound:fate_rune"
+      }
+    ]
+  }
+}

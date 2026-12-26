@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 910397908,
+    "spacing": 9,
+    "separation": 4,
+    "exclusion_zone": {
+      "chunk_count": 4,
+      "other_set": "relicbound:umbral_expanse_arena"
+    }
+  },
+  "structures": [
+    {
+      "structure": "relicbound:umbral_expanse_ruin",
+      "weight": 1
+    }
+  ]
+}

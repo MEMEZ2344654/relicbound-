@@ -1,0 +1,16 @@
+{
+  "givers": [
+    "steward",
+    "hunter"
+  ],
+  "type": "slay",
+  "target": "minecraft:zombie",
+  "min_count": 6,
+  "max_count": 12,
+  "rewards": {
+    "xp": 50,
+    "emeralds": 4,
+    "reputation": 8,
+    "prosperity": 10
+  }
+}

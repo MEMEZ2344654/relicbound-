@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "relicbound:block/umbral_crust_top",
+    "side": "relicbound:block/umbral_crust_side",
+    "bottom": "relicbound:block/umbral_rock"
+  }
+}

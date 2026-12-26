@@ -1,0 +1,26 @@
+{
+  "givers": [
+    "blacksmith"
+  ],
+  "type": "slay",
+  "target": "relicbound:cinderforge_colossus",
+  "needs": {
+    "min_level": 10,
+    "village_level": 2
+  },
+  "story": true,
+  "requires": "relicbound:smith/story_2",
+  "rewards": {
+    "xp": 500,
+    "emeralds": 10,
+    "reputation": 35,
+    "prosperity": 40,
+    "gear": 3,
+    "items": [
+      {
+        "item": "relicbound:honing_stone",
+        "count": 2
+      }
+    ]
+  }
+}

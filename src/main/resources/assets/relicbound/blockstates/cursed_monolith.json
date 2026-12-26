@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "kind=tyrant,state=ready": {
+      "model": "relicbound:block/cursed_monolith_tyrant_ready"
+    },
+    "kind=tyrant,state=awake": {
+      "model": "relicbound:block/cursed_monolith_tyrant_awake"
+    },
+    "kind=tyrant,state=spent": {
+      "model": "relicbound:block/cursed_monolith_tyrant_spent"
+    },
+    "kind=watcher,state=ready": {
+      "model": "relicbound:block/cursed_monolith_watcher_ready"
+    },
+    "kind=watcher,state=awake": {
+      "model": "relicbound:block/cursed_monolith_watcher_awake"
+    },
+    "kind=watcher,state=spent": {
+      "model": "relicbound:block/cursed_monolith_watcher_spent"
+    },
+    "kind=rootfather,state=ready": {
+      "model": "relicbound:block/cursed_monolith_rootfather_ready"
+    },
+    "kind=rootfather,state=awake": {
+      "model": "relicbound:block/cursed_monolith_rootfather_awake"
+    },
+    "kind=rootfather,state=spent": {
+      "model": "relicbound:block/cursed_monolith_rootfather_spent"
+    },
+    "kind=herald,state=ready": {
+      "model": "relicbound:block/cursed_monolith_herald_ready"
+    },
+    "kind=herald,state=awake": {
+      "model": "relicbound:block/cursed_monolith_herald_awake"
+    },
+    "kind=herald,state=spent": {
+      "model": "relicbound:block/cursed_monolith_herald_spent"
+    },
+    "kind=unmade,state=ready": {
+      "model": "relicbound:block/cursed_monolith_unmade_ready"
+    },
+    "kind=unmade,state=awake": {
+      "model": "relicbound:block/cursed_monolith_unmade_awake"
+    },
+    "kind=unmade,state=spent": {
+      "model": "relicbound:block/cursed_monolith_unmade_spent"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "givers": [
+    "merchant"
+  ],
+  "type": "gather",
+  "target": "minecraft:leather",
+  "min_count": 8,
+  "max_count": 16,
+  "emeralds_per_item": 0.3,
+  "rewards": {
+    "xp": 45,
+    "emeralds": 2,
+    "reputation": 8,
+    "prosperity": 10
+  }
+}

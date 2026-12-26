@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/first_village",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:oak_stairs"
+    },
+    "title": {
+      "translate": "advancements.relicbound.growing_village.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.growing_village.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

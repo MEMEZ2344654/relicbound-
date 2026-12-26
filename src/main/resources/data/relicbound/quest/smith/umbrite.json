@@ -1,0 +1,21 @@
+{
+  "givers": [
+    "blacksmith"
+  ],
+  "type": "gather",
+  "target": "relicbound:umbrite_ingot",
+  "min_count": 4,
+  "max_count": 6,
+  "needs": {
+    "min_level": 35,
+    "village_level": 3
+  },
+  "weight": 7,
+  "rewards": {
+    "xp": 600,
+    "emeralds": 20,
+    "reputation": 16,
+    "prosperity": 20,
+    "gear": 4
+  }
+}

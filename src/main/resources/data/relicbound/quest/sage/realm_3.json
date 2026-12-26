@@ -1,0 +1,30 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "slay",
+  "target": "relicbound:tempest_herald",
+  "needs": {
+    "min_level": 25,
+    "village_level": 3
+  },
+  "story": true,
+  "requires": "relicbound:sage/realm_2",
+  "rewards": {
+    "xp": 1300,
+    "emeralds": 25,
+    "reputation": 40,
+    "prosperity": 45,
+    "gear": 4,
+    "items": [
+      {
+        "item": "relicbound:scroll_of_insight",
+        "count": 2
+      },
+      {
+        "item": "relicbound:honing_stone",
+        "count": 2
+      }
+    ]
+  }
+}

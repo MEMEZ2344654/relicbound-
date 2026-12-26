@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "relicbound:gloam_spores",
+    "B": "relicbound:raw_verdite",
+    "C": "relicbound:glimmerbloom"
+  },
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:elder_seed"
+  }
+}

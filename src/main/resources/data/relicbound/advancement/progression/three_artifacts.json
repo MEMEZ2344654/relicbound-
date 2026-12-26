@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/first_artifact",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:grave_lantern"
+    },
+    "title": {
+      "translate": "advancements.relicbound.three_artifacts.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.three_artifacts.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

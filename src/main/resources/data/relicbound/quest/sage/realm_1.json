@@ -1,0 +1,25 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "gather",
+  "target": "relicbound:gloam_spores",
+  "min_count": 12,
+  "max_count": 12,
+  "needs": {
+    "min_level": 15,
+    "village_level": 3
+  },
+  "story": true,
+  "rewards": {
+    "xp": 350,
+    "emeralds": 10,
+    "reputation": 20,
+    "prosperity": 25,
+    "items": [
+      {
+        "item": "relicbound:scroll_of_insight"
+      }
+    ]
+  }
+}

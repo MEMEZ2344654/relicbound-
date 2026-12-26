@@ -1,0 +1,24 @@
+{
+  "parent": "relicbound:progression/tempest_herald",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:umbral_crystal"
+    },
+    "title": {
+      "translate": "advancements.relicbound.umbral_expanse.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.umbral_expanse.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "entered": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "relicbound:umbral_expanse"
+      }
+    }
+  }
+}

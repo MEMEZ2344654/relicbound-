@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/umbral_expanse",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:unmade_fragment"
+    },
+    "title": {
+      "translate": "advancements.relicbound.the_unmade.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.the_unmade.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

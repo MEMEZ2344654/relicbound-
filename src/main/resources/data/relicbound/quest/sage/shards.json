@@ -1,0 +1,19 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "gather",
+  "target": "relicbound:cursed_shard",
+  "min_count": 4,
+  "max_count": 8,
+  "needs": {
+    "village_level": 4
+  },
+  "emeralds_per_item": 0.8,
+  "rewards": {
+    "xp": 150,
+    "emeralds": 6,
+    "reputation": 14,
+    "prosperity": 18
+  }
+}

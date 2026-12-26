@@ -1,0 +1,17 @@
+{
+  "givers": [
+    "steward",
+    "farmer"
+  ],
+  "type": "gather",
+  "target": "minecraft:bread",
+  "min_count": 12,
+  "max_count": 24,
+  "emeralds_per_item": 0.2,
+  "rewards": {
+    "xp": 40,
+    "emeralds": 2,
+    "reputation": 8,
+    "prosperity": 14
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 910293179,
+    "spacing": 14,
+    "separation": 6
+  },
+  "structures": [
+    {
+      "structure": "relicbound:umbral_expanse_arena",
+      "weight": 1
+    }
+  ]
+}
