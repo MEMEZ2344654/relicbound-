@@ -1,0 +1,18 @@
+{
+  "givers": [
+    "hunter"
+  ],
+  "type": "slay",
+  "target": "#minecraft:skeletons",
+  "min_count": 8,
+  "max_count": 14,
+  "needs": {
+    "village_level": 3
+  },
+  "rewards": {
+    "xp": 70,
+    "emeralds": 5,
+    "reputation": 8,
+    "prosperity": 10
+  }
+}

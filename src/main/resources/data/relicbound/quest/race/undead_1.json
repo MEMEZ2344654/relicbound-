@@ -1,0 +1,25 @@
+{
+  "givers": [
+    "sage",
+    "guard"
+  ],
+  "type": "slay",
+  "target": "minecraft:husk",
+  "min_count": 6,
+  "max_count": 10,
+  "weight": 30,
+  "rewards": {
+    "xp": 130,
+    "emeralds": 5,
+    "reputation": 16,
+    "prosperity": 10,
+    "items": [
+      {
+        "item": "relicbound:night_essence"
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:undead"
+  }
+}

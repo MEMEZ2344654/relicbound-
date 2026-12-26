@@ -1,0 +1,19 @@
+{
+  "givers": [
+    "farmer",
+    "steward"
+  ],
+  "type": "slay",
+  "target": "minecraft:creeper",
+  "min_count": 4,
+  "max_count": 8,
+  "needs": {
+    "min_level": 4
+  },
+  "rewards": {
+    "xp": 70,
+    "emeralds": 5,
+    "reputation": 8,
+    "prosperity": 10
+  }
+}

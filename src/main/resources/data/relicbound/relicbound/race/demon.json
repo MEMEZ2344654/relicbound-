@@ -1,0 +1,158 @@
+{
+  "order": 120,
+  "rarity": "legendary",
+  "color": 16730666,
+  "icon": "minecraft:netherrack",
+  "trial": "in_the_nether",
+  "shop_prices": 0.2,
+  "affinity": {
+    "armor": "emberforged",
+    "artifact": "crown_of_ash"
+  },
+  "forms": [
+    {
+      "name": "demon",
+      "stats": {
+        "strength": 7,
+        "vitality": 4,
+        "agility": 2,
+        "wisdom": 1,
+        "luck": -3
+      },
+      "looks": [
+        "curved_horns",
+        "bat_wings"
+      ],
+      "skin": "demon",
+      "flight": 8
+    },
+    {
+      "name": "greater_demon",
+      "stats": {
+        "strength": 12,
+        "vitality": 7,
+        "agility": 4,
+        "wisdom": 3,
+        "luck": -3
+      },
+      "looks": [
+        "curved_horns",
+        "bat_wings",
+        "devil_tail"
+      ],
+      "skin": "demon",
+      "size": 1.04,
+      "flight": 15,
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "ember_foundry": 2
+        },
+        "trial": 40,
+        "items": [
+          {
+            "item": "relicbound:flame_essence",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "name": "demon_lord",
+      "stats": {
+        "strength": 18,
+        "vitality": 11,
+        "agility": 6,
+        "wisdom": 7,
+        "luck": -2
+      },
+      "looks": [
+        "ram_horns",
+        "great_bat_wings",
+        "devil_tail"
+      ],
+      "skin": "demon_lord",
+      "size": 1.08,
+      "flight": 30,
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:cinderforge_colossus": 2,
+          "minecraft:wither": 1
+        },
+        "trial": 100,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:flame_essence",
+            "count": 10
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "fireproof",
+      "immune": [
+        "minecraft:is_fire"
+      ]
+    },
+    {
+      "name": "infernal_might",
+      "level": 5,
+      "affixes": {
+        "hellwalker": 0.12
+      }
+    },
+    {
+      "name": "burning_aura",
+      "stage": 1,
+      "affixes": {
+        "ignite": 0.14,
+        "thornhide": 1
+      }
+    },
+    {
+      "name": "lord_of_hell",
+      "stage": 2,
+      "affixes": {
+        "damage": 0.08,
+        "executioner": 1
+      }
+    },
+    {
+      "name": "water_scars",
+      "weakness": true,
+      "when": "wet",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": -0.06,
+          "operation": "add_multiplied_base"
+        }
+      ],
+      "affixes": {
+        "damage": -0.1
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "name": "hellfire"
+    },
+    {
+      "name": "infernal_chains",
+      "stage": 1,
+      "level": 15
+    },
+    {
+      "name": "demon_lords_wrath",
+      "stage": 2,
+      "level": 35
+    }
+  ]
+}

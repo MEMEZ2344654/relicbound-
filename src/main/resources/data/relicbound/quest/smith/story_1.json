@@ -1,0 +1,19 @@
+{
+  "givers": [
+    "blacksmith"
+  ],
+  "type": "gather",
+  "target": "minecraft:diamond",
+  "min_count": 4,
+  "max_count": 4,
+  "needs": {
+    "village_level": 2
+  },
+  "story": true,
+  "rewards": {
+    "xp": 150,
+    "reputation": 15,
+    "prosperity": 20,
+    "gear": 2
+  }
+}

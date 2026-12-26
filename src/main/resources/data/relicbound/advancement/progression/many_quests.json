@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/first_quest",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:writable_book"
+    },
+    "title": {
+      "translate": "advancements.relicbound.many_quests.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.many_quests.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

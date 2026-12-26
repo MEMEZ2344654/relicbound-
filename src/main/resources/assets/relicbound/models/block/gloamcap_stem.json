@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "relicbound:block/gloamcap_stem_top",
+    "side": "relicbound:block/gloamcap_stem"
+  }
+}

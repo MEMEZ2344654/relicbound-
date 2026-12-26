@@ -1,0 +1,158 @@
+{
+  "order": 100,
+  "rarity": "epic",
+  "color": 13641792,
+  "icon": "minecraft:redstone",
+  "trial": "at_night",
+  "shop_prices": 0.1,
+  "affinity": {
+    "armor": "umbral_sovereign",
+    "artifact": "crimson_chalice",
+    "realm": "umbral_expanse"
+  },
+  "forms": [
+    {
+      "name": "vampire",
+      "stats": {
+        "strength": 5,
+        "vitality": 2,
+        "agility": 5,
+        "wisdom": 2
+      },
+      "skin": "vampire"
+    },
+    {
+      "name": "noble_vampire",
+      "stats": {
+        "strength": 9,
+        "precision": 1,
+        "vitality": 4,
+        "agility": 8,
+        "wisdom": 4,
+        "luck": 1
+      },
+      "looks": [
+        "bat_wings"
+      ],
+      "skin": "vampire",
+      "flight": 12,
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "forgotten_crypt": 2
+        },
+        "trial": 30,
+        "items": [
+          {
+            "item": "relicbound:night_essence",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "name": "vampire_lord",
+      "stats": {
+        "strength": 14,
+        "precision": 2,
+        "vitality": 7,
+        "agility": 12,
+        "wisdom": 7,
+        "luck": 3
+      },
+      "looks": [
+        "great_bat_wings"
+      ],
+      "skin": "vampire",
+      "flight": 25,
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:bloodthorn_tyrant": 2
+        },
+        "trial": 80,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:night_essence",
+            "count": 10
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "blood_thirst",
+      "affixes": {
+        "life_steal": 0.03
+      }
+    },
+    {
+      "name": "children_of_the_night",
+      "level": 5,
+      "when": "night",
+      "affixes": {
+        "damage": 0.08
+      },
+      "effects": {
+        "minecraft:night_vision": 0
+      },
+      "health_per_second": 0.15
+    },
+    {
+      "name": "cold_grace",
+      "stage": 1,
+      "when": "night",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.06,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:safe_fall_distance",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "name": "lord_of_the_night",
+      "stage": 2,
+      "affixes": {
+        "crit_chance": 0.06,
+        "crit_damage": 0.2
+      }
+    },
+    {
+      "name": "sun_curse",
+      "weakness": true,
+      "when": "sunlight",
+      "affixes": {
+        "damage": -0.12
+      },
+      "extra_damage": {
+        "minecraft:is_fire": 1.25
+      },
+      "burns": true
+    }
+  ],
+  "abilities": [
+    {
+      "name": "blood_drain"
+    },
+    {
+      "name": "bat_form",
+      "stage": 1,
+      "level": 15
+    },
+    {
+      "name": "crimson_night",
+      "stage": 2,
+      "level": 35
+    }
+  ]
+}

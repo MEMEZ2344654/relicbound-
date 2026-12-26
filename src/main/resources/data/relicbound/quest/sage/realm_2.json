@@ -1,0 +1,26 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "slay",
+  "target": "relicbound:rootfather",
+  "needs": {
+    "min_level": 15,
+    "village_level": 3
+  },
+  "story": true,
+  "requires": "relicbound:sage/realm_1",
+  "rewards": {
+    "xp": 900,
+    "emeralds": 20,
+    "reputation": 35,
+    "prosperity": 40,
+    "gear": 3,
+    "items": [
+      {
+        "item": "relicbound:fate_rune",
+        "count": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "givers": [
+    "steward",
+    "hunter"
+  ],
+  "type": "dungeon",
+  "target": "any",
+  "needs": {
+    "min_level": 5
+  },
+  "weight": 7,
+  "rewards": {
+    "xp": 220,
+    "emeralds": 10,
+    "reputation": 15,
+    "prosperity": 30,
+    "items": [
+      {
+        "item": "relicbound:rusted_key"
+      }
+    ]
+  }
+}
