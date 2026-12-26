@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:runesteel_ingot"
+    },
+    "title": {
+      "translate": "advancements.relicbound.root.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.root.description"
+    },
+    "background": "relicbound:block/armor_bench_side",
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:runesteel_ingot"
+          }
+        ]
+      }
+    }
+  }
+}

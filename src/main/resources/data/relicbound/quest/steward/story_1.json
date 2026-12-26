@@ -1,0 +1,16 @@
+{
+  "givers": [
+    "steward"
+  ],
+  "type": "gather",
+  "target": "#minecraft:planks",
+  "min_count": 48,
+  "max_count": 48,
+  "story": true,
+  "rewards": {
+    "xp": 80,
+    "emeralds": 6,
+    "reputation": 15,
+    "prosperity": 30
+  }
+}

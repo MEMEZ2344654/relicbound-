@@ -1,0 +1,25 @@
+{
+  "givers": [
+    "sage",
+    "merchant"
+  ],
+  "type": "gather",
+  "target": "minecraft:slime_ball",
+  "min_count": 6,
+  "max_count": 10,
+  "weight": 30,
+  "rewards": {
+    "xp": 130,
+    "emeralds": 6,
+    "reputation": 12,
+    "prosperity": 10,
+    "items": [
+      {
+        "item": "relicbound:fey_essence"
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:slime"
+  }
+}

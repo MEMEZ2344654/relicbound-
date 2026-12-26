@@ -1,0 +1,12 @@
+{
+  "type": "relicbound:key_drop",
+  "conditions": [],
+  "tables": [
+    "minecraft:entities/wither",
+    "minecraft:entities/warden",
+    "minecraft:entities/elder_guardian",
+    "minecraft:entities/ender_dragon"
+  ],
+  "chance": 0.6,
+  "item": "relicbound:runed_key"
+}

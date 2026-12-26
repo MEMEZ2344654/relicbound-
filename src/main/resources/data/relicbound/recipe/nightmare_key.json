@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "relicbound:runed_key",
+    "relicbound:void_essence",
+    "minecraft:netherite_scrap",
+    "minecraft:netherite_scrap"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:nightmare_key"
+  }
+}

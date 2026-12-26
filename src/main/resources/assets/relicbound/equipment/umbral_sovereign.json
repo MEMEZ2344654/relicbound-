@@ -1,0 +1,26 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "relicbound:umbral_sovereign"
+      },
+      {
+        "dyeable": {
+          "color_when_undyed": -15265249
+        },
+        "texture": "relicbound:umbral_sovereign_main"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "relicbound:umbral_sovereign"
+      },
+      {
+        "dyeable": {
+          "color_when_undyed": -15265249
+        },
+        "texture": "relicbound:umbral_sovereign_main"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "givers": [
+    "merchant"
+  ],
+  "type": "gather",
+  "target": "minecraft:gold_ingot",
+  "min_count": 16,
+  "max_count": 24,
+  "weight": 30,
+  "rewards": {
+    "xp": 420,
+    "reputation": 16,
+    "prosperity": 10,
+    "gear": 2,
+    "items": [
+      {
+        "item": "relicbound:wild_essence",
+        "count": 4
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:goblin",
+    "race_stage": 1
+  }
+}

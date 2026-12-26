@@ -1,0 +1,19 @@
+{
+  "givers": [
+    "blacksmith"
+  ],
+  "type": "gather",
+  "target": "#minecraft:coals",
+  "min_count": 24,
+  "max_count": 48,
+  "needs": {
+    "village_level": 2
+  },
+  "emeralds_per_item": 0.1,
+  "rewards": {
+    "xp": 45,
+    "emeralds": 2,
+    "reputation": 8,
+    "prosperity": 10
+  }
+}

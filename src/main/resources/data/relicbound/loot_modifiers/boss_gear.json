@@ -1,0 +1,17 @@
+{
+  "type": "relicbound:gear_drop",
+  "conditions": [],
+  "tables": [
+    "minecraft:entities/wither",
+    "minecraft:entities/warden",
+    "minecraft:entities/elder_guardian"
+  ],
+  "chance": 1.0,
+  "pools": [
+    {
+      "items": "relicbound:loot/fine",
+      "weight": 1
+    }
+  ],
+  "min_rank": 3
+}

@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:race/chosen",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:light_essence"
+    },
+    "title": {
+      "translate": "advancements.relicbound.race.evolved.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.race.evolved.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
