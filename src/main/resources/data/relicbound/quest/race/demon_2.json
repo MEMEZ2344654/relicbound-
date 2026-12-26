@@ -1,0 +1,28 @@
+{
+  "givers": [
+    "sage",
+    "guard"
+  ],
+  "type": "slay",
+  "target": "minecraft:wither_skeleton",
+  "min_count": 6,
+  "max_count": 10,
+  "weight": 30,
+  "rewards": {
+    "xp": 460,
+    "emeralds": 16,
+    "reputation": 18,
+    "prosperity": 10,
+    "gear": 3,
+    "items": [
+      {
+        "item": "relicbound:flame_essence",
+        "count": 3
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:demon",
+    "race_stage": 1
+  }
+}

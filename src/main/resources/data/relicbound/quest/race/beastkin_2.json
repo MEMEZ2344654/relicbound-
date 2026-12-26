@@ -1,0 +1,29 @@
+{
+  "givers": [
+    "farmer",
+    "hunter"
+  ],
+  "type": "slay",
+  "target": "relicbound:gloamstalker",
+  "min_count": 4,
+  "max_count": 7,
+  "needs": {
+    "min_level": 15,
+    "race": "relicbound:beastkin",
+    "race_stage": 1
+  },
+  "weight": 30,
+  "rewards": {
+    "xp": 420,
+    "emeralds": 12,
+    "reputation": 16,
+    "prosperity": 10,
+    "gear": 2,
+    "items": [
+      {
+        "item": "relicbound:wild_essence",
+        "count": 3
+      }
+    ]
+  }
+}

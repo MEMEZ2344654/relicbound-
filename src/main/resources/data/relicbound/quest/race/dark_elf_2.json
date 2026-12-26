@@ -1,0 +1,28 @@
+{
+  "givers": [
+    "hunter",
+    "sage"
+  ],
+  "type": "slay",
+  "target": "relicbound:wailing_shade",
+  "min_count": 5,
+  "max_count": 8,
+  "weight": 30,
+  "rewards": {
+    "xp": 380,
+    "emeralds": 12,
+    "reputation": 16,
+    "prosperity": 10,
+    "gear": 2,
+    "items": [
+      {
+        "item": "relicbound:night_essence",
+        "count": 3
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:dark_elf",
+    "race_stage": 1
+  }
+}

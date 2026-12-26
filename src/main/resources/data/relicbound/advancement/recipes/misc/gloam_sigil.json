@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_rune_plate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:rune_plate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "relicbound:gloam_sigil"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_rune_plate"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "relicbound:gloam_sigil"
+    ]
+  }
+}

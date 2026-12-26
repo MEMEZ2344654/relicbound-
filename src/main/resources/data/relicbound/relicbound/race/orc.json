@@ -1,0 +1,148 @@
+{
+  "order": 40,
+  "rarity": "uncommon",
+  "color": 6989898,
+  "icon": "minecraft:iron_axe",
+  "trial": "while_wounded",
+  "shop_prices": 0.05,
+  "affinity": {
+    "armor": "runesteel",
+    "artifact": "crimson_chalice"
+  },
+  "forms": [
+    {
+      "name": "orc",
+      "stats": {
+        "strength": 8,
+        "precision": -2,
+        "vitality": 6,
+        "wisdom": -6
+      },
+      "looks": [
+        "tusks"
+      ],
+      "skin": "orc",
+      "size": 1.04
+    },
+    {
+      "name": "high_orc",
+      "stats": {
+        "strength": 13,
+        "precision": -1,
+        "vitality": 9,
+        "wisdom": -5
+      },
+      "looks": [
+        "tusks"
+      ],
+      "skin": "orc",
+      "size": 1.05,
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "forgotten_crypt": 1
+        },
+        "trial": 20,
+        "items": [
+          {
+            "item": "relicbound:wild_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "orc_warlord",
+      "stats": {
+        "strength": 19,
+        "vitality": 14,
+        "agility": 2,
+        "wisdom": -4,
+        "luck": 1
+      },
+      "looks": [
+        "great_tusks",
+        "bone_spikes"
+      ],
+      "skin": "orc",
+      "size": 1.06,
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:bloodthorn_tyrant": 1
+        },
+        "trial": 60,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:wild_essence",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "raw_power",
+      "attributes": [
+        {
+          "attribute": "minecraft:attack_damage",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "name": "blood_in_the_air",
+      "level": 8,
+      "affixes": {
+        "berserker": 1
+      }
+    },
+    {
+      "name": "thick_hide",
+      "stage": 1,
+      "attributes": [
+        {
+          "attribute": "minecraft:knockback_resistance",
+          "amount": 0.1
+        }
+      ],
+      "affixes": {
+        "damage_reduction": 0.05
+      }
+    },
+    {
+      "name": "warlords_hunger",
+      "stage": 2,
+      "affixes": {
+        "life_steal": 0.035
+      }
+    },
+    {
+      "name": "simple_mind",
+      "weakness": true,
+      "extra_damage": {
+        "minecraft:witch_resistant_to": 1.25
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "name": "war_cry"
+    },
+    {
+      "name": "bone_crusher",
+      "stage": 1,
+      "level": 15
+    },
+    {
+      "name": "blood_rage",
+      "stage": 2,
+      "level": 35
+    }
+  ]
+}

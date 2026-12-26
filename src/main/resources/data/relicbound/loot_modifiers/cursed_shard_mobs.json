@@ -1,0 +1,9 @@
+{
+  "type": "relicbound:artifact_drop",
+  "conditions": [],
+  "tables": [
+    "entities/"
+  ],
+  "chance": 0.02,
+  "items": "relicbound:loot/cursed_shards"
+}

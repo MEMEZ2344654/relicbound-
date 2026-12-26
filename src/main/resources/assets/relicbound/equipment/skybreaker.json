@@ -1,0 +1,26 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "relicbound:skybreaker"
+      },
+      {
+        "dyeable": {
+          "color_when_undyed": -2298889
+        },
+        "texture": "relicbound:skybreaker_main"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "relicbound:skybreaker"
+      },
+      {
+        "dyeable": {
+          "color_when_undyed": -2298889
+        },
+        "texture": "relicbound:skybreaker_main"
+      }
+    ]
+  }
+}

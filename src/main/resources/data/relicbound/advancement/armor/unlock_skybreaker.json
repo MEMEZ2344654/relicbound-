@@ -1,0 +1,28 @@
+{
+  "parent": "relicbound:armor/unlock_gloamweaver",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:tempest_core"
+    },
+    "title": {
+      "translate": "advancements.relicbound.unlock_skybreaker.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.unlock_skybreaker.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:tempest_core"
+          }
+        ]
+      }
+    }
+  }
+}

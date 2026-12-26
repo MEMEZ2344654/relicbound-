@@ -1,0 +1,9 @@
+{
+  "type": "relicbound:key_drop",
+  "conditions": [],
+  "tables": [
+    "chests/"
+  ],
+  "chance": 0.03,
+  "item": "relicbound:runed_key"
+}
