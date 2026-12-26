@@ -1,0 +1,80 @@
+package com.relicbound.entity;
+
+import com.relicbound.Relicbound;
+import com.relicbound.boss.CinderforgeColossus;
+import com.relicbound.boss.Gravelord;
+import com.relicbound.boss.HollowArchmage;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.MobCategory;
+import net.minecraft.world.entity.decoration.ArmorStand;
+import net.minecraft.world.entity.monster.Monster;
+import net.minecraftforge.event.entity.EntityAttributeCreationEvent;
+import net.minecraftforge.eventbus.api.bus.BusGroup;
+import net.minecraftforge.registries.DeferredRegister;
+import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.registries.RegistryObject;
+
+/** Every entity added by the mod. */
+public final class ModEntities {
+    private static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, Relicbound.MOD_ID);
+
+    public static final RegistryObject<EntityType<ArmorDisplay>> ARMOR_DISPLAY = ENTITIES.register("armor_display",
+        () -> EntityType.Builder.<ArmorDisplay>of(ArmorDisplay::new, MobCategory.MISC)
+            .noLootTable()
+            .sized(0.5F, 1.975F)
+            .eyeHeight(1.7775F)
+            .clientTrackingRange(10)
+            .build(ENTITIES.key("armor_display")));
+
+    public static final RegistryObject<EntityType<MagicBolt>> MAGIC_BOLT = ENTITIES.register("magic_bolt",
+        () -> EntityType.Builder.<MagicBolt>of(MagicBolt::new, MobCategory.MISC)
+            .noLootTable()
+            .noSave()
+            .sized(0.5F, 0.5F)
+            .clientTrackingRange(6)
+            .updateInterval(2)
+            .build(ENTITIES.key("magic_bolt")));
+
+    // Mobs of the dungeons.
+    public static final RegistryObject<EntityType<Cryptbound>> CRYPTBOUND = monster("cryptbound", Cryptbound::new, 0.7F, 2.1F, 1.85F, false);
+    public static final RegistryObject<EntityType<WailingShade>> WAILING_SHADE = monster("wailing_shade", WailingShade::new, 0.7F, 1.8F, 1.5F, false);
+    public static final RegistryObject<EntityType<Slagling>> SLAGLING = monster("slagling", Slagling::new, 0.8F, 0.8F, 0.55F, true);
+    public static final RegistryObject<EntityType<ForgeSentinel>> FORGE_SENTINEL = monster("forge_sentinel", ForgeSentinel::new, 1.2F, 2.4F, 2.0F, true);
+    public static final RegistryObject<EntityType<RuneAcolyte>> RUNE_ACOLYTE = monster("rune_acolyte", RuneAcolyte::new, 0.6F, 2.0F, 1.75F, false);
+    public static final RegistryObject<EntityType<LivingTome>> LIVING_TOME = monster("living_tome", LivingTome::new, 0.7F, 0.7F, 0.4F, false);
+
+    // Bosses.
+    public static final RegistryObject<EntityType<Gravelord>> GRAVELORD = monster("gravelord", Gravelord::new, 1.3F, 3.3F, 2.9F, true);
+    public static final RegistryObject<EntityType<CinderforgeColossus>> CINDERFORGE_COLOSSUS = monster("cinderforge_colossus", CinderforgeColossus::new, 2.0F, 3.4F, 2.7F, true);
+    public static final RegistryObject<EntityType<HollowArchmage>> HOLLOW_ARCHMAGE = monster("hollow_archmage", HollowArchmage::new, 1.0F, 3.0F, 2.6F, true);
+
+    private ModEntities() {
+    }
+
+    public static void register(BusGroup modBusGroup) {
+        ENTITIES.register(modBusGroup);
+        EntityAttributeCreationEvent.BUS.addListener(ModEntities::addAttributes);
+    }
+
+    private static void addAttributes(EntityAttributeCreationEvent event) {
+        event.put(ARMOR_DISPLAY.get(), ArmorStand.createAttributes().build());
+        event.put(CRYPTBOUND.get(), Cryptbound.createAttributes().build());
+        event.put(WAILING_SHADE.get(), WailingShade.createAttributes().build());
+        event.put(SLAGLING.get(), Slagling.createAttributes().build());
+        event.put(FORGE_SENTINEL.get(), ForgeSentinel.createAttributes().build());
+        event.put(RUNE_ACOLYTE.get(), RuneAcolyte.createAttributes().build());
+        event.put(LIVING_TOME.get(), LivingTome.createAttributes().build());
+        event.put(GRAVELORD.get(), Gravelord.createAttributes().build());
+        event.put(CINDERFORGE_COLOSSUS.get(), CinderforgeColossus.createAttributes().build());
+        event.put(HOLLOW_ARCHMAGE.get(), HollowArchmage.createAttributes().build());
+    }
+
+    private static <T extends Monster> RegistryObject<EntityType<T>> monster(
+        String name, EntityType.EntityFactory<T> factory, float width, float height, float eyeHeight, boolean fireImmune
+    ) {
+        return ENTITIES.register(name, () -> {
+            EntityType.Builder<T> builder = EntityType.Builder.of(factory, MobCategory.MONSTER).sized(width, height).eyeHeight(eyeHeight).clientTrackingRange(10);
+            return (fireImmune ? builder.fireImmune() : builder).build(ENTITIES.key(name));
+        });
+    }
+}

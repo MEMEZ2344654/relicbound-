@@ -1,0 +1,27 @@
+{
+  "parent": "relicbound:armor/root",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:dungeon_gate"
+    },
+    "title": {
+      "translate": "advancements.relicbound.dungeon_gate.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.dungeon_gate.description"
+    }
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:dungeon_gate"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "entries": [
+    "relicbound:chest_gear",
+    "relicbound:mob_gear",
+    "relicbound:boss_gear",
+    "relicbound:rusted_key_mobs",
+    "relicbound:rusted_key_chests",
+    "relicbound:runed_key_chests",
+    "relicbound:runed_key_bosses",
+    "relicbound:nightmare_key_bosses",
+    "relicbound:roll_rarity"
+  ]
+}

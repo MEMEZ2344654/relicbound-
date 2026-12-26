@@ -1,0 +1,11 @@
+{
+  "values": [
+    "minecraft:elder_guardian",
+    "minecraft:ender_dragon",
+    "minecraft:warden",
+    "minecraft:wither",
+    "relicbound:gravelord",
+    "relicbound:cinderforge_colossus",
+    "relicbound:hollow_archmage"
+  ]
+}

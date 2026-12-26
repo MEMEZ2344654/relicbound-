@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "fixed=false,glyph=0": {
+      "model": "relicbound:block/glyph_stone_0"
+    },
+    "fixed=true,glyph=0": {
+      "model": "relicbound:block/glyph_stone_fixed_0"
+    },
+    "fixed=false,glyph=1": {
+      "model": "relicbound:block/glyph_stone_1"
+    },
+    "fixed=true,glyph=1": {
+      "model": "relicbound:block/glyph_stone_fixed_1"
+    },
+    "fixed=false,glyph=2": {
+      "model": "relicbound:block/glyph_stone_2"
+    },
+    "fixed=true,glyph=2": {
+      "model": "relicbound:block/glyph_stone_fixed_2"
+    },
+    "fixed=false,glyph=3": {
+      "model": "relicbound:block/glyph_stone_3"
+    },
+    "fixed=true,glyph=3": {
+      "model": "relicbound:block/glyph_stone_fixed_3"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/hollow_sanctum",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:nightmare_key"
+    },
+    "title": {
+      "translate": "advancements.relicbound.nightmare.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.nightmare.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

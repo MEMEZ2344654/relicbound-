@@ -1,0 +1,92 @@
+{
+  "armor_bench_forge": {
+    "subtitle": "subtitles.relicbound.armor_bench_forge",
+    "sounds": [
+      "relicbound:armor_bench_forge"
+    ]
+  },
+  "armor_bench_upgrade": {
+    "subtitle": "subtitles.relicbound.armor_bench_upgrade",
+    "sounds": [
+      "relicbound:armor_bench_upgrade"
+    ]
+  },
+  "armor_box_open": {
+    "subtitle": "subtitles.relicbound.armor_box_open",
+    "sounds": [
+      "relicbound:armor_box_open"
+    ]
+  },
+  "armor_box_close": {
+    "subtitle": "subtitles.relicbound.armor_box_close",
+    "sounds": [
+      "relicbound:armor_box_close"
+    ]
+  },
+  "precious_drop": {
+    "subtitle": "subtitles.relicbound.precious_drop",
+    "sounds": [
+      "relicbound:precious_drop"
+    ]
+  },
+  "level_up": {
+    "subtitle": "subtitles.relicbound.level_up",
+    "sounds": [
+      "relicbound:level_up"
+    ]
+  },
+  "skill_learned": {
+    "subtitle": "subtitles.relicbound.skill_learned",
+    "sounds": [
+      "relicbound:skill_learned"
+    ]
+  },
+  "gate_open": {
+    "subtitle": "subtitles.relicbound.gate_open",
+    "sounds": [
+      "relicbound:gate_open"
+    ]
+  },
+  "seal_broken": {
+    "subtitle": "subtitles.relicbound.seal_broken",
+    "sounds": [
+      "relicbound:seal_broken"
+    ]
+  },
+  "vault_open": {
+    "subtitle": "subtitles.relicbound.vault_open",
+    "sounds": [
+      "relicbound:vault_open"
+    ]
+  },
+  "dungeon_won": {
+    "subtitle": "subtitles.relicbound.dungeon_won",
+    "sounds": [
+      "relicbound:dungeon_won"
+    ]
+  },
+  "spoils_claimed": {
+    "subtitle": "subtitles.relicbound.spoils_claimed",
+    "sounds": [
+      "relicbound:spoils_claimed"
+    ]
+  },
+  "gravelord_roar": {
+    "subtitle": "subtitles.relicbound.gravelord_roar",
+    "sounds": [
+      "relicbound:gravelord_roar"
+    ]
+  },
+  "colossus_roar": {
+    "subtitle": "subtitles.relicbound.colossus_roar",
+    "sounds": [
+      "relicbound:colossus_roar"
+    ]
+  },
+  "archmage_roar": {
+    "subtitle": "subtitles.relicbound.archmage_roar",
+    "sounds": [
+      "relicbound:archmage_roar"
+    ]
+  }
+}
