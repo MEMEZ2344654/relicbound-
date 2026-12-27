@@ -1,0 +1,10 @@
+{
+  "values": [
+    "#minecraft:diamond_ores",
+    "#minecraft:emerald_ores",
+    "minecraft:ancient_debris",
+    "relicbound:verdite_ore",
+    "relicbound:zephyrite_ore",
+    "relicbound:umbrite_ore"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "sealed=false": {
+      "model": "relicbound:block/rune_barrier"
+    },
+    "sealed=true": {
+      "model": "relicbound:block/rune_barrier_sealed"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/cursed_shrine",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:cursed_heart"
+    },
+    "title": {
+      "translate": "advancements.relicbound.bloodthorn_tyrant.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.bloodthorn_tyrant.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/first_echo",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:worldsunder"
+    },
+    "title": {
+      "translate": "advancements.relicbound.last_echo.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.last_echo.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/growing_village",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:amethyst_cluster"
+    },
+    "title": {
+      "translate": "advancements.relicbound.thriving_village.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.thriving_village.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

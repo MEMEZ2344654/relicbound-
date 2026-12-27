@@ -1,0 +1,31 @@
+{
+  "values": [
+    "relicbound:runesteel_block",
+    "relicbound:armor_bench",
+    "relicbound:crypt_bricks",
+    "relicbound:cracked_crypt_bricks",
+    "relicbound:foundry_bricks",
+    "relicbound:cracked_foundry_bricks",
+    "relicbound:sanctum_bricks",
+    "relicbound:cracked_sanctum_bricks",
+    "relicbound:dungeon_gate",
+    "relicbound:rune_tile",
+    "relicbound:glyph_stone",
+    "relicbound:spike_trap",
+    "relicbound:flame_vent",
+    "relicbound:dart_launcher",
+    "relicbound:cursed_altar",
+    "relicbound:rift_stone",
+    "relicbound:gloamstone",
+    "relicbound:gloamstone_bricks",
+    "relicbound:verdite_ore",
+    "relicbound:skystone",
+    "relicbound:skystone_bricks",
+    "relicbound:zephyrite_ore",
+    "relicbound:umbral_rock",
+    "relicbound:umbral_crust",
+    "relicbound:umbral_bricks",
+    "relicbound:umbrite_ore",
+    "relicbound:umbral_crystal"
+  ]
+}

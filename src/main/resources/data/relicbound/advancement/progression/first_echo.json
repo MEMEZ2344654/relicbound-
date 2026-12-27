@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/the_unmade",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:cursed_monolith"
+    },
+    "title": {
+      "translate": "advancements.relicbound.first_echo.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.first_echo.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

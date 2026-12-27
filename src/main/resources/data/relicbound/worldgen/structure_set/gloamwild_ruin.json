@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 910382070,
+    "spacing": 9,
+    "separation": 4,
+    "exclusion_zone": {
+      "chunk_count": 4,
+      "other_set": "relicbound:gloamwild_arena"
+    }
+  },
+  "structures": [
+    {
+      "structure": "relicbound:gloamwild_ruin",
+      "weight": 1
+    }
+  ]
+}

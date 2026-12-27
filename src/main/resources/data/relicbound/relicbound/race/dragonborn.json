@@ -1,0 +1,376 @@
+{
+  "order": 140,
+  "rarity": "mythic",
+  "color": 15759914,
+  "icon": "minecraft:dragon_breath",
+  "trial": "worthy_prey",
+  "affinity": {
+    "armor": "skybreaker",
+    "artifact": "titans_fist",
+    "realm": "skyreach"
+  },
+  "forms": [
+    {
+      "name": "dragonborn",
+      "stats": {
+        "strength": 6,
+        "vitality": 6,
+        "agility": -2,
+        "wisdom": 1
+      },
+      "looks": [
+        "dragon_horns",
+        "dragon_tail",
+        "scales",
+        "bat_wings"
+      ],
+      "skin": "dragonborn",
+      "size": 1.02,
+      "flight": 8
+    },
+    {
+      "name": "draconic_guardian",
+      "stats": {
+        "strength": 10,
+        "vitality": 11,
+        "agility": -1,
+        "wisdom": 3,
+        "luck": 1
+      },
+      "looks": [
+        "dragon_horns",
+        "dragon_tail",
+        "scales",
+        "bat_wings"
+      ],
+      "skin": "dragonborn",
+      "size": 1.05,
+      "flight": 15,
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "ember_foundry": 2
+        },
+        "trial": 25,
+        "items": [
+          {
+            "item": "relicbound:flame_essence",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "name": "dragon_sovereign",
+      "stats": {
+        "strength": 16,
+        "precision": 2,
+        "vitality": 17,
+        "agility": 1,
+        "wisdom": 6,
+        "luck": 3
+      },
+      "looks": [
+        "dragon_horns",
+        "dragon_tail",
+        "scales",
+        "great_bat_wings"
+      ],
+      "skin": "dragonborn",
+      "size": 1.08,
+      "flight": 30,
+      "requirements": {
+        "level": 38,
+        "bosses": {
+          "relicbound:tempest_herald": 1,
+          "relicbound:rootfather": 1
+        },
+        "trial": 80,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:flame_essence",
+            "count": 10
+          },
+          {
+            "item": "minecraft:dragon_breath",
+            "count": 4
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "dragon_scales",
+      "attributes": [
+        {
+          "attribute": "minecraft:armor",
+          "amount": 2
+        },
+        {
+          "attribute": "minecraft:armor_toughness",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "name": "guardians_resolve",
+      "stage": 1,
+      "when": "healthy",
+      "attributes": [
+        {
+          "attribute": "minecraft:knockback_resistance",
+          "amount": 0.2
+        }
+      ],
+      "affixes": {
+        "damage_reduction": 0.08
+      }
+    },
+    {
+      "name": "sovereign_presence",
+      "stage": 2,
+      "affixes": {
+        "damage": 0.06,
+        "giant_slayer": 0.15
+      }
+    }
+  ],
+  "abilities": [],
+  "elements": [
+    {
+      "name": "fire",
+      "color": 15753258,
+      "icon": "minecraft:fire_charge",
+      "stats": {
+        "strength": 3,
+        "vitality": -2
+      },
+      "traits": [
+        {
+          "name": "inner_fire",
+          "extra_damage": {
+            "minecraft:is_fire": 0.4
+          }
+        },
+        {
+          "name": "searing_claws",
+          "level": 8,
+          "affixes": {
+            "ignite": 0.16
+          }
+        },
+        {
+          "name": "feed_the_flame",
+          "level": 20,
+          "when": "burning",
+          "affixes": {
+            "damage": 0.12
+          },
+          "health_per_second": 0.3
+        },
+        {
+          "name": "quenched",
+          "weakness": true,
+          "when": "wet",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": -0.08,
+              "operation": "add_multiplied_base"
+            }
+          ],
+          "affixes": {
+            "damage": -0.1
+          }
+        },
+        {
+          "name": "frostbitten",
+          "weakness": true,
+          "extra_damage": {
+            "minecraft:is_freezing": 1.6
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": "dragon_breath",
+          "stamina": 5
+        },
+        {
+          "name": "wing_buffet",
+          "level": 15,
+          "stamina": 30
+        },
+        {
+          "name": "sovereign_roar",
+          "level": 35,
+          "stamina": 65
+        }
+      ]
+    },
+    {
+      "name": "ice",
+      "color": 6998271,
+      "icon": "minecraft:blue_ice",
+      "stats": {
+        "vitality": 4,
+        "agility": -3
+      },
+      "traits": [
+        {
+          "name": "frozen_blood",
+          "immune": [
+            "minecraft:is_freezing"
+          ]
+        },
+        {
+          "name": "frost_claws",
+          "level": 8,
+          "affixes": {
+            "frost": 0.18
+          }
+        },
+        {
+          "name": "glacier_skin",
+          "level": 20,
+          "affixes": {
+            "damage_reduction": 0.07,
+            "chilling_guard": 0.15
+          }
+        },
+        {
+          "name": "melting",
+          "weakness": true,
+          "extra_damage": {
+            "minecraft:is_fire": 1.4
+          }
+        },
+        {
+          "name": "heat_stroke",
+          "weakness": true,
+          "when": "dry_heat",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": -0.07,
+              "operation": "add_multiplied_base"
+            }
+          ],
+          "affixes": {
+            "damage": -0.08
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": "frost_breath",
+          "stamina": 5
+        },
+        {
+          "name": "glacial_ward",
+          "level": 15,
+          "stamina": 35
+        },
+        {
+          "name": "absolute_zero",
+          "level": 35,
+          "stamina": 70
+        }
+      ]
+    },
+    {
+      "name": "lightning",
+      "color": 13148415,
+      "icon": "minecraft:lightning_rod",
+      "stats": {
+        "agility": 5,
+        "precision": 2,
+        "vitality": -4,
+        "strength": -2
+      },
+      "traits": [
+        {
+          "name": "storm_blood",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": 0.04,
+              "operation": "add_multiplied_base"
+            }
+          ],
+          "immune": [
+            "minecraft:is_lightning"
+          ]
+        },
+        {
+          "name": "static_claws",
+          "level": 8,
+          "attributes": [
+            {
+              "attribute": "minecraft:attack_speed",
+              "amount": 0.06,
+              "operation": "add_multiplied_base"
+            }
+          ],
+          "affixes": {
+            "crit_chance": 0.04
+          }
+        },
+        {
+          "name": "eye_of_the_storm",
+          "level": 20,
+          "when": "high_up",
+          "affixes": {
+            "damage": 0.1,
+            "crit_damage": 0.2
+          }
+        },
+        {
+          "name": "short_circuit",
+          "weakness": true,
+          "when": "wet",
+          "attributes": [
+            {
+              "attribute": "minecraft:armor",
+              "amount": -0.3,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:attack_speed",
+              "amount": -0.08,
+              "operation": "add_multiplied_base"
+            }
+          ]
+        },
+        {
+          "name": "thin_scales",
+          "weakness": true,
+          "extra_damage": {
+            "minecraft:is_explosion": 1.35
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": "arc_breath",
+          "stamina": 5
+        },
+        {
+          "name": "thunder_dash",
+          "level": 15,
+          "stamina": 25
+        },
+        {
+          "name": "storm_sovereign",
+          "level": 35,
+          "stamina": 70
+        }
+      ]
+    }
+  ]
+}

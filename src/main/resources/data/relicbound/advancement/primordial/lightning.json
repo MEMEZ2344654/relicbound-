@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/nightmare",
+  "display": {
+    "icon": {
+      "id": "relicbound:primordial_lightning"
+    },
+    "title": {
+      "translate": "advancements.relicbound.primordial.lightning.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.primordial.lightning.description"
+    },
+    "frame": "challenge",
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

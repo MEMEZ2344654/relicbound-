@@ -1,0 +1,26 @@
+{
+  "givers": [
+    "sage",
+    "steward"
+  ],
+  "type": "dungeon",
+  "target": "forgotten_crypt",
+  "weight": 30,
+  "rewards": {
+    "xp": 460,
+    "emeralds": 16,
+    "reputation": 20,
+    "prosperity": 10,
+    "gear": 3,
+    "items": [
+      {
+        "item": "relicbound:light_essence",
+        "count": 3
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:angel",
+    "race_stage": 1
+  }
+}

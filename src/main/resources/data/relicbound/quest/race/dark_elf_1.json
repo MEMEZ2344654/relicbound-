@@ -1,0 +1,25 @@
+{
+  "givers": [
+    "hunter",
+    "sage"
+  ],
+  "type": "slay",
+  "target": "minecraft:cave_spider",
+  "min_count": 6,
+  "max_count": 10,
+  "weight": 30,
+  "rewards": {
+    "xp": 140,
+    "emeralds": 5,
+    "reputation": 12,
+    "prosperity": 10,
+    "items": [
+      {
+        "item": "relicbound:night_essence"
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:dark_elf"
+  }
+}

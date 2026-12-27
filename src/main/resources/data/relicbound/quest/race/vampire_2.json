@@ -1,0 +1,28 @@
+{
+  "givers": [
+    "hunter",
+    "farmer"
+  ],
+  "type": "slay",
+  "target": "minecraft:phantom",
+  "min_count": 4,
+  "max_count": 6,
+  "weight": 30,
+  "rewards": {
+    "xp": 400,
+    "emeralds": 14,
+    "reputation": 16,
+    "prosperity": 10,
+    "gear": 3,
+    "items": [
+      {
+        "item": "relicbound:night_essence",
+        "count": 3
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:vampire",
+    "race_stage": 1
+  }
+}

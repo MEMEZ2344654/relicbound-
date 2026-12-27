@@ -1,0 +1,9 @@
+{
+  "type": "relicbound:realm_site",
+  "biomes": "#relicbound:is_umbral_expanse",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "realm": "umbral_expanse",
+  "arena": false
+}

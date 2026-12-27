@@ -1,0 +1,59 @@
+# Gradle and build output
+.gradle/
+build/
+bin/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Minecraft test runs and data generator caches
+run/
+run-*/
+src/generated/**/.cache/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+.factorypath
+*.launch
+
+# VS Code
+.vscode/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.token
+credentials*
+secrets*
+local.properties
+
+# Temporary files, logs and crash dumps
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+*.log
+logs/
+crash-reports/
+hs_err_pid*
+replay_pid*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

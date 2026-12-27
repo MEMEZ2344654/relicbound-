@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cursed_heart": {
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:cursed_heart"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "relicbound:ascension_core"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_cursed_heart"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "relicbound:ascension_core"
+    ]
+  }
+}

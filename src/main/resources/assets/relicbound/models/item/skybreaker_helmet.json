@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "relicbound:item/skybreaker_helmet",
+    "layer1": "relicbound:item/skybreaker_helmet_main",
+    "layer2": "relicbound:item/skybreaker_helmet_accent"
+  }
+}
