@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 220471983,
+    "spacing": 70,
+    "separation": 35
+  },
+  "structures": [
+    {
+      "structure": "relicbound:sky_shrine",
+      "weight": 1
+    }
+  ]
+}

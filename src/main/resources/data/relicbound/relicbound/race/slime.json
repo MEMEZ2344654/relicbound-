@@ -1,0 +1,163 @@
+{
+  "order": 80,
+  "rarity": "fortune",
+  "color": 5949680,
+  "icon": "minecraft:slime_ball",
+  "trial": "weakened_prey",
+  "affinity": {
+    "armor": "tidewarden",
+    "artifact": "misers_hand",
+    "realm": "gloamwild"
+  },
+  "forms": [
+    {
+      "name": "slime",
+      "stats": {
+        "strength": -4,
+        "vitality": 9,
+        "wisdom": 3,
+        "luck": 2
+      },
+      "looks": [
+        "droplets"
+      ],
+      "skin": "slime",
+      "size": 0.85
+    },
+    {
+      "name": "greater_slime",
+      "stats": {
+        "strength": -1,
+        "vitality": 14,
+        "agility": 1,
+        "wisdom": 5,
+        "luck": 4
+      },
+      "looks": [
+        "droplets",
+        "slime_mantle"
+      ],
+      "skin": "slime",
+      "size": 0.95,
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "ember_foundry": 1
+        },
+        "trial": 25,
+        "items": [
+          {
+            "item": "relicbound:fey_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "slime_sovereign",
+      "stats": {
+        "strength": 4,
+        "vitality": 20,
+        "agility": 3,
+        "wisdom": 9,
+        "luck": 7
+      },
+      "looks": [
+        "crown",
+        "slime_mantle"
+      ],
+      "skin": "slime_sovereign",
+      "size": 1.02,
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:abyssal_watcher": 1
+        },
+        "trial": 70,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:fey_essence",
+            "count": 8
+          },
+          {
+            "item": "minecraft:slime_block",
+            "count": 4
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "bouncy",
+      "attributes": [
+        {
+          "attribute": "minecraft:jump_strength",
+          "amount": 0.1,
+          "operation": "add_multiplied_base"
+        }
+      ],
+      "immune": [
+        "minecraft:is_fall"
+      ]
+    },
+    {
+      "name": "soft_body",
+      "level": 5,
+      "when": "wet",
+      "health_per_second": 0.25
+    },
+    {
+      "name": "dissolve",
+      "stage": 1,
+      "affixes": {
+        "sunder": 0.14
+      }
+    },
+    {
+      "name": "endless_body",
+      "stage": 2,
+      "affixes": {
+        "second_skin": 0.14,
+        "projectile_reduction": 0.15
+      }
+    },
+    {
+      "name": "evaporating",
+      "weakness": true,
+      "when": "dry_heat",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": -0.06,
+          "operation": "add_multiplied_base"
+        }
+      ],
+      "extra_damage": {
+        "minecraft:is_fire": 1.3
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "name": "acid_spit",
+      "stamina": 20
+    },
+    {
+      "name": "split",
+      "stage": 1,
+      "level": 15,
+      "stamina": 35
+    },
+    {
+      "name": "devour",
+      "stage": 2,
+      "level": 35,
+      "stamina": 45
+    }
+  ]
+}

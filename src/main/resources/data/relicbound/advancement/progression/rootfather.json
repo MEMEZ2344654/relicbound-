@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/gloamwild",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:wildheart"
+    },
+    "title": {
+      "translate": "advancements.relicbound.rootfather.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.rootfather.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

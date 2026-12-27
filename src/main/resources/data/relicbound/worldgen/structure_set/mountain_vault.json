@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 481920377,
+    "spacing": 90,
+    "separation": 45
+  },
+  "structures": [
+    {
+      "structure": "relicbound:mountain_vault",
+      "weight": 1
+    }
+  ]
+}

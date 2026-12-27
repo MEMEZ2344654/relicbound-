@@ -1,0 +1,164 @@
+{
+  "order": 110,
+  "rarity": "cursed",
+  "color": 14702202,
+  "icon": "minecraft:blaze_powder",
+  "trial": "burning_prey",
+  "shop_prices": 0.1,
+  "affinity": {
+    "armor": "emberforged",
+    "artifact": "crown_of_ash"
+  },
+  "forms": [
+    {
+      "name": "tiefling",
+      "stats": {
+        "strength": 3,
+        "precision": 2,
+        "agility": 3,
+        "wisdom": 5,
+        "luck": -5
+      },
+      "looks": [
+        "small_horns",
+        "devil_tail"
+      ],
+      "skin": "tiefling"
+    },
+    {
+      "name": "infernal_tiefling",
+      "stats": {
+        "strength": 6,
+        "precision": 4,
+        "vitality": 1,
+        "agility": 5,
+        "wisdom": 8,
+        "luck": -5
+      },
+      "looks": [
+        "curved_horns",
+        "devil_tail"
+      ],
+      "skin": "tiefling",
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "ember_foundry": 2
+        },
+        "trial": 25,
+        "items": [
+          {
+            "item": "relicbound:flame_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "hellborn_regent",
+      "stats": {
+        "strength": 11,
+        "precision": 6,
+        "vitality": 3,
+        "agility": 8,
+        "wisdom": 13,
+        "luck": -4
+      },
+      "looks": [
+        "curved_horns",
+        "devil_tail",
+        "bat_wings"
+      ],
+      "skin": "tiefling",
+      "flight": 20,
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:cinderforge_colossus": 2
+        },
+        "trial": 70,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:flame_essence",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "hell_blood",
+      "extra_damage": {
+        "minecraft:is_fire": 0.5
+      }
+    },
+    {
+      "name": "ember_hands",
+      "level": 5,
+      "affixes": {
+        "ignite": 0.14
+      }
+    },
+    {
+      "name": "spite",
+      "stage": 1,
+      "when": "wounded",
+      "affixes": {
+        "damage": 0.18
+      }
+    },
+    {
+      "name": "regents_flame",
+      "stage": 2,
+      "when": "burning",
+      "affixes": {
+        "damage": 0.15
+      },
+      "immune": [
+        "minecraft:is_fire"
+      ]
+    },
+    {
+      "name": "ill_omen",
+      "weakness": true,
+      "affixes": {
+        "rarity_find": -0.05
+      }
+    },
+    {
+      "name": "doused",
+      "weakness": true,
+      "when": "wet",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": -0.07,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    }
+  ],
+  "abilities": [
+    {
+      "name": "hellish_rebuke",
+      "stamina": 25
+    },
+    {
+      "name": "devils_bargain",
+      "stage": 1,
+      "level": 15,
+      "stamina": 45
+    },
+    {
+      "name": "infernal_gate",
+      "stage": 2,
+      "level": 35,
+      "stamina": 55
+    }
+  ]
+}

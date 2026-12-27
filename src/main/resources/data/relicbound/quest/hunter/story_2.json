@@ -1,0 +1,20 @@
+{
+  "givers": [
+    "hunter"
+  ],
+  "type": "slay",
+  "target": "relicbound:gravelord",
+  "needs": {
+    "min_level": 5,
+    "village_level": 3
+  },
+  "story": true,
+  "requires": "relicbound:hunter/story_1",
+  "rewards": {
+    "xp": 350,
+    "emeralds": 10,
+    "reputation": 25,
+    "prosperity": 30,
+    "gear": 2
+  }
+}

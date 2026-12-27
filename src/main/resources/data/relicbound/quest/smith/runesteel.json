@@ -1,0 +1,20 @@
+{
+  "givers": [
+    "blacksmith"
+  ],
+  "type": "gather",
+  "target": "relicbound:runesteel_ingot",
+  "min_count": 6,
+  "max_count": 10,
+  "needs": {
+    "village_level": 2
+  },
+  "weight": 7,
+  "rewards": {
+    "xp": 100,
+    "emeralds": 4,
+    "reputation": 12,
+    "prosperity": 16,
+    "gear": 1
+  }
+}

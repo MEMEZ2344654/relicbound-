@@ -1,0 +1,158 @@
+{
+  "order": 20,
+  "rarity": "rare",
+  "color": 10124000,
+  "icon": "minecraft:spider_eye",
+  "trial": "in_darkness",
+  "affinity": {
+    "armor": "voidwalker",
+    "artifact": "eye_of_the_abyss",
+    "realm": "umbral_expanse"
+  },
+  "forms": [
+    {
+      "name": "dark_elf",
+      "stats": {
+        "strength": 4,
+        "precision": 3,
+        "vitality": -3,
+        "agility": 6
+      },
+      "looks": [
+        "elf_ears"
+      ],
+      "skin": "dark_elf"
+    },
+    {
+      "name": "shade_elf",
+      "stats": {
+        "strength": 7,
+        "precision": 5,
+        "vitality": -2,
+        "agility": 10,
+        "wisdom": 2
+      },
+      "looks": [
+        "elf_ears"
+      ],
+      "skin": "dark_elf",
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "forgotten_crypt": 2
+        },
+        "trial": 25,
+        "items": [
+          {
+            "item": "relicbound:night_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "eclipse_elf",
+      "stats": {
+        "strength": 11,
+        "precision": 8,
+        "vitality": -1,
+        "agility": 14,
+        "wisdom": 4,
+        "luck": 2
+      },
+      "looks": [
+        "elf_ears",
+        "rune_marks"
+      ],
+      "skin": "dark_elf",
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:abyssal_watcher": 1
+        },
+        "trial": 70,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:night_essence",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "dark_sight",
+      "effects": {
+        "minecraft:night_vision": 0
+      }
+    },
+    {
+      "name": "ambusher",
+      "level": 5,
+      "when": "darkness",
+      "affixes": {
+        "damage": 0.08,
+        "crit_damage": 0.15
+      }
+    },
+    {
+      "name": "poisoned_blades",
+      "stage": 1,
+      "affixes": {
+        "venom": 0.12
+      }
+    },
+    {
+      "name": "one_with_shadow",
+      "stage": 2,
+      "when": "darkness",
+      "attributes": [
+        {
+          "attribute": "minecraft:sneaking_speed",
+          "amount": 0.4
+        }
+      ],
+      "affixes": {
+        "damage_reduction": 0.12
+      }
+    },
+    {
+      "name": "pale_eyes",
+      "weakness": true,
+      "when": "sunlight",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": -0.04,
+          "operation": "add_multiplied_base"
+        }
+      ],
+      "affixes": {
+        "damage": -0.12
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "name": "shadow_veil",
+      "stamina": 35
+    },
+    {
+      "name": "venom_fan",
+      "stage": 1,
+      "level": 15,
+      "stamina": 30
+    },
+    {
+      "name": "dance_of_shadows",
+      "stage": 2,
+      "level": 35,
+      "stamina": 50
+    }
+  ]
+}

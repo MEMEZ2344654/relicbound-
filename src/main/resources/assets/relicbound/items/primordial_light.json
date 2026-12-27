@@ -1,0 +1,8 @@
+{
+  "model": {
+    "type": "relicbound:primordial",
+    "base": "relicbound:item/primordial_light",
+    "element": "light"
+  },
+  "oversized_in_gui": false
+}

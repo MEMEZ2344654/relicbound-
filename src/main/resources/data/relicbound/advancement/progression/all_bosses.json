@@ -1,0 +1,26 @@
+{
+  "parent": "relicbound:progression/first_boss",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:dragon_head"
+    },
+    "title": {
+      "translate": "advancements.relicbound.all_bosses.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.all_bosses.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "relicbound:rewards/all_bosses"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "slay",
+  "target": "relicbound:slagling",
+  "min_count": 8,
+  "max_count": 12,
+  "weight": 30,
+  "rewards": {
+    "xp": 380,
+    "emeralds": 12,
+    "reputation": 16,
+    "prosperity": 10,
+    "gear": 2,
+    "items": [
+      {
+        "item": "relicbound:fey_essence",
+        "count": 3
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:slime",
+    "race_stage": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 716203945,
+    "separation": 8,
+    "spacing": 24
+  },
+  "structures": [
+    {
+      "structure": "relicbound:cursed_shrine_blood",
+      "weight": 1
+    },
+    {
+      "structure": "relicbound:cursed_shrine_abyss",
+      "weight": 1
+    }
+  ]
+}

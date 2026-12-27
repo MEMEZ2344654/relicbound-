@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "relicbound:item/bloodthorn_tyrant_spawn_egg"
+  }
+}

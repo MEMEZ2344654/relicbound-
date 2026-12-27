@@ -1,0 +1,20 @@
+{
+  "parent": "relicbound:progression/first_artifact",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:cursed_altar"
+    },
+    "title": {
+      "translate": "advancements.relicbound.artifact_upgraded.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.artifact_upgraded.description"
+    }
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

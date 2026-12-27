@@ -1,0 +1,33 @@
+{
+  "parent": "relicbound:armor/root",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:whispering_compass"
+    },
+    "title": {
+      "translate": "advancements.relicbound.cursed_shrine.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.cursed_shrine.description"
+    }
+  },
+  "criteria": {
+    "bastion": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#relicbound:cursed_shrines"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    }
+  }
+}

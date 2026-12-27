@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "G": "minecraft:glow_berries",
+    "R": "relicbound:rune_plate"
+  },
+  "pattern": [
+    "AGA",
+    "GRG",
+    "AGA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:gloam_sigil"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_crypt_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:crypt_bricks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "relicbound:cracked_crypt_bricks"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_crypt_bricks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "relicbound:cracked_crypt_bricks"
+    ]
+  }
+}
