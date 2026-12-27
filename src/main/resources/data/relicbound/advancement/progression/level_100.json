@@ -1,0 +1,26 @@
+{
+  "parent": "relicbound:progression/level_75",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:enchanted_golden_apple"
+    },
+    "title": {
+      "translate": "advancements.relicbound.level_100.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.level_100.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "relicbound:rewards/level_100"
+    ]
+  }
+}

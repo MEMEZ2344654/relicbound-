@@ -1,0 +1,25 @@
+{
+  "givers": [
+    "sage",
+    "guard"
+  ],
+  "type": "slay",
+  "target": "minecraft:magma_cube",
+  "min_count": 8,
+  "max_count": 12,
+  "weight": 30,
+  "rewards": {
+    "xp": 180,
+    "emeralds": 8,
+    "reputation": 16,
+    "prosperity": 10,
+    "items": [
+      {
+        "item": "relicbound:flame_essence"
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:demon"
+  }
+}

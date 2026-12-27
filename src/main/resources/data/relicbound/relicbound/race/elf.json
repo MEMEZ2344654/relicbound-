@@ -1,0 +1,476 @@
+{
+  "order": 10,
+  "rarity": "uncommon",
+  "color": 8312442,
+  "icon": "minecraft:oak_sapling",
+  "trial": "long_shot",
+  "affinity": {
+    "armor": "gloamweaver",
+    "artifact": "stormheart_idol",
+    "realm": "gloamwild"
+  },
+  "forms": [
+    {
+      "name": "elf",
+      "stats": {
+        "precision": 7,
+        "vitality": -4,
+        "agility": 5,
+        "wisdom": 2
+      },
+      "looks": [
+        "elf_ears"
+      ]
+    },
+    {
+      "name": "high_elf",
+      "stats": {
+        "strength": 1,
+        "precision": 12,
+        "vitality": -3,
+        "agility": 8,
+        "wisdom": 4
+      },
+      "looks": [
+        "elf_ears"
+      ],
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "forgotten_crypt": 1
+        },
+        "trial": 15,
+        "items": [
+          {
+            "item": "relicbound:fey_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "spirit_elf",
+      "stats": {
+        "strength": 2,
+        "precision": 17,
+        "vitality": -2,
+        "agility": 12,
+        "wisdom": 8,
+        "luck": 2
+      },
+      "looks": [
+        "elf_ears",
+        "crystal_crown"
+      ],
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:rootfather": 1
+        },
+        "trial": 40,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:fey_essence",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "keen_eye",
+      "affixes": {
+        "crit_chance": 0.04
+      }
+    },
+    {
+      "name": "forest_walker",
+      "level": 8,
+      "when": "forest",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.08,
+          "operation": "add_multiplied_base"
+        }
+      ],
+      "affixes": {
+        "damage_reduction": 0.05
+      }
+    },
+    {
+      "name": "long_draw",
+      "stage": 1,
+      "affixes": {
+        "sharpshooter": 1
+      }
+    },
+    {
+      "name": "spirit_step",
+      "stage": 2,
+      "attributes": [
+        {
+          "attribute": "minecraft:jump_strength",
+          "amount": 0.15,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:safe_fall_distance",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "name": "slender_bones",
+      "weakness": true,
+      "extra_damage": {
+        "minecraft:is_fall": 1.35,
+        "minecraft:is_explosion": 1.25
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "name": "windstep",
+      "stamina": 25
+    },
+    {
+      "name": "moonlit_volley",
+      "stage": 1,
+      "level": 15,
+      "stamina": 35
+    },
+    {
+      "name": "spirit_arrows",
+      "stage": 2,
+      "level": 35,
+      "stamina": 45
+    }
+  ],
+  "tree": [
+    {
+      "name": "thorn_snare",
+      "column": 1,
+      "row": 0,
+      "level": 5,
+      "cost": 2,
+      "ability": {
+        "name": "thorn_snare",
+        "stamina": 25
+      }
+    },
+    {
+      "name": "keen_instinct",
+      "column": 0,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "thorn_snare"
+      ],
+      "icon": "minecraft:spyglass",
+      "trait": {
+        "name": "keen_instinct",
+        "affixes": {
+          "crit_chance": 0.04
+        }
+      }
+    },
+    {
+      "name": "swift_feet",
+      "column": 2,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "thorn_snare"
+      ],
+      "icon": "minecraft:sugar",
+      "trait": {
+        "name": "swift_feet",
+        "attributes": [
+          {
+            "attribute": "minecraft:movement_speed",
+            "amount": 0.05,
+            "operation": "add_multiplied_base"
+          }
+        ]
+      }
+    },
+    {
+      "name": "greater_windstep",
+      "column": 0,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "keen_instinct"
+      ],
+      "upgrade": {
+        "ability": "windstep",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "starfall_arrow",
+      "column": 1,
+      "row": 2,
+      "level": 20,
+      "cost": 5,
+      "requires": [
+        "keen_instinct",
+        "swift_feet"
+      ],
+      "ability": {
+        "name": "starfall_arrow",
+        "stamina": 35
+      }
+    },
+    {
+      "name": "deep_reserves",
+      "column": 2,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "swift_feet"
+      ],
+      "icon": "minecraft:honey_bottle",
+      "trait": {
+        "name": "deep_reserves",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "cruel_precision",
+      "column": 0,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "greater_windstep",
+        "starfall_arrow"
+      ],
+      "icon": "minecraft:arrow",
+      "trait": {
+        "name": "cruel_precision",
+        "affixes": {
+          "crit_damage": 0.15
+        }
+      }
+    },
+    {
+      "name": "spring_legs",
+      "column": 2,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "deep_reserves",
+        "starfall_arrow"
+      ],
+      "icon": "minecraft:rabbit_foot",
+      "trait": {
+        "name": "spring_legs",
+        "attributes": [
+          {
+            "attribute": "minecraft:jump_strength",
+            "amount": 0.12,
+            "operation": "add_multiplied_base"
+          },
+          {
+            "attribute": "minecraft:safe_fall_distance",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "leaf_storm",
+      "column": 0,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "cruel_precision"
+      ],
+      "ability": {
+        "name": "leaf_storm",
+        "stamina": 45
+      }
+    },
+    {
+      "name": "greater_moonlit_volley",
+      "column": 1,
+      "row": 4,
+      "level": 45,
+      "cost": 6,
+      "requires": [
+        "cruel_precision",
+        "spring_legs"
+      ],
+      "upgrade": {
+        "ability": "moonlit_volley",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "gift_of_the_grove",
+      "column": 2,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "spring_legs"
+      ],
+      "ability": {
+        "name": "gift_of_the_grove",
+        "stamina": 45
+      }
+    },
+    {
+      "name": "long_arms",
+      "column": 0,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "leaf_storm",
+        "greater_moonlit_volley"
+      ],
+      "icon": "minecraft:stick",
+      "trait": {
+        "name": "long_arms",
+        "attributes": [
+          {
+            "attribute": "minecraft:entity_interaction_range",
+            "amount": 0.4
+          }
+        ]
+      }
+    },
+    {
+      "name": "slow_mending",
+      "column": 2,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "gift_of_the_grove",
+        "greater_moonlit_volley"
+      ],
+      "icon": "minecraft:glistering_melon_slice",
+      "trait": {
+        "name": "slow_mending",
+        "health_per_second": 0.12
+      }
+    },
+    {
+      "name": "greater_thorn_snare",
+      "column": 0,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "long_arms"
+      ],
+      "upgrade": {
+        "ability": "thorn_snare",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "silver_hunt",
+      "column": 1,
+      "row": 6,
+      "level": 80,
+      "cost": 12,
+      "requires": [
+        "long_arms",
+        "slow_mending"
+      ],
+      "ability": {
+        "name": "silver_hunt",
+        "stamina": 60
+      }
+    },
+    {
+      "name": "greater_spirit_arrows",
+      "column": 2,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "slow_mending"
+      ],
+      "upgrade": {
+        "ability": "spirit_arrows",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "battle_might",
+      "column": 0,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_thorn_snare",
+        "silver_hunt"
+      ],
+      "icon": "minecraft:diamond_sword",
+      "trait": {
+        "name": "battle_might",
+        "affixes": {
+          "damage": 0.06
+        }
+      }
+    },
+    {
+      "name": "arrow_ward",
+      "column": 2,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_spirit_arrows",
+        "silver_hunt"
+      ],
+      "icon": "minecraft:shield",
+      "trait": {
+        "name": "arrow_ward",
+        "affixes": {
+          "projectile_reduction": 0.1
+        }
+      }
+    },
+    {
+      "name": "wrath_of_the_elder_wood",
+      "column": 1,
+      "row": 8,
+      "level": 130,
+      "cost": 32,
+      "requires": [
+        "battle_might",
+        "arrow_ward"
+      ],
+      "ability": {
+        "name": "wrath_of_the_elder_wood",
+        "stamina": 105
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "givers": [
+    "hunter",
+    "sage"
+  ],
+  "type": "slay",
+  "target": "minecraft:witch",
+  "min_count": 2,
+  "max_count": 3,
+  "needs": {
+    "min_level": 8,
+    "village_level": 3
+  },
+  "weight": 6,
+  "rewards": {
+    "xp": 130,
+    "emeralds": 8,
+    "reputation": 12,
+    "prosperity": 10
+  }
+}

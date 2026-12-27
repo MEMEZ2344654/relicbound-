@@ -1,0 +1,810 @@
+{
+  "order": 60,
+  "rarity": "rare",
+  "color": 14192714,
+  "icon": "minecraft:rabbit_foot",
+  "trial": "while_sprinting",
+  "affinity": {
+    "armor": "tidewarden",
+    "artifact": "grave_lantern",
+    "realm": "gloamwild"
+  },
+  "forms": [
+    {
+      "name": "beastkin",
+      "stats": {
+        "strength": 4,
+        "vitality": 2,
+        "agility": 7,
+        "wisdom": -4
+      }
+    },
+    {
+      "name": "beast_warrior",
+      "stats": {
+        "strength": 7,
+        "precision": 1,
+        "vitality": 4,
+        "agility": 11,
+        "wisdom": -3,
+        "luck": 1
+      },
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "forgotten_crypt": 1
+        },
+        "trial": 25,
+        "items": [
+          {
+            "item": "relicbound:wild_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "primal_beast_lord",
+      "stats": {
+        "strength": 12,
+        "precision": 2,
+        "vitality": 7,
+        "agility": 16,
+        "wisdom": -2,
+        "luck": 2
+      },
+      "looks": [
+        "ruff"
+      ],
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:rootfather": 1
+        },
+        "trial": 70,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:wild_essence",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "fleet_of_foot",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.05,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:step_height",
+          "amount": 0.5
+        }
+      ]
+    },
+    {
+      "name": "claws",
+      "level": 8,
+      "attributes": [
+        {
+          "attribute": "minecraft:attack_speed",
+          "amount": 0.08,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    },
+    {
+      "name": "cat_reflexes",
+      "stage": 1,
+      "attributes": [
+        {
+          "attribute": "minecraft:safe_fall_distance",
+          "amount": 5
+        },
+        {
+          "attribute": "minecraft:jump_strength",
+          "amount": 0.12,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    },
+    {
+      "name": "pack_leader",
+      "stage": 2,
+      "when": "outnumbered",
+      "affixes": {
+        "damage": 0.15,
+        "damage_reduction": 0.1
+      }
+    },
+    {
+      "name": "wild_heart",
+      "weakness": true,
+      "extra_damage": {
+        "minecraft:is_fire": 1.35
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "name": "half_beast",
+      "stamina": 10
+    },
+    {
+      "name": "were_form",
+      "stage": 1,
+      "stamina": 20
+    }
+  ],
+  "element_kind": "animal",
+  "stamina": 100,
+  "elements": [
+    {
+      "name": "wolf",
+      "color": 11056328,
+      "icon": "minecraft:bone",
+      "stats": {
+        "strength": 1,
+        "agility": 1
+      },
+      "looks": [
+        "ears_pointed",
+        "tail_bushy"
+      ],
+      "fur": "wolf",
+      "traits": [
+        {
+          "name": "night_hunter_blood",
+          "level": 5,
+          "when": "night",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": 0.05,
+              "operation": "add_multiplied_base"
+            }
+          ],
+          "affixes": {
+            "damage": 0.06
+          }
+        },
+        {
+          "name": "half_wolf",
+          "when": "half_beast",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": 0.18,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:attack_damage",
+              "amount": 0.15,
+              "operation": "add_multiplied_base"
+            }
+          ]
+        },
+        {
+          "name": "were_wolf",
+          "stage": 1,
+          "when": "full_beast",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": 0.1,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:attack_damage",
+              "amount": 0.16,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:attack_speed",
+              "amount": 0.1,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:armor",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "name": "restless",
+          "weakness": true,
+          "when": "sunlight",
+          "affixes": {
+            "damage": -0.06
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": "feral_howl",
+          "level": 5,
+          "stamina": 35
+        }
+      ]
+    },
+    {
+      "name": "bear",
+      "color": 12089930,
+      "icon": "minecraft:honeycomb",
+      "stats": {
+        "strength": 3,
+        "vitality": 5,
+        "agility": -6
+      },
+      "looks": [
+        "ears_round",
+        "tail_stub"
+      ],
+      "fur": "bear",
+      "traits": [
+        {
+          "name": "thick_fur",
+          "level": 5,
+          "affixes": {
+            "damage_reduction": 0.05
+          },
+          "extra_damage": {
+            "minecraft:is_freezing": 0.4
+          }
+        },
+        {
+          "name": "half_bear",
+          "when": "half_beast",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": 0.1,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:attack_damage",
+              "amount": 0.22,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:knockback_resistance",
+              "amount": 0.2
+            }
+          ]
+        },
+        {
+          "name": "were_bear",
+          "stage": 1,
+          "when": "full_beast",
+          "attributes": [
+            {
+              "attribute": "minecraft:attack_damage",
+              "amount": 0.22,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:armor",
+              "amount": 6
+            },
+            {
+              "attribute": "minecraft:armor_toughness",
+              "amount": 2
+            },
+            {
+              "attribute": "minecraft:knockback_resistance",
+              "amount": 0.3
+            }
+          ]
+        },
+        {
+          "name": "heavy_paws",
+          "weakness": true,
+          "attributes": [
+            {
+              "attribute": "minecraft:attack_speed",
+              "amount": -0.1,
+              "operation": "add_multiplied_base"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "bear_slam",
+          "level": 5,
+          "stamina": 35
+        }
+      ]
+    },
+    {
+      "name": "tiger",
+      "color": 15768122,
+      "icon": "minecraft:rabbit_hide",
+      "stats": {
+        "strength": 3,
+        "precision": 3,
+        "vitality": -3
+      },
+      "looks": [
+        "ears_round",
+        "tail_long"
+      ],
+      "fur": "tiger",
+      "traits": [
+        {
+          "name": "stalker",
+          "level": 5,
+          "affixes": {
+            "crit_chance": 0.04
+          }
+        },
+        {
+          "name": "half_tiger",
+          "when": "half_beast",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": 0.15,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:attack_damage",
+              "amount": 0.18,
+              "operation": "add_multiplied_base"
+            }
+          ]
+        },
+        {
+          "name": "were_tiger",
+          "stage": 1,
+          "when": "full_beast",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": 0.08,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:attack_damage",
+              "amount": 0.2,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:jump_strength",
+              "amount": 0.15,
+              "operation": "add_multiplied_base"
+            }
+          ],
+          "affixes": {
+            "crit_chance": 0.06,
+            "crit_damage": 0.2
+          }
+        },
+        {
+          "name": "light_guard",
+          "weakness": true,
+          "attributes": [
+            {
+              "attribute": "minecraft:armor",
+              "amount": -0.15,
+              "operation": "add_multiplied_base"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "pounce",
+          "level": 5,
+          "stamina": 25
+        }
+      ]
+    },
+    {
+      "name": "fox",
+      "color": 15757370,
+      "icon": "minecraft:sweet_berries",
+      "stats": {
+        "strength": -3,
+        "agility": 4,
+        "vitality": -2,
+        "luck": 5
+      },
+      "looks": [
+        "ears_pointed",
+        "tail_bushy"
+      ],
+      "fur": "fox",
+      "traits": [
+        {
+          "name": "sly",
+          "level": 5,
+          "affixes": {
+            "rarity_find": 0.1
+          }
+        },
+        {
+          "name": "half_fox",
+          "when": "half_beast",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": 0.26,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:attack_damage",
+              "amount": 0.1,
+              "operation": "add_multiplied_base"
+            }
+          ]
+        },
+        {
+          "name": "were_fox",
+          "stage": 1,
+          "when": "full_beast",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": 0.16,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:attack_damage",
+              "amount": 0.14,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:attack_speed",
+              "amount": 0.14,
+              "operation": "add_multiplied_base"
+            }
+          ]
+        },
+        {
+          "name": "small_bones",
+          "weakness": true,
+          "extra_damage": {
+            "minecraft:is_fall": 1.25,
+            "minecraft:is_explosion": 1.3
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": "fox_trick",
+          "level": 5,
+          "stamina": 30
+        }
+      ]
+    }
+  ],
+  "tree": [
+    {
+      "name": "rending_claws",
+      "column": 1,
+      "row": 0,
+      "level": 5,
+      "cost": 2,
+      "ability": {
+        "name": "rending_claws",
+        "stamina": 20
+      }
+    },
+    {
+      "name": "heavy_hands",
+      "column": 0,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "rending_claws"
+      ],
+      "icon": "minecraft:iron_axe",
+      "trait": {
+        "name": "heavy_hands",
+        "attributes": [
+          {
+            "attribute": "minecraft:attack_damage",
+            "amount": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "name": "swift_feet",
+      "column": 2,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "rending_claws"
+      ],
+      "icon": "minecraft:sugar",
+      "trait": {
+        "name": "swift_feet",
+        "attributes": [
+          {
+            "attribute": "minecraft:movement_speed",
+            "amount": 0.05,
+            "operation": "add_multiplied_base"
+          }
+        ]
+      }
+    },
+    {
+      "name": "greater_rending_claws",
+      "column": 0,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "heavy_hands"
+      ],
+      "upgrade": {
+        "ability": "rending_claws",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "call_of_the_pack",
+      "column": 1,
+      "row": 2,
+      "level": 20,
+      "cost": 5,
+      "requires": [
+        "heavy_hands",
+        "swift_feet"
+      ],
+      "ability": {
+        "name": "call_of_the_pack",
+        "stamina": 45
+      }
+    },
+    {
+      "name": "deep_reserves",
+      "column": 2,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "swift_feet"
+      ],
+      "icon": "minecraft:honey_bottle",
+      "trait": {
+        "name": "deep_reserves",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "quick_hands",
+      "column": 0,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "greater_rending_claws",
+        "call_of_the_pack"
+      ],
+      "icon": "minecraft:golden_sword",
+      "trait": {
+        "name": "quick_hands",
+        "attributes": [
+          {
+            "attribute": "minecraft:attack_speed",
+            "amount": 0.08,
+            "operation": "add_multiplied_base"
+          }
+        ]
+      }
+    },
+    {
+      "name": "hearty",
+      "column": 2,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "deep_reserves",
+        "call_of_the_pack"
+      ],
+      "icon": "minecraft:golden_apple",
+      "trait": {
+        "name": "hearty",
+        "attributes": [
+          {
+            "attribute": "minecraft:max_health",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "primal_rush",
+      "column": 0,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "quick_hands"
+      ],
+      "ability": {
+        "name": "primal_rush",
+        "stamina": 30
+      }
+    },
+    {
+      "name": "greater_call_of_the_pack",
+      "column": 1,
+      "row": 4,
+      "level": 45,
+      "cost": 6,
+      "requires": [
+        "quick_hands",
+        "hearty"
+      ],
+      "upgrade": {
+        "ability": "call_of_the_pack",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "lick_wounds",
+      "column": 2,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "hearty"
+      ],
+      "ability": {
+        "name": "lick_wounds",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "cruel_precision",
+      "column": 0,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "primal_rush",
+        "greater_call_of_the_pack"
+      ],
+      "icon": "minecraft:arrow",
+      "trait": {
+        "name": "cruel_precision",
+        "affixes": {
+          "crit_damage": 0.15
+        }
+      }
+    },
+    {
+      "name": "slow_mending",
+      "column": 2,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "lick_wounds",
+        "greater_call_of_the_pack"
+      ],
+      "icon": "minecraft:glistering_melon_slice",
+      "trait": {
+        "name": "slow_mending",
+        "health_per_second": 0.12
+      }
+    },
+    {
+      "name": "greater_primal_rush",
+      "column": 0,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "cruel_precision"
+      ],
+      "upgrade": {
+        "ability": "primal_rush",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "apex_predator",
+      "column": 1,
+      "row": 6,
+      "level": 80,
+      "cost": 12,
+      "requires": [
+        "cruel_precision",
+        "slow_mending"
+      ],
+      "ability": {
+        "name": "apex_predator",
+        "stamina": 60
+      }
+    },
+    {
+      "name": "greater_lick_wounds",
+      "column": 2,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "slow_mending"
+      ],
+      "upgrade": {
+        "ability": "lick_wounds",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "killing_blow",
+      "column": 0,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_primal_rush",
+        "apex_predator"
+      ],
+      "icon": "minecraft:netherite_axe",
+      "trait": {
+        "name": "killing_blow",
+        "affixes": {
+          "executioner": 1
+        }
+      }
+    },
+    {
+      "name": "thick_skinned",
+      "column": 2,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_lick_wounds",
+        "apex_predator"
+      ],
+      "icon": "minecraft:leather",
+      "trait": {
+        "name": "thick_skinned",
+        "affixes": {
+          "damage_reduction": 0.05
+        }
+      }
+    },
+    {
+      "name": "spirit_of_the_wild",
+      "column": 1,
+      "row": 8,
+      "level": 130,
+      "cost": 32,
+      "requires": [
+        "killing_blow",
+        "thick_skinned"
+      ],
+      "ability": {
+        "name": "spirit_of_the_wild",
+        "stamina": 105
+      }
+    }
+  ]
+}

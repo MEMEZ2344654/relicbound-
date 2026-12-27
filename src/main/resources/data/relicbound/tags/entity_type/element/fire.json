@@ -1,0 +1,23 @@
+{
+  "values": [
+    {
+      "id": "minecraft:blaze",
+      "required": false
+    },
+    {
+      "id": "minecraft:magma_cube",
+      "required": false
+    },
+    {
+      "id": "minecraft:ghast",
+      "required": false
+    },
+    {
+      "id": "minecraft:strider",
+      "required": false
+    },
+    "relicbound:slagling",
+    "relicbound:forge_sentinel",
+    "relicbound:cinderforge_colossus"
+  ]
+}

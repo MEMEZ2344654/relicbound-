@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/first_village",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:shield"
+    },
+    "title": {
+      "translate": "advancements.relicbound.village_defender.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.village_defender.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

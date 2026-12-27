@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_umbral_rock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:umbral_rock"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "relicbound:umbral_bricks"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_umbral_rock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "relicbound:umbral_bricks"
+    ]
+  }
+}

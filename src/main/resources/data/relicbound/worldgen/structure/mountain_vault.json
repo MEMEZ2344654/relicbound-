@@ -1,0 +1,8 @@
+{
+  "type": "relicbound:primordial_site",
+  "biomes": "#relicbound:has_structure/mountain_vault",
+  "spawn_overrides": {},
+  "step": "underground_structures",
+  "terrain_adaptation": "none",
+  "element": "earth"
+}

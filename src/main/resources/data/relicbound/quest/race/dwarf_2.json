@@ -1,0 +1,27 @@
+{
+  "givers": [
+    "blacksmith"
+  ],
+  "type": "slay",
+  "target": "relicbound:forge_sentinel",
+  "min_count": 3,
+  "max_count": 5,
+  "weight": 30,
+  "rewards": {
+    "xp": 400,
+    "emeralds": 14,
+    "reputation": 18,
+    "prosperity": 10,
+    "gear": 3,
+    "items": [
+      {
+        "item": "relicbound:flame_essence",
+        "count": 3
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:dwarf",
+    "race_stage": 1
+  }
+}

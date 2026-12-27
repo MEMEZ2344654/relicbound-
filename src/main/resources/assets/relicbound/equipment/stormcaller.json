@@ -1,0 +1,26 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "relicbound:stormcaller"
+      },
+      {
+        "dyeable": {
+          "color_when_undyed": -2564376
+        },
+        "texture": "relicbound:stormcaller_main"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "relicbound:stormcaller"
+      },
+      {
+        "dyeable": {
+          "color_when_undyed": -2564376
+        },
+        "texture": "relicbound:stormcaller_main"
+      }
+    ]
+  }
+}

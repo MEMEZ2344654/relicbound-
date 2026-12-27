@@ -1,0 +1,26 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "relicbound:emberforged"
+      },
+      {
+        "dyeable": {
+          "color_when_undyed": -6411489
+        },
+        "texture": "relicbound:emberforged_main"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "relicbound:emberforged"
+      },
+      {
+        "dyeable": {
+          "color_when_undyed": -6411489
+        },
+        "texture": "relicbound:emberforged_main"
+      }
+    ]
+  }
+}

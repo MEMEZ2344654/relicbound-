@@ -1,0 +1,472 @@
+{
+  "order": 40,
+  "rarity": "uncommon",
+  "color": 6989898,
+  "icon": "minecraft:iron_axe",
+  "trial": "while_wounded",
+  "shop_prices": 0.05,
+  "affinity": {
+    "armor": "runesteel",
+    "artifact": "crimson_chalice"
+  },
+  "forms": [
+    {
+      "name": "orc",
+      "stats": {
+        "strength": 8,
+        "precision": -2,
+        "vitality": 6,
+        "wisdom": -6
+      },
+      "looks": [
+        "tusks"
+      ],
+      "skin": "orc",
+      "size": 1.04
+    },
+    {
+      "name": "high_orc",
+      "stats": {
+        "strength": 13,
+        "precision": -1,
+        "vitality": 9,
+        "wisdom": -5
+      },
+      "looks": [
+        "tusks"
+      ],
+      "skin": "orc",
+      "size": 1.05,
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "forgotten_crypt": 1
+        },
+        "trial": 20,
+        "items": [
+          {
+            "item": "relicbound:wild_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "orc_warlord",
+      "stats": {
+        "strength": 19,
+        "vitality": 14,
+        "agility": 2,
+        "wisdom": -4,
+        "luck": 1
+      },
+      "looks": [
+        "great_tusks",
+        "bone_spikes"
+      ],
+      "skin": "orc",
+      "size": 1.06,
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:bloodthorn_tyrant": 1
+        },
+        "trial": 60,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:wild_essence",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "raw_power",
+      "attributes": [
+        {
+          "attribute": "minecraft:attack_damage",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "name": "blood_in_the_air",
+      "level": 8,
+      "affixes": {
+        "berserker": 1
+      }
+    },
+    {
+      "name": "thick_hide",
+      "stage": 1,
+      "attributes": [
+        {
+          "attribute": "minecraft:knockback_resistance",
+          "amount": 0.1
+        }
+      ],
+      "affixes": {
+        "damage_reduction": 0.05
+      }
+    },
+    {
+      "name": "warlords_hunger",
+      "stage": 2,
+      "affixes": {
+        "life_steal": 0.035
+      }
+    },
+    {
+      "name": "simple_mind",
+      "weakness": true,
+      "extra_damage": {
+        "minecraft:witch_resistant_to": 1.25
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "name": "war_cry",
+      "stamina": 35
+    },
+    {
+      "name": "bone_crusher",
+      "stage": 1,
+      "level": 15,
+      "stamina": 30
+    },
+    {
+      "name": "blood_rage",
+      "stage": 2,
+      "level": 35,
+      "stamina": 70
+    }
+  ],
+  "tree": [
+    {
+      "name": "skull_toss",
+      "column": 1,
+      "row": 0,
+      "level": 5,
+      "cost": 2,
+      "ability": {
+        "name": "skull_toss",
+        "stamina": 20
+      }
+    },
+    {
+      "name": "heavy_hands",
+      "column": 0,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "skull_toss"
+      ],
+      "icon": "minecraft:iron_axe",
+      "trait": {
+        "name": "heavy_hands",
+        "attributes": [
+          {
+            "attribute": "minecraft:attack_damage",
+            "amount": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "name": "hearty",
+      "column": 2,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "skull_toss"
+      ],
+      "icon": "minecraft:golden_apple",
+      "trait": {
+        "name": "hearty",
+        "attributes": [
+          {
+            "attribute": "minecraft:max_health",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "greater_war_cry",
+      "column": 0,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "heavy_hands"
+      ],
+      "upgrade": {
+        "ability": "war_cry",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "savage_leap",
+      "column": 1,
+      "row": 2,
+      "level": 20,
+      "cost": 5,
+      "requires": [
+        "heavy_hands",
+        "hearty"
+      ],
+      "ability": {
+        "name": "savage_leap",
+        "stamina": 30
+      }
+    },
+    {
+      "name": "deep_reserves",
+      "column": 2,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "hearty"
+      ],
+      "icon": "minecraft:honey_bottle",
+      "trait": {
+        "name": "deep_reserves",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "cornered_beast",
+      "column": 0,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "greater_war_cry",
+        "savage_leap"
+      ],
+      "icon": "minecraft:bone",
+      "trait": {
+        "name": "cornered_beast",
+        "when": "wounded",
+        "affixes": {
+          "damage": 0.12
+        }
+      }
+    },
+    {
+      "name": "unshakable",
+      "column": 2,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "deep_reserves",
+        "savage_leap"
+      ],
+      "icon": "minecraft:obsidian",
+      "trait": {
+        "name": "unshakable",
+        "attributes": [
+          {
+            "attribute": "minecraft:knockback_resistance",
+            "amount": 0.15
+          }
+        ]
+      }
+    },
+    {
+      "name": "orcish_whirlwind",
+      "column": 0,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "cornered_beast"
+      ],
+      "ability": {
+        "name": "orcish_whirlwind",
+        "stamina": 50
+      }
+    },
+    {
+      "name": "greater_bone_crusher",
+      "column": 1,
+      "row": 4,
+      "level": 45,
+      "cost": 6,
+      "requires": [
+        "cornered_beast",
+        "unshakable"
+      ],
+      "upgrade": {
+        "ability": "bone_crusher",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "feast_of_battle",
+      "column": 2,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "unshakable"
+      ],
+      "ability": {
+        "name": "feast_of_battle",
+        "stamina": 45
+      }
+    },
+    {
+      "name": "quick_hands",
+      "column": 0,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "orcish_whirlwind",
+        "greater_bone_crusher"
+      ],
+      "icon": "minecraft:golden_sword",
+      "trait": {
+        "name": "quick_hands",
+        "attributes": [
+          {
+            "attribute": "minecraft:attack_speed",
+            "amount": 0.08,
+            "operation": "add_multiplied_base"
+          }
+        ]
+      }
+    },
+    {
+      "name": "thick_skinned",
+      "column": 2,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "feast_of_battle",
+        "greater_bone_crusher"
+      ],
+      "icon": "minecraft:leather",
+      "trait": {
+        "name": "thick_skinned",
+        "affixes": {
+          "damage_reduction": 0.05
+        }
+      }
+    },
+    {
+      "name": "greater_skull_toss",
+      "column": 0,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "quick_hands"
+      ],
+      "upgrade": {
+        "ability": "skull_toss",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "earth_shaker",
+      "column": 1,
+      "row": 6,
+      "level": 80,
+      "cost": 12,
+      "requires": [
+        "quick_hands",
+        "thick_skinned"
+      ],
+      "ability": {
+        "name": "earth_shaker",
+        "stamina": 60
+      }
+    },
+    {
+      "name": "greater_blood_rage",
+      "column": 2,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "thick_skinned"
+      ],
+      "upgrade": {
+        "ability": "blood_rage",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "killing_blow",
+      "column": 0,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_skull_toss",
+        "earth_shaker"
+      ],
+      "icon": "minecraft:netherite_axe",
+      "trait": {
+        "name": "killing_blow",
+        "affixes": {
+          "executioner": 1
+        }
+      }
+    },
+    {
+      "name": "second_wind",
+      "column": 2,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_blood_rage",
+        "earth_shaker"
+      ],
+      "icon": "minecraft:ghast_tear",
+      "trait": {
+        "name": "second_wind",
+        "when": "wounded",
+        "health_per_second": 0.5
+      }
+    },
+    {
+      "name": "avatar_of_war",
+      "column": 1,
+      "row": 8,
+      "level": 130,
+      "cost": 32,
+      "requires": [
+        "killing_blow",
+        "second_wind"
+      ],
+      "ability": {
+        "name": "avatar_of_war",
+        "stamina": 110
+      }
+    }
+  ]
+}

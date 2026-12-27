@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "minecraft:creeper",
+      "required": false
+    },
+    "relicbound:stormguard",
+    "relicbound:tempest_herald"
+  ]
+}
