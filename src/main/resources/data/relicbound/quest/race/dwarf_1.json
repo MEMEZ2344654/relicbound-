@@ -1,0 +1,24 @@
+{
+  "givers": [
+    "blacksmith"
+  ],
+  "type": "gather",
+  "target": "minecraft:raw_iron",
+  "min_count": 20,
+  "max_count": 32,
+  "weight": 30,
+  "rewards": {
+    "xp": 130,
+    "emeralds": 5,
+    "reputation": 14,
+    "prosperity": 10,
+    "items": [
+      {
+        "item": "relicbound:flame_essence"
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:dwarf"
+  }
+}

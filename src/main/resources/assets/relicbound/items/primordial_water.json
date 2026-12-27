@@ -1,0 +1,8 @@
+{
+  "model": {
+    "type": "relicbound:primordial",
+    "base": "relicbound:item/primordial_water",
+    "element": "water"
+  },
+  "oversized_in_gui": false
+}

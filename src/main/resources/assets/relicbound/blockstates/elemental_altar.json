@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "element=earth": {
+      "model": "relicbound:block/elemental_altar_earth"
+    },
+    "element=fire": {
+      "model": "relicbound:block/elemental_altar_fire"
+    },
+    "element=water": {
+      "model": "relicbound:block/elemental_altar_water"
+    },
+    "element=wind": {
+      "model": "relicbound:block/elemental_altar_wind"
+    },
+    "element=lightning": {
+      "model": "relicbound:block/elemental_altar_lightning"
+    },
+    "element=dark": {
+      "model": "relicbound:block/elemental_altar_dark"
+    },
+    "element=light": {
+      "model": "relicbound:block/elemental_altar_light"
+    }
+  }
+}

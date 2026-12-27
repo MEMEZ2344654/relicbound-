@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "relicbound:runesteel_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "relicbound:runesteel_ingot"
+  }
+}

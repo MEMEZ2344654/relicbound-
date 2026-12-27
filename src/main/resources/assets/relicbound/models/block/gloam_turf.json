@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "relicbound:block/gloam_turf_top",
+    "side": "relicbound:block/gloam_turf_side",
+    "bottom": "relicbound:block/gloam_soil"
+  }
+}

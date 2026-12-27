@@ -1,0 +1,12 @@
+{
+  "type": "relicbound:artifact_drop",
+  "conditions": [],
+  "tables": [
+    "relicbound:cursed/rootfather",
+    "relicbound:cursed/tempest_herald",
+    "relicbound:cursed/the_unmade",
+    "relicbound:cursed/echo"
+  ],
+  "chance": 0.35,
+  "items": "relicbound:loot/ascension_core"
+}

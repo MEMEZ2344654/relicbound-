@@ -1,0 +1,482 @@
+{
+  "order": 120,
+  "rarity": "legendary",
+  "color": 16730666,
+  "icon": "minecraft:netherrack",
+  "trial": "in_the_nether",
+  "shop_prices": 0.2,
+  "affinity": {
+    "armor": "emberforged",
+    "artifact": "crown_of_ash"
+  },
+  "forms": [
+    {
+      "name": "demon",
+      "stats": {
+        "strength": 7,
+        "vitality": 4,
+        "agility": 2,
+        "wisdom": 1,
+        "luck": -3
+      },
+      "looks": [
+        "curved_horns",
+        "bat_wings"
+      ],
+      "skin": "demon",
+      "flight": 8
+    },
+    {
+      "name": "greater_demon",
+      "stats": {
+        "strength": 12,
+        "vitality": 7,
+        "agility": 4,
+        "wisdom": 3,
+        "luck": -3
+      },
+      "looks": [
+        "curved_horns",
+        "bat_wings",
+        "devil_tail"
+      ],
+      "skin": "demon",
+      "size": 1.04,
+      "flight": 15,
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "ember_foundry": 2
+        },
+        "trial": 40,
+        "items": [
+          {
+            "item": "relicbound:flame_essence",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "name": "demon_lord",
+      "stats": {
+        "strength": 18,
+        "vitality": 11,
+        "agility": 6,
+        "wisdom": 7,
+        "luck": -2
+      },
+      "looks": [
+        "ram_horns",
+        "great_bat_wings",
+        "devil_tail"
+      ],
+      "skin": "demon_lord",
+      "size": 1.08,
+      "flight": 30,
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:cinderforge_colossus": 2,
+          "minecraft:wither": 1
+        },
+        "trial": 100,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:flame_essence",
+            "count": 10
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "fireproof",
+      "immune": [
+        "minecraft:is_fire"
+      ]
+    },
+    {
+      "name": "infernal_might",
+      "level": 5,
+      "affixes": {
+        "hellwalker": 0.12
+      }
+    },
+    {
+      "name": "burning_aura",
+      "stage": 1,
+      "affixes": {
+        "ignite": 0.14,
+        "thornhide": 1
+      }
+    },
+    {
+      "name": "lord_of_hell",
+      "stage": 2,
+      "affixes": {
+        "damage": 0.08,
+        "executioner": 1
+      }
+    },
+    {
+      "name": "water_scars",
+      "weakness": true,
+      "when": "wet",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": -0.06,
+          "operation": "add_multiplied_base"
+        }
+      ],
+      "affixes": {
+        "damage": -0.1
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "name": "hellfire",
+      "stamina": 25
+    },
+    {
+      "name": "infernal_chains",
+      "stage": 1,
+      "level": 15,
+      "stamina": 30
+    },
+    {
+      "name": "demon_lords_wrath",
+      "stage": 2,
+      "level": 35,
+      "stamina": 75
+    }
+  ],
+  "tree": [
+    {
+      "name": "brimstone_bolt",
+      "column": 1,
+      "row": 0,
+      "level": 5,
+      "cost": 2,
+      "ability": {
+        "name": "brimstone_bolt",
+        "stamina": 20
+      }
+    },
+    {
+      "name": "heavy_hands",
+      "column": 0,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "brimstone_bolt"
+      ],
+      "icon": "minecraft:iron_axe",
+      "trait": {
+        "name": "heavy_hands",
+        "attributes": [
+          {
+            "attribute": "minecraft:attack_damage",
+            "amount": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "name": "hearty",
+      "column": 2,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "brimstone_bolt"
+      ],
+      "icon": "minecraft:golden_apple",
+      "trait": {
+        "name": "hearty",
+        "attributes": [
+          {
+            "attribute": "minecraft:max_health",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "greater_hellfire",
+      "column": 0,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "heavy_hands"
+      ],
+      "upgrade": {
+        "ability": "hellfire",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "dreadful_presence",
+      "column": 1,
+      "row": 2,
+      "level": 20,
+      "cost": 5,
+      "requires": [
+        "heavy_hands",
+        "hearty"
+      ],
+      "ability": {
+        "name": "dreadful_presence",
+        "stamina": 35
+      }
+    },
+    {
+      "name": "deep_reserves",
+      "column": 2,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "hearty"
+      ],
+      "icon": "minecraft:honey_bottle",
+      "trait": {
+        "name": "deep_reserves",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "battle_might",
+      "column": 0,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "greater_hellfire",
+        "dreadful_presence"
+      ],
+      "icon": "minecraft:diamond_sword",
+      "trait": {
+        "name": "battle_might",
+        "affixes": {
+          "damage": 0.06
+        }
+      }
+    },
+    {
+      "name": "iron_skin",
+      "column": 2,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "deep_reserves",
+        "dreadful_presence"
+      ],
+      "icon": "minecraft:iron_chestplate",
+      "trait": {
+        "name": "iron_skin",
+        "attributes": [
+          {
+            "attribute": "minecraft:armor",
+            "amount": 2
+          },
+          {
+            "attribute": "minecraft:armor_toughness",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "magma_eruption",
+      "column": 0,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "battle_might"
+      ],
+      "ability": {
+        "name": "magma_eruption",
+        "stamina": 45
+      }
+    },
+    {
+      "name": "greater_infernal_chains",
+      "column": 1,
+      "row": 4,
+      "level": 45,
+      "cost": 6,
+      "requires": [
+        "battle_might",
+        "iron_skin"
+      ],
+      "upgrade": {
+        "ability": "infernal_chains",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "pact_of_ruin",
+      "column": 2,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "iron_skin"
+      ],
+      "ability": {
+        "name": "pact_of_ruin",
+        "stamina": 50
+      }
+    },
+    {
+      "name": "blood_tithe",
+      "column": 0,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "magma_eruption",
+        "greater_infernal_chains"
+      ],
+      "icon": "minecraft:redstone",
+      "trait": {
+        "name": "blood_tithe",
+        "affixes": {
+          "life_steal": 0.02
+        }
+      }
+    },
+    {
+      "name": "spiked_hide",
+      "column": 2,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "pact_of_ruin",
+        "greater_infernal_chains"
+      ],
+      "icon": "minecraft:cactus",
+      "trait": {
+        "name": "spiked_hide",
+        "affixes": {
+          "thornhide": 1
+        }
+      }
+    },
+    {
+      "name": "greater_brimstone_bolt",
+      "column": 0,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "blood_tithe"
+      ],
+      "upgrade": {
+        "ability": "brimstone_bolt",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "hellstorm",
+      "column": 1,
+      "row": 6,
+      "level": 80,
+      "cost": 12,
+      "requires": [
+        "blood_tithe",
+        "spiked_hide"
+      ],
+      "ability": {
+        "name": "hellstorm",
+        "stamina": 65
+      }
+    },
+    {
+      "name": "greater_demon_lords_wrath",
+      "column": 2,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "spiked_hide"
+      ],
+      "upgrade": {
+        "ability": "demon_lords_wrath",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "giantsbane",
+      "column": 0,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_brimstone_bolt",
+        "hellstorm"
+      ],
+      "icon": "minecraft:trident",
+      "trait": {
+        "name": "giantsbane",
+        "affixes": {
+          "giant_slayer": 0.12
+        }
+      }
+    },
+    {
+      "name": "thick_skinned",
+      "column": 2,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_demon_lords_wrath",
+        "hellstorm"
+      ],
+      "icon": "minecraft:leather",
+      "trait": {
+        "name": "thick_skinned",
+        "affixes": {
+          "damage_reduction": 0.05
+        }
+      }
+    },
+    {
+      "name": "apocalypse",
+      "column": 1,
+      "row": 8,
+      "level": 130,
+      "cost": 32,
+      "requires": [
+        "giantsbane",
+        "thick_skinned"
+      ],
+      "ability": {
+        "name": "apocalypse",
+        "stamina": 115
+      }
+    }
+  ]
+}

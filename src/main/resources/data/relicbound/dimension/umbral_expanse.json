@@ -1,0 +1,42 @@
+{
+  "type": "relicbound:umbral_expanse",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "relicbound:umbral_expanse",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "relicbound:umbral_wastes",
+          "parameters": {
+            "temperature": [
+              -1.0,
+              0.08
+            ],
+            "humidity": 0.0,
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "relicbound:crystal_rifts",
+          "parameters": {
+            "temperature": [
+              0.08,
+              1.0
+            ],
+            "humidity": 0.0,
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

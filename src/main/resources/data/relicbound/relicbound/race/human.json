@@ -1,0 +1,453 @@
+{
+  "order": 0,
+  "rarity": "common",
+  "color": 14726284,
+  "icon": "minecraft:book",
+  "trial": "finished_quest",
+  "shop_prices": -0.1,
+  "affinity": {
+    "armor": "runesteel",
+    "artifact": "hourglass_of_regret"
+  },
+  "forms": [
+    {
+      "name": "human",
+      "stats": {
+        "strength": 2,
+        "precision": 2,
+        "vitality": 2,
+        "agility": 2,
+        "wisdom": 4,
+        "luck": 3
+      }
+    },
+    {
+      "name": "high_human",
+      "stats": {
+        "strength": 4,
+        "precision": 4,
+        "vitality": 4,
+        "agility": 4,
+        "wisdom": 7,
+        "luck": 5
+      },
+      "requirements": {
+        "level": 15,
+        "reputation": 60,
+        "trial": 8,
+        "items": [
+          {
+            "item": "relicbound:light_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "ascended_human",
+      "stats": {
+        "strength": 7,
+        "precision": 7,
+        "vitality": 7,
+        "agility": 7,
+        "wisdom": 10,
+        "luck": 8
+      },
+      "looks": [
+        "halo"
+      ],
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:hollow_archmage": 1
+        },
+        "stories": [
+          "relicbound:steward/story_3"
+        ],
+        "trial": 20,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:light_essence",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "quick_learner",
+      "affixes": {
+        "experience": 0.1
+      }
+    },
+    {
+      "name": "good_neighbor",
+      "level": 8,
+      "affixes": {
+        "rarity_find": 0.06
+      }
+    },
+    {
+      "name": "stubborn_heart",
+      "stage": 1,
+      "when": "wounded",
+      "affixes": {
+        "damage_reduction": 0.15
+      }
+    },
+    {
+      "name": "beyond_limits",
+      "stage": 2,
+      "affixes": {
+        "damage": 0.08,
+        "crit_chance": 0.05
+      }
+    },
+    {
+      "name": "jack_of_all_trades",
+      "weakness": true
+    }
+  ],
+  "abilities": [
+    {
+      "name": "rally",
+      "stamina": 35
+    },
+    {
+      "name": "unbroken",
+      "stage": 1,
+      "level": 15,
+      "stamina": 55
+    },
+    {
+      "name": "limit_break",
+      "stage": 2,
+      "level": 35,
+      "stamina": 90
+    }
+  ],
+  "tree": [
+    {
+      "name": "valiant_charge",
+      "column": 1,
+      "row": 0,
+      "level": 5,
+      "cost": 2,
+      "ability": {
+        "name": "valiant_charge",
+        "stamina": 30
+      }
+    },
+    {
+      "name": "quick_study",
+      "column": 0,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "valiant_charge"
+      ],
+      "icon": "minecraft:book",
+      "trait": {
+        "name": "quick_study",
+        "affixes": {
+          "experience": 0.08
+        }
+      }
+    },
+    {
+      "name": "hearty",
+      "column": 2,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "valiant_charge"
+      ],
+      "icon": "minecraft:golden_apple",
+      "trait": {
+        "name": "hearty",
+        "attributes": [
+          {
+            "attribute": "minecraft:max_health",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "greater_rally",
+      "column": 0,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "quick_study"
+      ],
+      "upgrade": {
+        "ability": "rally",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "banner_of_hope",
+      "column": 1,
+      "row": 2,
+      "level": 20,
+      "cost": 5,
+      "requires": [
+        "quick_study",
+        "hearty"
+      ],
+      "ability": {
+        "name": "banner_of_hope",
+        "stamina": 45
+      }
+    },
+    {
+      "name": "deep_reserves",
+      "column": 2,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "hearty"
+      ],
+      "icon": "minecraft:honey_bottle",
+      "trait": {
+        "name": "deep_reserves",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "keen_instinct",
+      "column": 0,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "greater_rally",
+        "banner_of_hope"
+      ],
+      "icon": "minecraft:spyglass",
+      "trait": {
+        "name": "keen_instinct",
+        "affixes": {
+          "crit_chance": 0.04
+        }
+      }
+    },
+    {
+      "name": "iron_skin",
+      "column": 2,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "deep_reserves",
+        "banner_of_hope"
+      ],
+      "icon": "minecraft:iron_chestplate",
+      "trait": {
+        "name": "iron_skin",
+        "attributes": [
+          {
+            "attribute": "minecraft:armor",
+            "amount": 2
+          },
+          {
+            "attribute": "minecraft:armor_toughness",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "hundred_blades",
+      "column": 0,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "keen_instinct"
+      ],
+      "ability": {
+        "name": "hundred_blades",
+        "stamina": 45
+      }
+    },
+    {
+      "name": "greater_unbroken",
+      "column": 1,
+      "row": 4,
+      "level": 45,
+      "cost": 6,
+      "requires": [
+        "keen_instinct",
+        "iron_skin"
+      ],
+      "upgrade": {
+        "ability": "unbroken",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "iron_will",
+      "column": 2,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "iron_skin"
+      ],
+      "ability": {
+        "name": "iron_will",
+        "stamina": 50
+      }
+    },
+    {
+      "name": "battle_might",
+      "column": 0,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "hundred_blades",
+        "greater_unbroken"
+      ],
+      "icon": "minecraft:diamond_sword",
+      "trait": {
+        "name": "battle_might",
+        "affixes": {
+          "damage": 0.06
+        }
+      }
+    },
+    {
+      "name": "second_wind",
+      "column": 2,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "iron_will",
+        "greater_unbroken"
+      ],
+      "icon": "minecraft:ghast_tear",
+      "trait": {
+        "name": "second_wind",
+        "when": "wounded",
+        "health_per_second": 0.5
+      }
+    },
+    {
+      "name": "greater_valiant_charge",
+      "column": 0,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "battle_might"
+      ],
+      "upgrade": {
+        "ability": "valiant_charge",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "verdict_of_heroes",
+      "column": 1,
+      "row": 6,
+      "level": 80,
+      "cost": 12,
+      "requires": [
+        "battle_might",
+        "second_wind"
+      ],
+      "ability": {
+        "name": "verdict_of_heroes",
+        "stamina": 65
+      }
+    },
+    {
+      "name": "greater_limit_break",
+      "column": 2,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "second_wind"
+      ],
+      "upgrade": {
+        "ability": "limit_break",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "against_the_odds",
+      "column": 0,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_valiant_charge",
+        "verdict_of_heroes"
+      ],
+      "icon": "minecraft:goat_horn",
+      "trait": {
+        "name": "against_the_odds",
+        "when": "outnumbered",
+        "affixes": {
+          "damage": 0.1,
+          "damage_reduction": 0.06
+        }
+      }
+    },
+    {
+      "name": "last_breath",
+      "column": 2,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_limit_break",
+        "verdict_of_heroes"
+      ],
+      "icon": "minecraft:totem_of_undying",
+      "trait": {
+        "name": "last_breath",
+        "affixes": {
+          "last_stand": 0.1
+        }
+      }
+    },
+    {
+      "name": "legend_of_mankind",
+      "column": 1,
+      "row": 8,
+      "level": 130,
+      "cost": 32,
+      "requires": [
+        "against_the_odds",
+        "last_breath"
+      ],
+      "ability": {
+        "name": "legend_of_mankind",
+        "stamina": 110
+      }
+    }
+  ]
+}

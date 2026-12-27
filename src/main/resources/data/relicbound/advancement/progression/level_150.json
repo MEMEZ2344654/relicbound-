@@ -1,0 +1,26 @@
+{
+  "parent": "relicbound:progression/level_125",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:dragon_egg"
+    },
+    "title": {
+      "translate": "advancements.relicbound.level_150.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.level_150.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "relicbound:rewards/level_150"
+    ]
+  }
+}

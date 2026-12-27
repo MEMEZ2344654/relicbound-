@@ -1,0 +1,516 @@
+{
+  "order": 50,
+  "rarity": "common",
+  "color": 9357386,
+  "icon": "minecraft:gold_nugget",
+  "trial": "bigger_than_me",
+  "shop_prices": 0.15,
+  "affinity": {
+    "artifact": "misers_hand"
+  },
+  "forms": [
+    {
+      "name": "goblin",
+      "stats": {
+        "strength": -3,
+        "precision": 2,
+        "vitality": -4,
+        "agility": 6,
+        "luck": 8
+      },
+      "looks": [
+        "long_ears"
+      ],
+      "skin": "goblin",
+      "size": 0.8
+    },
+    {
+      "name": "hobgoblin",
+      "stats": {
+        "strength": 1,
+        "precision": 3,
+        "vitality": -1,
+        "agility": 8,
+        "wisdom": 1,
+        "luck": 9
+      },
+      "looks": [
+        "long_ears"
+      ],
+      "skin": "goblin",
+      "size": 0.9,
+      "requirements": {
+        "level": 8,
+        "trial": 15,
+        "items": [
+          {
+            "item": "relicbound:wild_essence",
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "goblin_lord",
+      "stats": {
+        "strength": 5,
+        "precision": 4,
+        "vitality": 3,
+        "agility": 10,
+        "wisdom": 3,
+        "luck": 12
+      },
+      "looks": [
+        "long_ears"
+      ],
+      "skin": "goblin",
+      "size": 0.95,
+      "requirements": {
+        "level": 20,
+        "dungeons": {
+          "ember_foundry": 1
+        },
+        "quests": 8,
+        "trial": 40,
+        "items": [
+          {
+            "item": "relicbound:wild_essence",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "name": "goblin_king",
+      "stats": {
+        "strength": 9,
+        "precision": 6,
+        "vitality": 7,
+        "agility": 13,
+        "wisdom": 5,
+        "luck": 18
+      },
+      "looks": [
+        "long_ears",
+        "crown"
+      ],
+      "skin": "goblin",
+      "size": 1.0,
+      "requirements": {
+        "level": 38,
+        "bosses": {
+          "relicbound:bloodthorn_tyrant": 1
+        },
+        "reputation": 120,
+        "trial": 80,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:wild_essence",
+            "count": 8
+          },
+          {
+            "item": "minecraft:gold_block",
+            "count": 4
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "sticky_fingers",
+      "affixes": {
+        "rarity_find": 0.12
+      }
+    },
+    {
+      "name": "slippery",
+      "level": 5,
+      "when": "wounded",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.18,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    },
+    {
+      "name": "gang_up",
+      "stage": 1,
+      "when": "with_friends",
+      "affixes": {
+        "damage": 0.1
+      }
+    },
+    {
+      "name": "giant_killer",
+      "stage": 2,
+      "affixes": {
+        "giant_slayer": 0.15
+      }
+    },
+    {
+      "name": "royal_treasury",
+      "stage": 3,
+      "affixes": {
+        "magnetism": 1,
+        "rarity_find": 0.15
+      }
+    },
+    {
+      "name": "small_and_squishy",
+      "weakness": true,
+      "extra_damage": {
+        "minecraft:is_explosion": 1.35,
+        "minecraft:is_fall": 1.2
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "name": "dirty_trick",
+      "stamina": 25
+    },
+    {
+      "name": "scrap_bomb",
+      "stage": 1,
+      "level": 8,
+      "stamina": 30
+    },
+    {
+      "name": "royal_decree",
+      "stage": 3,
+      "level": 38,
+      "stamina": 70
+    }
+  ],
+  "tree": [
+    {
+      "name": "rusty_knives",
+      "column": 1,
+      "row": 0,
+      "level": 5,
+      "cost": 2,
+      "ability": {
+        "name": "rusty_knives",
+        "stamina": 20
+      }
+    },
+    {
+      "name": "quick_hands",
+      "column": 0,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "rusty_knives"
+      ],
+      "icon": "minecraft:golden_sword",
+      "trait": {
+        "name": "quick_hands",
+        "attributes": [
+          {
+            "attribute": "minecraft:attack_speed",
+            "amount": 0.08,
+            "operation": "add_multiplied_base"
+          }
+        ]
+      }
+    },
+    {
+      "name": "swift_feet",
+      "column": 2,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "rusty_knives"
+      ],
+      "icon": "minecraft:sugar",
+      "trait": {
+        "name": "swift_feet",
+        "attributes": [
+          {
+            "attribute": "minecraft:movement_speed",
+            "amount": 0.05,
+            "operation": "add_multiplied_base"
+          }
+        ]
+      }
+    },
+    {
+      "name": "greater_dirty_trick",
+      "column": 0,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "quick_hands"
+      ],
+      "upgrade": {
+        "ability": "dirty_trick",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "stink_bomb",
+      "column": 1,
+      "row": 2,
+      "level": 20,
+      "cost": 5,
+      "requires": [
+        "quick_hands",
+        "swift_feet"
+      ],
+      "ability": {
+        "name": "stink_bomb",
+        "stamina": 30
+      }
+    },
+    {
+      "name": "deep_reserves",
+      "column": 2,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "swift_feet"
+      ],
+      "icon": "minecraft:honey_bottle",
+      "trait": {
+        "name": "deep_reserves",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "treasure_sense",
+      "column": 0,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "greater_dirty_trick",
+        "stink_bomb"
+      ],
+      "icon": "minecraft:gold_ingot",
+      "trait": {
+        "name": "treasure_sense",
+        "affixes": {
+          "rarity_find": 0.08
+        }
+      }
+    },
+    {
+      "name": "spring_legs",
+      "column": 2,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "deep_reserves",
+        "stink_bomb"
+      ],
+      "icon": "minecraft:rabbit_foot",
+      "trait": {
+        "name": "spring_legs",
+        "attributes": [
+          {
+            "attribute": "minecraft:jump_strength",
+            "amount": 0.12,
+            "operation": "add_multiplied_base"
+          },
+          {
+            "attribute": "minecraft:safe_fall_distance",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "rocket_boots",
+      "column": 0,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "treasure_sense"
+      ],
+      "ability": {
+        "name": "rocket_boots",
+        "stamina": 35
+      }
+    },
+    {
+      "name": "greater_scrap_bomb",
+      "column": 1,
+      "row": 4,
+      "level": 45,
+      "cost": 6,
+      "requires": [
+        "treasure_sense",
+        "spring_legs"
+      ],
+      "upgrade": {
+        "ability": "scrap_bomb",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "junk_armor",
+      "column": 2,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "spring_legs"
+      ],
+      "ability": {
+        "name": "junk_armor",
+        "stamina": 45
+      }
+    },
+    {
+      "name": "giantsbane",
+      "column": 0,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "rocket_boots",
+        "greater_scrap_bomb"
+      ],
+      "icon": "minecraft:trident",
+      "trait": {
+        "name": "giantsbane",
+        "affixes": {
+          "giant_slayer": 0.12
+        }
+      }
+    },
+    {
+      "name": "arrow_ward",
+      "column": 2,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "junk_armor",
+        "greater_scrap_bomb"
+      ],
+      "icon": "minecraft:shield",
+      "trait": {
+        "name": "arrow_ward",
+        "affixes": {
+          "projectile_reduction": 0.1
+        }
+      }
+    },
+    {
+      "name": "greater_rusty_knives",
+      "column": 0,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "giantsbane"
+      ],
+      "upgrade": {
+        "ability": "rusty_knives",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "bomb_party",
+      "column": 1,
+      "row": 6,
+      "level": 80,
+      "cost": 12,
+      "requires": [
+        "giantsbane",
+        "arrow_ward"
+      ],
+      "ability": {
+        "name": "bomb_party",
+        "stamina": 60
+      }
+    },
+    {
+      "name": "greater_royal_decree",
+      "column": 2,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "arrow_ward"
+      ],
+      "upgrade": {
+        "ability": "royal_decree",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "cruel_precision",
+      "column": 0,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_rusty_knives",
+        "bomb_party"
+      ],
+      "icon": "minecraft:arrow",
+      "trait": {
+        "name": "cruel_precision",
+        "affixes": {
+          "crit_damage": 0.15
+        }
+      }
+    },
+    {
+      "name": "last_breath",
+      "column": 2,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_royal_decree",
+        "bomb_party"
+      ],
+      "icon": "minecraft:totem_of_undying",
+      "trait": {
+        "name": "last_breath",
+        "affixes": {
+          "last_stand": 0.1
+        }
+      }
+    },
+    {
+      "name": "the_big_one",
+      "column": 1,
+      "row": 8,
+      "level": 130,
+      "cost": 32,
+      "requires": [
+        "cruel_precision",
+        "last_breath"
+      ],
+      "ability": {
+        "name": "the_big_one",
+        "stamina": 110
+      }
+    }
+  ]
+}

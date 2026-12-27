@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/nightmare",
+  "display": {
+    "icon": {
+      "id": "relicbound:primordial_water"
+    },
+    "title": {
+      "translate": "advancements.relicbound.primordial.water.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.primordial.water.description"
+    },
+    "frame": "challenge",
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "givers": [
+    "farmer"
+  ],
+  "type": "gather",
+  "target": "minecraft:honeycomb",
+  "min_count": 6,
+  "max_count": 12,
+  "needs": {
+    "village_level": 3
+  },
+  "emeralds_per_item": 0.4,
+  "rewards": {
+    "xp": 50,
+    "emeralds": 3,
+    "reputation": 8,
+    "prosperity": 10
+  }
+}

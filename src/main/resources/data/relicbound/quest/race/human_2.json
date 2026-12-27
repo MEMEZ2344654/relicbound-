@@ -1,0 +1,27 @@
+{
+  "givers": [
+    "sage",
+    "steward"
+  ],
+  "type": "dungeon",
+  "target": "hollow_sanctum",
+  "needs": {
+    "min_level": 20,
+    "race": "relicbound:human",
+    "race_stage": 1
+  },
+  "weight": 30,
+  "rewards": {
+    "xp": 420,
+    "emeralds": 14,
+    "reputation": 18,
+    "prosperity": 10,
+    "gear": 2,
+    "items": [
+      {
+        "item": "relicbound:light_essence",
+        "count": 3
+      }
+    ]
+  }
+}

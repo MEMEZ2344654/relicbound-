@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:blaze_powder",
+    "B": "minecraft:magma_cream",
+    "S": "minecraft:amethyst_shard"
+  },
+  "pattern": [
+    "ABA",
+    "BSB",
+    "ABA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:flame_essence"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/level_50",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:nether_star"
+    },
+    "title": {
+      "translate": "advancements.relicbound.paragon.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.paragon.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

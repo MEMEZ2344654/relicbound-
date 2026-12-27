@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "relicbound:item/gloamweaver_boots",
+    "layer1": "relicbound:item/gloamweaver_boots_main",
+    "layer2": "relicbound:item/gloamweaver_boots_accent"
+  }
+}

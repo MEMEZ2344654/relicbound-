@@ -1,0 +1,8 @@
+{
+  "type": "relicbound:primordial_site",
+  "biomes": "#relicbound:has_structure/drowned_shrine",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "element": "water"
+}
