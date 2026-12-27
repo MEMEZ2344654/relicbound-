@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/cursed_shrine",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:eye_of_the_abyss"
+    },
+    "title": {
+      "translate": "advancements.relicbound.abyssal_watcher.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.abyssal_watcher.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

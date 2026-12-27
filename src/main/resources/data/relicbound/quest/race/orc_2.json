@@ -1,0 +1,28 @@
+{
+  "givers": [
+    "hunter",
+    "guard"
+  ],
+  "type": "slay",
+  "target": "minecraft:ravager",
+  "min_count": 1,
+  "max_count": 2,
+  "weight": 30,
+  "rewards": {
+    "xp": 420,
+    "emeralds": 16,
+    "reputation": 18,
+    "prosperity": 10,
+    "gear": 2,
+    "items": [
+      {
+        "item": "relicbound:wild_essence",
+        "count": 3
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:orc",
+    "race_stage": 1
+  }
+}

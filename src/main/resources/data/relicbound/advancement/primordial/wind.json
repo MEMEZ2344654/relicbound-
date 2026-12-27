@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/nightmare",
+  "display": {
+    "icon": {
+      "id": "relicbound:primordial_wind"
+    },
+    "title": {
+      "translate": "advancements.relicbound.primordial.wind.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.primordial.wind.description"
+    },
+    "frame": "challenge",
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

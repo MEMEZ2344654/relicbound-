@@ -1,0 +1,25 @@
+{
+  "givers": [
+    "sage",
+    "steward"
+  ],
+  "type": "slay",
+  "target": "#minecraft:undead",
+  "min_count": 16,
+  "max_count": 24,
+  "weight": 30,
+  "rewards": {
+    "xp": 180,
+    "emeralds": 8,
+    "reputation": 18,
+    "prosperity": 10,
+    "items": [
+      {
+        "item": "relicbound:light_essence"
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:angel"
+  }
+}

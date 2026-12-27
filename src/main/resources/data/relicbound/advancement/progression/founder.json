@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/first_village",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:settlement_charter"
+    },
+    "title": {
+      "translate": "advancements.relicbound.founder.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.founder.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

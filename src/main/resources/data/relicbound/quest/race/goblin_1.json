@@ -1,0 +1,24 @@
+{
+  "givers": [
+    "merchant"
+  ],
+  "type": "gather",
+  "target": "minecraft:gold_nugget",
+  "min_count": 24,
+  "max_count": 40,
+  "weight": 30,
+  "rewards": {
+    "xp": 120,
+    "emeralds": 8,
+    "reputation": 10,
+    "prosperity": 10,
+    "items": [
+      {
+        "item": "relicbound:wild_essence"
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:goblin"
+  }
+}

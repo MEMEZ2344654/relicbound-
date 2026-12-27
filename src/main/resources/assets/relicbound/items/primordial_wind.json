@@ -1,0 +1,8 @@
+{
+  "model": {
+    "type": "relicbound:primordial",
+    "base": "relicbound:item/primordial_wind",
+    "element": "wind"
+  },
+  "oversized_in_gui": false
+}

@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "minecraft:silverfish",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_golem",
+      "required": false
+    },
+    {
+      "id": "minecraft:warden",
+      "required": false
+    },
+    "relicbound:mosshorn",
+    "relicbound:rootfather",
+    "relicbound:sporeling",
+    "relicbound:gloamstalker"
+  ]
+}

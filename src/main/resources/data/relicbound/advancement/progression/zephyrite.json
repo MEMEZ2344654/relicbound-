@@ -1,0 +1,27 @@
+{
+  "parent": "relicbound:progression/skyreach",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:zephyrite_ingot"
+    },
+    "title": {
+      "translate": "advancements.relicbound.zephyrite.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.zephyrite.description"
+    }
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:zephyrite_ingot"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "order": 50,
+  "rarity": "common",
+  "color": 9357386,
+  "icon": "minecraft:gold_nugget",
+  "trial": "bigger_than_me",
+  "shop_prices": 0.15,
+  "affinity": {
+    "artifact": "misers_hand"
+  },
+  "forms": [
+    {
+      "name": "goblin",
+      "stats": {
+        "strength": -3,
+        "precision": 2,
+        "vitality": -4,
+        "agility": 6,
+        "luck": 8
+      },
+      "looks": [
+        "long_ears"
+      ],
+      "skin": "goblin",
+      "size": 0.8
+    },
+    {
+      "name": "hobgoblin",
+      "stats": {
+        "strength": 1,
+        "precision": 3,
+        "vitality": -1,
+        "agility": 8,
+        "wisdom": 1,
+        "luck": 9
+      },
+      "looks": [
+        "long_ears"
+      ],
+      "skin": "goblin",
+      "size": 0.9,
+      "requirements": {
+        "level": 8,
+        "trial": 15,
+        "items": [
+          {
+            "item": "relicbound:wild_essence",
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "goblin_lord",
+      "stats": {
+        "strength": 5,
+        "precision": 4,
+        "vitality": 3,
+        "agility": 10,
+        "wisdom": 3,
+        "luck": 12
+      },
+      "looks": [
+        "long_ears"
+      ],
+      "skin": "goblin",
+      "size": 0.95,
+      "requirements": {
+        "level": 20,
+        "dungeons": {
+          "ember_foundry": 1
+        },
+        "quests": 8,
+        "trial": 40,
+        "items": [
+          {
+            "item": "relicbound:wild_essence",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "name": "goblin_king",
+      "stats": {
+        "strength": 9,
+        "precision": 6,
+        "vitality": 7,
+        "agility": 13,
+        "wisdom": 5,
+        "luck": 18
+      },
+      "looks": [
+        "long_ears",
+        "crown"
+      ],
+      "skin": "goblin",
+      "size": 1.0,
+      "requirements": {
+        "level": 38,
+        "bosses": {
+          "relicbound:bloodthorn_tyrant": 1
+        },
+        "reputation": 120,
+        "trial": 80,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:wild_essence",
+            "count": 8
+          },
+          {
+            "item": "minecraft:gold_block",
+            "count": 4
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "sticky_fingers",
+      "affixes": {
+        "rarity_find": 0.12
+      }
+    },
+    {
+      "name": "slippery",
+      "level": 5,
+      "when": "wounded",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.18,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    },
+    {
+      "name": "gang_up",
+      "stage": 1,
+      "when": "with_friends",
+      "affixes": {
+        "damage": 0.1
+      }
+    },
+    {
+      "name": "giant_killer",
+      "stage": 2,
+      "affixes": {
+        "giant_slayer": 0.15
+      }
+    },
+    {
+      "name": "royal_treasury",
+      "stage": 3,
+      "affixes": {
+        "magnetism": 1,
+        "rarity_find": 0.15
+      }
+    },
+    {
+      "name": "small_and_squishy",
+      "weakness": true,
+      "extra_damage": {
+        "minecraft:is_explosion": 1.35,
+        "minecraft:is_fall": 1.2
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "name": "dirty_trick",
+      "stamina": 25
+    },
+    {
+      "name": "scrap_bomb",
+      "stage": 1,
+      "level": 8,
+      "stamina": 30
+    },
+    {
+      "name": "royal_decree",
+      "stage": 3,
+      "level": 38,
+      "stamina": 70
+    }
+  ]
+}

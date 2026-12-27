@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "relicbound:block/sky_turf"
+      },
+      {
+        "model": "relicbound:block/sky_turf",
+        "y": 90
+      },
+      {
+        "model": "relicbound:block/sky_turf",
+        "y": 180
+      },
+      {
+        "model": "relicbound:block/sky_turf",
+        "y": 270
+      }
+    ]
+  }
+}
