@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:mastery/technique",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:umbrite_scythe"
+    },
+    "title": {
+      "translate": "advancements.relicbound.mastery.master.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.mastery.master.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

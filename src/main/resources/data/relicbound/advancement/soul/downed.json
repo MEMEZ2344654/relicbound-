@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:armor/root",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:bone"
+    },
+    "title": {
+      "translate": "advancements.relicbound.soul.downed.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.soul.downed.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

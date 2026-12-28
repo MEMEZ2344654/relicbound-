@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:armor/root",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:crimson_chalice"
+    },
+    "title": {
+      "translate": "advancements.relicbound.first_artifact.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.first_artifact.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

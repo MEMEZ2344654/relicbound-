@@ -1,0 +1,25 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "gather",
+  "target": "relicbound:phoenix_feather",
+  "min_count": 1,
+  "max_count": 1,
+  "needs": {
+    "village_level": 5,
+    "min_level": 25
+  },
+  "rewards": {
+    "xp": 500,
+    "emeralds": 20,
+    "reputation": 10,
+    "prosperity": 12,
+    "items": [
+      {
+        "item": "relicbound:resurrection_scroll",
+        "count": 2
+      }
+    ]
+  }
+}

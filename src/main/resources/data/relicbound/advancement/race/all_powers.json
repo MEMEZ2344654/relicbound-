@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:race/first_power",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:dragon_head"
+    },
+    "title": {
+      "translate": "advancements.relicbound.race.all_powers.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.race.all_powers.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

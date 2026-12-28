@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "relicbound:wild_essence",
+    "E": "relicbound:fey_essence",
+    "L": "relicbound:light_essence",
+    "F": "relicbound:flame_essence",
+    "N": "relicbound:night_essence",
+    "D": "minecraft:diamond",
+    "H": "relicbound:cursed_heart",
+    "I": "minecraft:netherite_ingot"
+  },
+  "pattern": [
+    "WEL",
+    "DHD",
+    "FIN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:ascension_core"
+  }
+}

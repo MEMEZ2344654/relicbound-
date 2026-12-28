@@ -1,0 +1,11 @@
+{
+  "values": [
+    {
+      "id": "minecraft:allay",
+      "required": false
+    },
+    "relicbound:living_tome",
+    "relicbound:rune_acolyte",
+    "relicbound:hollow_archmage"
+  ]
+}

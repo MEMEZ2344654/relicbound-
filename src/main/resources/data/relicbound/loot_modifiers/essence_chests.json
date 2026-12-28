@@ -1,0 +1,10 @@
+{
+  "type": "relicbound:artifact_drop",
+  "conditions": [],
+  "tables": [
+    "chests/"
+  ],
+  "chance": 0.2,
+  "items": "relicbound:race_essences",
+  "max_count": 2
+}

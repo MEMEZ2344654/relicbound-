@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": "relicbound:soul_fragment",
+    "B": "minecraft:blaze_powder",
+    "L": "relicbound:flame_essence",
+    "X": "minecraft:feather"
+  },
+  "pattern": [
+    "BFB",
+    "LXL",
+    "BFB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:phoenix_feather"
+  }
+}

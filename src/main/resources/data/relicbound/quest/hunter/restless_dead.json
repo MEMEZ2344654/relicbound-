@@ -1,0 +1,24 @@
+{
+  "givers": [
+    "hunter"
+  ],
+  "type": "slay",
+  "target": "minecraft:zombie",
+  "min_count": 15,
+  "max_count": 30,
+  "needs": {
+    "village_level": 3
+  },
+  "rewards": {
+    "xp": 160,
+    "emeralds": 8,
+    "reputation": 10,
+    "prosperity": 12,
+    "items": [
+      {
+        "item": "relicbound:soul_fragment",
+        "count": 2
+      }
+    ]
+  }
+}

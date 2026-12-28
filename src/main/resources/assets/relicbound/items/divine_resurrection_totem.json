@@ -1,0 +1,21 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "gui"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "relicbound:item/divine_resurrection_totem"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "relicbound:item/divine_resurrection_totem_3d"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "givers": [
+    "blacksmith"
+  ],
+  "type": "gather",
+  "target": "relicbound:runesteel_hammer",
+  "min_count": 1,
+  "max_count": 1,
+  "needs": {
+    "village_level": 3
+  },
+  "rewards": {
+    "xp": 220,
+    "emeralds": 14,
+    "reputation": 10,
+    "prosperity": 12
+  }
+}

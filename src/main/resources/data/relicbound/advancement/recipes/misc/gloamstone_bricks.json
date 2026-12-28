@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_gloamstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "relicbound:gloamstone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "relicbound:gloamstone_bricks"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_gloamstone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "relicbound:gloamstone_bricks"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "relicbound:realm_site",
+  "biomes": "#relicbound:is_skyreach",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "realm": "skyreach",
+  "arena": true
+}

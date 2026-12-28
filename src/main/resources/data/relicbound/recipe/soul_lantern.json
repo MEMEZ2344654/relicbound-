@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "relicbound:runesteel_ingot",
+    "F": "relicbound:soul_fragment",
+    "L": "minecraft:soul_lantern"
+  },
+  "pattern": [
+    " R ",
+    "FLF",
+    " R "
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:soul_lantern"
+  }
+}

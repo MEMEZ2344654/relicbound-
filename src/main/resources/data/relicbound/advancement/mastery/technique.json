@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:mastery/combo",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:runesteel_greatsword"
+    },
+    "title": {
+      "translate": "advancements.relicbound.mastery.technique.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.mastery.technique.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

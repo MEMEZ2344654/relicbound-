@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/ember_foundry",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:hollow_scepter"
+    },
+    "title": {
+      "translate": "advancements.relicbound.hollow_sanctum.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.hollow_sanctum.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

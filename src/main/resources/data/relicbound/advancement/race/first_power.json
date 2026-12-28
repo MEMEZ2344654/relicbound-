@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:race/chosen",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:enchanted_book"
+    },
+    "title": {
+      "translate": "advancements.relicbound.race.first_power.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.race.first_power.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

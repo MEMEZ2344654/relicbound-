@@ -1,0 +1,24 @@
+{
+  "givers": [
+    "farmer"
+  ],
+  "type": "gather",
+  "target": "minecraft:beetroot",
+  "min_count": 16,
+  "max_count": 24,
+  "weight": 30,
+  "rewards": {
+    "xp": 130,
+    "emeralds": 5,
+    "reputation": 18,
+    "prosperity": 10,
+    "items": [
+      {
+        "item": "relicbound:night_essence"
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:vampire"
+  }
+}

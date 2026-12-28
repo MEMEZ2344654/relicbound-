@@ -1,0 +1,468 @@
+{
+  "order": 90,
+  "rarity": "epic",
+  "color": 8251616,
+  "icon": "minecraft:amethyst_shard",
+  "trial": "with_magic",
+  "affinity": {
+    "armor": "gloamweaver",
+    "artifact": "hourglass_of_regret",
+    "realm": "skyreach"
+  },
+  "forms": [
+    {
+      "name": "spirit",
+      "stats": {
+        "strength": -4,
+        "precision": 2,
+        "vitality": -5,
+        "agility": 3,
+        "wisdom": 9,
+        "luck": 2
+      },
+      "looks": [
+        "orbs"
+      ],
+      "skin": "spirit"
+    },
+    {
+      "name": "greater_spirit",
+      "stats": {
+        "strength": -3,
+        "precision": 4,
+        "vitality": -4,
+        "agility": 5,
+        "wisdom": 14,
+        "luck": 4
+      },
+      "looks": [
+        "orbs"
+      ],
+      "skin": "spirit",
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "hollow_sanctum": 1
+        },
+        "trial": 25,
+        "items": [
+          {
+            "item": "relicbound:fey_essence",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "name": "primordial_spirit",
+      "stats": {
+        "strength": -1,
+        "precision": 7,
+        "vitality": -2,
+        "agility": 8,
+        "wisdom": 20,
+        "luck": 6
+      },
+      "looks": [
+        "orbs",
+        "crystal_crown"
+      ],
+      "skin": "spirit",
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:tempest_herald": 1
+        },
+        "stories": [
+          "relicbound:sage/realm_1"
+        ],
+        "trial": 70,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:fey_essence",
+            "count": 10
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "weightless",
+      "attributes": [
+        {
+          "attribute": "minecraft:jump_strength",
+          "amount": 0.15,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:fall_damage_multiplier",
+          "amount": -0.5
+        }
+      ]
+    },
+    {
+      "name": "arcane_form",
+      "level": 8,
+      "extra_damage": {
+        "minecraft:witch_resistant_to": 0.65
+      }
+    },
+    {
+      "name": "clear_mind",
+      "stage": 1,
+      "when": "healthy",
+      "affixes": {
+        "damage": 0.1
+      }
+    },
+    {
+      "name": "part_of_the_world",
+      "stage": 2,
+      "health_per_second": 0.2
+    },
+    {
+      "name": "fading",
+      "weakness": true,
+      "attributes": [
+        {
+          "attribute": "minecraft:armor",
+          "amount": -0.2,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    }
+  ],
+  "abilities": [
+    {
+      "name": "phase_step",
+      "stamina": 20
+    },
+    {
+      "name": "elemental_burst",
+      "level": 5,
+      "stamina": 30
+    },
+    {
+      "name": "world_song",
+      "stage": 2,
+      "level": 35,
+      "stamina": 70
+    }
+  ],
+  "tree": [
+    {
+      "name": "wisp_swarm",
+      "column": 1,
+      "row": 0,
+      "level": 5,
+      "cost": 2,
+      "ability": {
+        "name": "wisp_swarm",
+        "stamina": 25
+      }
+    },
+    {
+      "name": "quick_study",
+      "column": 0,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "wisp_swarm"
+      ],
+      "icon": "minecraft:book",
+      "trait": {
+        "name": "quick_study",
+        "affixes": {
+          "experience": 0.08
+        }
+      }
+    },
+    {
+      "name": "swift_feet",
+      "column": 2,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "wisp_swarm"
+      ],
+      "icon": "minecraft:sugar",
+      "trait": {
+        "name": "swift_feet",
+        "attributes": [
+          {
+            "attribute": "minecraft:movement_speed",
+            "amount": 0.05,
+            "operation": "add_multiplied_base"
+          }
+        ]
+      }
+    },
+    {
+      "name": "greater_phase_step",
+      "column": 0,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "quick_study"
+      ],
+      "upgrade": {
+        "ability": "phase_step",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "tidal_pulse",
+      "column": 1,
+      "row": 2,
+      "level": 20,
+      "cost": 5,
+      "requires": [
+        "quick_study",
+        "swift_feet"
+      ],
+      "ability": {
+        "name": "tidal_pulse",
+        "stamina": 35
+      }
+    },
+    {
+      "name": "deep_reserves",
+      "column": 2,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "swift_feet"
+      ],
+      "icon": "minecraft:honey_bottle",
+      "trait": {
+        "name": "deep_reserves",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "freezing_touch",
+      "column": 0,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "greater_phase_step",
+        "tidal_pulse"
+      ],
+      "icon": "minecraft:packed_ice",
+      "trait": {
+        "name": "freezing_touch",
+        "affixes": {
+          "frost": 0.1
+        }
+      }
+    },
+    {
+      "name": "slow_mending",
+      "column": 2,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "deep_reserves",
+        "tidal_pulse"
+      ],
+      "icon": "minecraft:glistering_melon_slice",
+      "trait": {
+        "name": "slow_mending",
+        "health_per_second": 0.12
+      }
+    },
+    {
+      "name": "gale_prison",
+      "column": 0,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "freezing_touch"
+      ],
+      "ability": {
+        "name": "gale_prison",
+        "stamina": 45
+      }
+    },
+    {
+      "name": "greater_elemental_burst",
+      "column": 1,
+      "row": 4,
+      "level": 45,
+      "cost": 6,
+      "requires": [
+        "freezing_touch",
+        "slow_mending"
+      ],
+      "upgrade": {
+        "ability": "elemental_burst",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "mend_the_weave",
+      "column": 2,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "slow_mending"
+      ],
+      "ability": {
+        "name": "mend_the_weave",
+        "stamina": 45
+      }
+    },
+    {
+      "name": "full_of_life",
+      "column": 0,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "gale_prison",
+        "greater_elemental_burst"
+      ],
+      "icon": "minecraft:sweet_berries",
+      "trait": {
+        "name": "full_of_life",
+        "when": "healthy",
+        "affixes": {
+          "damage": 0.06
+        }
+      }
+    },
+    {
+      "name": "arrow_ward",
+      "column": 2,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "mend_the_weave",
+        "greater_elemental_burst"
+      ],
+      "icon": "minecraft:shield",
+      "trait": {
+        "name": "arrow_ward",
+        "affixes": {
+          "projectile_reduction": 0.1
+        }
+      }
+    },
+    {
+      "name": "greater_wisp_swarm",
+      "column": 0,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "full_of_life"
+      ],
+      "upgrade": {
+        "ability": "wisp_swarm",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "ley_line",
+      "column": 1,
+      "row": 6,
+      "level": 80,
+      "cost": 12,
+      "requires": [
+        "full_of_life",
+        "arrow_ward"
+      ],
+      "ability": {
+        "name": "ley_line",
+        "stamina": 60
+      }
+    },
+    {
+      "name": "greater_world_song",
+      "column": 2,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "arrow_ward"
+      ],
+      "upgrade": {
+        "ability": "world_song",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "battle_might",
+      "column": 0,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_wisp_swarm",
+        "ley_line"
+      ],
+      "icon": "minecraft:diamond_sword",
+      "trait": {
+        "name": "battle_might",
+        "affixes": {
+          "damage": 0.06
+        }
+      }
+    },
+    {
+      "name": "second_wind",
+      "column": 2,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_world_song",
+        "ley_line"
+      ],
+      "icon": "minecraft:ghast_tear",
+      "trait": {
+        "name": "second_wind",
+        "when": "wounded",
+        "health_per_second": 0.5
+      }
+    },
+    {
+      "name": "soul_of_the_world",
+      "column": 1,
+      "row": 8,
+      "level": 130,
+      "cost": 32,
+      "requires": [
+        "battle_might",
+        "second_wind"
+      ],
+      "ability": {
+        "name": "soul_of_the_world",
+        "stamina": 105
+      }
+    }
+  ],
+  "death_gift": "ghost_walk"
+}

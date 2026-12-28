@@ -1,0 +1,476 @@
+{
+  "order": 110,
+  "rarity": "cursed",
+  "color": 14702202,
+  "icon": "minecraft:blaze_powder",
+  "trial": "burning_prey",
+  "shop_prices": 0.1,
+  "affinity": {
+    "armor": "emberforged",
+    "artifact": "crown_of_ash"
+  },
+  "forms": [
+    {
+      "name": "tiefling",
+      "stats": {
+        "strength": 3,
+        "precision": 2,
+        "agility": 3,
+        "wisdom": 5,
+        "luck": -5
+      },
+      "looks": [
+        "small_horns",
+        "devil_tail"
+      ],
+      "skin": "tiefling"
+    },
+    {
+      "name": "infernal_tiefling",
+      "stats": {
+        "strength": 6,
+        "precision": 4,
+        "vitality": 1,
+        "agility": 5,
+        "wisdom": 8,
+        "luck": -5
+      },
+      "looks": [
+        "curved_horns",
+        "devil_tail"
+      ],
+      "skin": "tiefling",
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "ember_foundry": 2
+        },
+        "trial": 25,
+        "items": [
+          {
+            "item": "relicbound:flame_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "hellborn_regent",
+      "stats": {
+        "strength": 11,
+        "precision": 6,
+        "vitality": 3,
+        "agility": 8,
+        "wisdom": 13,
+        "luck": -4
+      },
+      "looks": [
+        "curved_horns",
+        "devil_tail",
+        "bat_wings"
+      ],
+      "skin": "tiefling",
+      "flight": 20,
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:cinderforge_colossus": 2
+        },
+        "trial": 70,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:flame_essence",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "hell_blood",
+      "extra_damage": {
+        "minecraft:is_fire": 0.5
+      }
+    },
+    {
+      "name": "ember_hands",
+      "level": 5,
+      "affixes": {
+        "ignite": 0.14
+      }
+    },
+    {
+      "name": "spite",
+      "stage": 1,
+      "when": "wounded",
+      "affixes": {
+        "damage": 0.18
+      }
+    },
+    {
+      "name": "regents_flame",
+      "stage": 2,
+      "when": "burning",
+      "affixes": {
+        "damage": 0.15
+      },
+      "immune": [
+        "minecraft:is_fire"
+      ]
+    },
+    {
+      "name": "ill_omen",
+      "weakness": true,
+      "affixes": {
+        "rarity_find": -0.05
+      }
+    },
+    {
+      "name": "doused",
+      "weakness": true,
+      "when": "wet",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": -0.07,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    }
+  ],
+  "abilities": [
+    {
+      "name": "hellish_rebuke",
+      "stamina": 25
+    },
+    {
+      "name": "devils_bargain",
+      "stage": 1,
+      "level": 15,
+      "stamina": 45
+    },
+    {
+      "name": "infernal_gate",
+      "stage": 2,
+      "level": 35,
+      "stamina": 55
+    }
+  ],
+  "tree": [
+    {
+      "name": "cinder_whip",
+      "column": 1,
+      "row": 0,
+      "level": 5,
+      "cost": 2,
+      "ability": {
+        "name": "cinder_whip",
+        "stamina": 20
+      }
+    },
+    {
+      "name": "keen_instinct",
+      "column": 0,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "cinder_whip"
+      ],
+      "icon": "minecraft:spyglass",
+      "trait": {
+        "name": "keen_instinct",
+        "affixes": {
+          "crit_chance": 0.04
+        }
+      }
+    },
+    {
+      "name": "fire_tempered",
+      "column": 2,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "cinder_whip"
+      ],
+      "icon": "minecraft:magma_cream",
+      "trait": {
+        "name": "fire_tempered",
+        "extra_damage": {
+          "minecraft:is_fire": 0.7
+        }
+      }
+    },
+    {
+      "name": "greater_hellish_rebuke",
+      "column": 0,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "keen_instinct"
+      ],
+      "upgrade": {
+        "ability": "hellish_rebuke",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "hex_of_misfortune",
+      "column": 1,
+      "row": 2,
+      "level": 20,
+      "cost": 5,
+      "requires": [
+        "keen_instinct",
+        "fire_tempered"
+      ],
+      "ability": {
+        "name": "hex_of_misfortune",
+        "stamina": 35
+      }
+    },
+    {
+      "name": "deep_reserves",
+      "column": 2,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "fire_tempered"
+      ],
+      "icon": "minecraft:honey_bottle",
+      "trait": {
+        "name": "deep_reserves",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "withering_touch",
+      "column": 0,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "greater_hellish_rebuke",
+        "hex_of_misfortune"
+      ],
+      "icon": "minecraft:wither_rose",
+      "trait": {
+        "name": "withering_touch",
+        "affixes": {
+          "withering": 0.08
+        }
+      }
+    },
+    {
+      "name": "hearty",
+      "column": 2,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "deep_reserves",
+        "hex_of_misfortune"
+      ],
+      "icon": "minecraft:golden_apple",
+      "trait": {
+        "name": "hearty",
+        "attributes": [
+          {
+            "attribute": "minecraft:max_health",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "burning_halo",
+      "column": 0,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "withering_touch"
+      ],
+      "ability": {
+        "name": "burning_halo",
+        "stamina": 45
+      }
+    },
+    {
+      "name": "greater_devils_bargain",
+      "column": 1,
+      "row": 4,
+      "level": 45,
+      "cost": 6,
+      "requires": [
+        "withering_touch",
+        "hearty"
+      ],
+      "upgrade": {
+        "ability": "devils_bargain",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "silver_tongue",
+      "column": 2,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "hearty"
+      ],
+      "ability": {
+        "name": "silver_tongue",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "battle_might",
+      "column": 0,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "burning_halo",
+        "greater_devils_bargain"
+      ],
+      "icon": "minecraft:diamond_sword",
+      "trait": {
+        "name": "battle_might",
+        "affixes": {
+          "damage": 0.06
+        }
+      }
+    },
+    {
+      "name": "arrow_ward",
+      "column": 2,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "silver_tongue",
+        "greater_devils_bargain"
+      ],
+      "icon": "minecraft:shield",
+      "trait": {
+        "name": "arrow_ward",
+        "affixes": {
+          "projectile_reduction": 0.1
+        }
+      }
+    },
+    {
+      "name": "greater_cinder_whip",
+      "column": 0,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "battle_might"
+      ],
+      "upgrade": {
+        "ability": "cinder_whip",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "soul_pact",
+      "column": 1,
+      "row": 6,
+      "level": 80,
+      "cost": 12,
+      "requires": [
+        "battle_might",
+        "arrow_ward"
+      ],
+      "ability": {
+        "name": "soul_pact",
+        "stamina": 60
+      }
+    },
+    {
+      "name": "greater_infernal_gate",
+      "column": 2,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "arrow_ward"
+      ],
+      "upgrade": {
+        "ability": "infernal_gate",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "killing_blow",
+      "column": 0,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_cinder_whip",
+        "soul_pact"
+      ],
+      "icon": "minecraft:netherite_axe",
+      "trait": {
+        "name": "killing_blow",
+        "affixes": {
+          "executioner": 1
+        }
+      }
+    },
+    {
+      "name": "last_breath",
+      "column": 2,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_infernal_gate",
+        "soul_pact"
+      ],
+      "icon": "minecraft:totem_of_undying",
+      "trait": {
+        "name": "last_breath",
+        "affixes": {
+          "last_stand": 0.1
+        }
+      }
+    },
+    {
+      "name": "gates_of_the_abyss",
+      "column": 1,
+      "row": 8,
+      "level": 130,
+      "cost": 32,
+      "requires": [
+        "killing_blow",
+        "last_breath"
+      ],
+      "ability": {
+        "name": "gates_of_the_abyss",
+        "stamina": 105
+      }
+    }
+  ],
+  "death_gift": "bargain"
+}

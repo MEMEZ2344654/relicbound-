@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:soul/raised",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:eternal_soulstone"
+    },
+    "title": {
+      "translate": "advancements.relicbound.soul.rite.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.soul.rite.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
