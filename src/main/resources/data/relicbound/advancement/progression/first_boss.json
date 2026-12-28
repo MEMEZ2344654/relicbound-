@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:progression/level_5",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:wither_skeleton_skull"
+    },
+    "title": {
+      "translate": "advancements.relicbound.first_boss.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.first_boss.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

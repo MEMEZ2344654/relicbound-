@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:soul/downed",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:soul_fragment"
+    },
+    "title": {
+      "translate": "advancements.relicbound.soul.soul_found.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.soul.soul_found.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

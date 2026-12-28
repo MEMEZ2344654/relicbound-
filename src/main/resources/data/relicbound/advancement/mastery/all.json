@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:mastery/master",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:nether_star"
+    },
+    "title": {
+      "translate": "advancements.relicbound.mastery.all.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.mastery.all.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

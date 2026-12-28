@@ -1,0 +1,1342 @@
+{
+  "order": 140,
+  "rarity": "mythic",
+  "color": 15759914,
+  "icon": "minecraft:dragon_breath",
+  "trial": "worthy_prey",
+  "affinity": {
+    "armor": "skybreaker",
+    "artifact": "titans_fist",
+    "realm": "skyreach"
+  },
+  "forms": [
+    {
+      "name": "dragonborn",
+      "stats": {
+        "strength": 6,
+        "vitality": 6,
+        "agility": -2,
+        "wisdom": 1
+      },
+      "looks": [
+        "dragon_horns",
+        "dragon_tail",
+        "scales",
+        "bat_wings"
+      ],
+      "skin": "dragonborn",
+      "size": 1.02,
+      "flight": 8
+    },
+    {
+      "name": "draconic_guardian",
+      "stats": {
+        "strength": 10,
+        "vitality": 11,
+        "agility": -1,
+        "wisdom": 3,
+        "luck": 1
+      },
+      "looks": [
+        "dragon_horns",
+        "dragon_tail",
+        "scales",
+        "bat_wings"
+      ],
+      "skin": "dragonborn",
+      "size": 1.05,
+      "flight": 15,
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "ember_foundry": 2
+        },
+        "trial": 25,
+        "items": [
+          {
+            "item": "relicbound:flame_essence",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "name": "dragon_sovereign",
+      "stats": {
+        "strength": 16,
+        "precision": 2,
+        "vitality": 17,
+        "agility": 1,
+        "wisdom": 6,
+        "luck": 3
+      },
+      "looks": [
+        "dragon_horns",
+        "dragon_tail",
+        "scales",
+        "great_bat_wings"
+      ],
+      "skin": "dragonborn",
+      "size": 1.08,
+      "flight": 30,
+      "requirements": {
+        "level": 38,
+        "bosses": {
+          "relicbound:tempest_herald": 1,
+          "relicbound:rootfather": 1
+        },
+        "trial": 80,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:flame_essence",
+            "count": 10
+          },
+          {
+            "item": "minecraft:dragon_breath",
+            "count": 4
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "dragon_scales",
+      "attributes": [
+        {
+          "attribute": "minecraft:armor",
+          "amount": 2
+        },
+        {
+          "attribute": "minecraft:armor_toughness",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "name": "guardians_resolve",
+      "stage": 1,
+      "when": "healthy",
+      "attributes": [
+        {
+          "attribute": "minecraft:knockback_resistance",
+          "amount": 0.2
+        }
+      ],
+      "affixes": {
+        "damage_reduction": 0.08
+      }
+    },
+    {
+      "name": "sovereign_presence",
+      "stage": 2,
+      "affixes": {
+        "damage": 0.06,
+        "giant_slayer": 0.15
+      }
+    }
+  ],
+  "abilities": [],
+  "elements": [
+    {
+      "name": "fire",
+      "color": 15753258,
+      "icon": "minecraft:fire_charge",
+      "stats": {
+        "strength": 3,
+        "vitality": -2
+      },
+      "traits": [
+        {
+          "name": "inner_fire",
+          "extra_damage": {
+            "minecraft:is_fire": 0.4
+          }
+        },
+        {
+          "name": "searing_claws",
+          "level": 8,
+          "affixes": {
+            "ignite": 0.16
+          }
+        },
+        {
+          "name": "feed_the_flame",
+          "level": 20,
+          "when": "burning",
+          "affixes": {
+            "damage": 0.12
+          },
+          "health_per_second": 0.3
+        },
+        {
+          "name": "quenched",
+          "weakness": true,
+          "when": "wet",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": -0.08,
+              "operation": "add_multiplied_base"
+            }
+          ],
+          "affixes": {
+            "damage": -0.1
+          }
+        },
+        {
+          "name": "frostbitten",
+          "weakness": true,
+          "extra_damage": {
+            "minecraft:is_freezing": 1.6
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": "dragon_breath",
+          "stamina": 5
+        },
+        {
+          "name": "wing_buffet",
+          "level": 15,
+          "stamina": 30
+        },
+        {
+          "name": "sovereign_roar",
+          "level": 35,
+          "stamina": 65
+        }
+      ],
+      "tree": [
+        {
+          "name": "fire_bomb",
+          "column": 1,
+          "row": 0,
+          "level": 5,
+          "cost": 2,
+          "ability": {
+            "name": "fire_bomb",
+            "stamina": 25
+          }
+        },
+        {
+          "name": "heavy_hands",
+          "column": 0,
+          "row": 1,
+          "level": 10,
+          "cost": 3,
+          "requires": [
+            "fire_bomb"
+          ],
+          "icon": "minecraft:iron_axe",
+          "trait": {
+            "name": "heavy_hands",
+            "attributes": [
+              {
+                "attribute": "minecraft:attack_damage",
+                "amount": 1.5
+              }
+            ]
+          }
+        },
+        {
+          "name": "hearty",
+          "column": 2,
+          "row": 1,
+          "level": 10,
+          "cost": 3,
+          "requires": [
+            "fire_bomb"
+          ],
+          "icon": "minecraft:golden_apple",
+          "trait": {
+            "name": "hearty",
+            "attributes": [
+              {
+                "attribute": "minecraft:max_health",
+                "amount": 4
+              }
+            ]
+          }
+        },
+        {
+          "name": "greater_dragon_breath",
+          "column": 0,
+          "row": 2,
+          "level": 20,
+          "cost": 4,
+          "requires": [
+            "heavy_hands"
+          ],
+          "upgrade": {
+            "ability": "dragon_breath",
+            "power": 3,
+            "cooldown": 0.2,
+            "stamina": 0.25
+          }
+        },
+        {
+          "name": "ember_dive",
+          "column": 1,
+          "row": 2,
+          "level": 20,
+          "cost": 5,
+          "requires": [
+            "heavy_hands",
+            "hearty"
+          ],
+          "ability": {
+            "name": "ember_dive",
+            "stamina": 35
+          }
+        },
+        {
+          "name": "deep_reserves",
+          "column": 2,
+          "row": 2,
+          "level": 20,
+          "cost": 4,
+          "requires": [
+            "hearty"
+          ],
+          "icon": "minecraft:honey_bottle",
+          "trait": {
+            "name": "deep_reserves",
+            "stamina": 40
+          }
+        },
+        {
+          "name": "battle_might",
+          "column": 0,
+          "row": 3,
+          "level": 30,
+          "cost": 5,
+          "requires": [
+            "greater_dragon_breath",
+            "ember_dive"
+          ],
+          "icon": "minecraft:diamond_sword",
+          "trait": {
+            "name": "battle_might",
+            "affixes": {
+              "damage": 0.06
+            }
+          }
+        },
+        {
+          "name": "iron_skin",
+          "column": 2,
+          "row": 3,
+          "level": 30,
+          "cost": 5,
+          "requires": [
+            "deep_reserves",
+            "ember_dive"
+          ],
+          "icon": "minecraft:iron_chestplate",
+          "trait": {
+            "name": "iron_skin",
+            "attributes": [
+              {
+                "attribute": "minecraft:armor",
+                "amount": 2
+              },
+              {
+                "attribute": "minecraft:armor_toughness",
+                "amount": 1
+              }
+            ]
+          }
+        },
+        {
+          "name": "cinder_storm",
+          "column": 0,
+          "row": 4,
+          "level": 45,
+          "cost": 8,
+          "requires": [
+            "battle_might"
+          ],
+          "ability": {
+            "name": "cinder_storm",
+            "stamina": 50
+          }
+        },
+        {
+          "name": "greater_wing_buffet",
+          "column": 1,
+          "row": 4,
+          "level": 45,
+          "cost": 6,
+          "requires": [
+            "battle_might",
+            "iron_skin"
+          ],
+          "upgrade": {
+            "ability": "wing_buffet",
+            "power": 3,
+            "cooldown": 0.2,
+            "stamina": 0.25
+          }
+        },
+        {
+          "name": "molten_scales",
+          "column": 2,
+          "row": 4,
+          "level": 45,
+          "cost": 8,
+          "requires": [
+            "iron_skin"
+          ],
+          "ability": {
+            "name": "molten_scales",
+            "stamina": 45
+          }
+        },
+        {
+          "name": "cornered_beast",
+          "column": 0,
+          "row": 5,
+          "level": 60,
+          "cost": 8,
+          "requires": [
+            "cinder_storm",
+            "greater_wing_buffet"
+          ],
+          "icon": "minecraft:bone",
+          "trait": {
+            "name": "cornered_beast",
+            "when": "wounded",
+            "affixes": {
+              "damage": 0.12
+            }
+          }
+        },
+        {
+          "name": "spiked_hide",
+          "column": 2,
+          "row": 5,
+          "level": 60,
+          "cost": 8,
+          "requires": [
+            "molten_scales",
+            "greater_wing_buffet"
+          ],
+          "icon": "minecraft:cactus",
+          "trait": {
+            "name": "spiked_hide",
+            "affixes": {
+              "thornhide": 1
+            }
+          }
+        },
+        {
+          "name": "greater_fire_bomb",
+          "column": 0,
+          "row": 6,
+          "level": 80,
+          "cost": 8,
+          "requires": [
+            "cornered_beast"
+          ],
+          "upgrade": {
+            "ability": "fire_bomb",
+            "power": 3,
+            "cooldown": 0.2,
+            "stamina": 0.25
+          }
+        },
+        {
+          "name": "sea_of_flames",
+          "column": 1,
+          "row": 6,
+          "level": 80,
+          "cost": 12,
+          "requires": [
+            "cornered_beast",
+            "spiked_hide"
+          ],
+          "ability": {
+            "name": "sea_of_flames",
+            "stamina": 65
+          }
+        },
+        {
+          "name": "greater_sovereign_roar",
+          "column": 2,
+          "row": 6,
+          "level": 80,
+          "cost": 8,
+          "requires": [
+            "spiked_hide"
+          ],
+          "upgrade": {
+            "ability": "sovereign_roar",
+            "power": 3,
+            "cooldown": 0.2,
+            "stamina": 0.25
+          }
+        },
+        {
+          "name": "killing_blow",
+          "column": 0,
+          "row": 7,
+          "level": 105,
+          "cost": 10,
+          "requires": [
+            "greater_fire_bomb",
+            "sea_of_flames"
+          ],
+          "icon": "minecraft:netherite_axe",
+          "trait": {
+            "name": "killing_blow",
+            "affixes": {
+              "executioner": 1
+            }
+          }
+        },
+        {
+          "name": "thick_skinned",
+          "column": 2,
+          "row": 7,
+          "level": 105,
+          "cost": 10,
+          "requires": [
+            "greater_sovereign_roar",
+            "sea_of_flames"
+          ],
+          "icon": "minecraft:leather",
+          "trait": {
+            "name": "thick_skinned",
+            "affixes": {
+              "damage_reduction": 0.05
+            }
+          }
+        },
+        {
+          "name": "dragonfall",
+          "column": 1,
+          "row": 8,
+          "level": 130,
+          "cost": 32,
+          "requires": [
+            "killing_blow",
+            "thick_skinned"
+          ],
+          "ability": {
+            "name": "dragonfall",
+            "stamina": 115
+          }
+        }
+      ]
+    },
+    {
+      "name": "ice",
+      "color": 6998271,
+      "icon": "minecraft:blue_ice",
+      "stats": {
+        "vitality": 4,
+        "agility": -3
+      },
+      "traits": [
+        {
+          "name": "frozen_blood",
+          "immune": [
+            "minecraft:is_freezing"
+          ]
+        },
+        {
+          "name": "frost_claws",
+          "level": 8,
+          "affixes": {
+            "frost": 0.18
+          }
+        },
+        {
+          "name": "glacier_skin",
+          "level": 20,
+          "affixes": {
+            "damage_reduction": 0.07,
+            "chilling_guard": 0.15
+          }
+        },
+        {
+          "name": "melting",
+          "weakness": true,
+          "extra_damage": {
+            "minecraft:is_fire": 1.4
+          }
+        },
+        {
+          "name": "heat_stroke",
+          "weakness": true,
+          "when": "dry_heat",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": -0.07,
+              "operation": "add_multiplied_base"
+            }
+          ],
+          "affixes": {
+            "damage": -0.08
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": "frost_breath",
+          "stamina": 5
+        },
+        {
+          "name": "glacial_ward",
+          "level": 15,
+          "stamina": 35
+        },
+        {
+          "name": "absolute_zero",
+          "level": 35,
+          "stamina": 70
+        }
+      ],
+      "tree": [
+        {
+          "name": "ice_spikes",
+          "column": 1,
+          "row": 0,
+          "level": 5,
+          "cost": 2,
+          "ability": {
+            "name": "ice_spikes",
+            "stamina": 25
+          }
+        },
+        {
+          "name": "freezing_touch",
+          "column": 0,
+          "row": 1,
+          "level": 10,
+          "cost": 3,
+          "requires": [
+            "ice_spikes"
+          ],
+          "icon": "minecraft:packed_ice",
+          "trait": {
+            "name": "freezing_touch",
+            "affixes": {
+              "frost": 0.1
+            }
+          }
+        },
+        {
+          "name": "iron_skin",
+          "column": 2,
+          "row": 1,
+          "level": 10,
+          "cost": 3,
+          "requires": [
+            "ice_spikes"
+          ],
+          "icon": "minecraft:iron_chestplate",
+          "trait": {
+            "name": "iron_skin",
+            "attributes": [
+              {
+                "attribute": "minecraft:armor",
+                "amount": 2
+              },
+              {
+                "attribute": "minecraft:armor_toughness",
+                "amount": 1
+              }
+            ]
+          }
+        },
+        {
+          "name": "greater_frost_breath",
+          "column": 0,
+          "row": 2,
+          "level": 20,
+          "cost": 4,
+          "requires": [
+            "freezing_touch"
+          ],
+          "upgrade": {
+            "ability": "frost_breath",
+            "power": 3,
+            "cooldown": 0.2,
+            "stamina": 0.25
+          }
+        },
+        {
+          "name": "frost_nova",
+          "column": 1,
+          "row": 2,
+          "level": 20,
+          "cost": 5,
+          "requires": [
+            "freezing_touch",
+            "iron_skin"
+          ],
+          "ability": {
+            "name": "frost_nova",
+            "stamina": 35
+          }
+        },
+        {
+          "name": "deep_reserves",
+          "column": 2,
+          "row": 2,
+          "level": 20,
+          "cost": 4,
+          "requires": [
+            "iron_skin"
+          ],
+          "icon": "minecraft:honey_bottle",
+          "trait": {
+            "name": "deep_reserves",
+            "stamina": 40
+          }
+        },
+        {
+          "name": "heavy_hands",
+          "column": 0,
+          "row": 3,
+          "level": 30,
+          "cost": 5,
+          "requires": [
+            "greater_frost_breath",
+            "frost_nova"
+          ],
+          "icon": "minecraft:iron_axe",
+          "trait": {
+            "name": "heavy_hands",
+            "attributes": [
+              {
+                "attribute": "minecraft:attack_damage",
+                "amount": 1.5
+              }
+            ]
+          }
+        },
+        {
+          "name": "hearty",
+          "column": 2,
+          "row": 3,
+          "level": 30,
+          "cost": 5,
+          "requires": [
+            "deep_reserves",
+            "frost_nova"
+          ],
+          "icon": "minecraft:golden_apple",
+          "trait": {
+            "name": "hearty",
+            "attributes": [
+              {
+                "attribute": "minecraft:max_health",
+                "amount": 4
+              }
+            ]
+          }
+        },
+        {
+          "name": "blizzard",
+          "column": 0,
+          "row": 4,
+          "level": 45,
+          "cost": 8,
+          "requires": [
+            "heavy_hands"
+          ],
+          "ability": {
+            "name": "blizzard",
+            "stamina": 50
+          }
+        },
+        {
+          "name": "greater_glacial_ward",
+          "column": 1,
+          "row": 4,
+          "level": 45,
+          "cost": 6,
+          "requires": [
+            "heavy_hands",
+            "hearty"
+          ],
+          "upgrade": {
+            "ability": "glacial_ward",
+            "power": 3,
+            "cooldown": 0.2,
+            "stamina": 0.25
+          }
+        },
+        {
+          "name": "glacier_rush",
+          "column": 2,
+          "row": 4,
+          "level": 45,
+          "cost": 8,
+          "requires": [
+            "hearty"
+          ],
+          "ability": {
+            "name": "glacier_rush",
+            "stamina": 35
+          }
+        },
+        {
+          "name": "battle_might",
+          "column": 0,
+          "row": 5,
+          "level": 60,
+          "cost": 8,
+          "requires": [
+            "blizzard",
+            "greater_glacial_ward"
+          ],
+          "icon": "minecraft:diamond_sword",
+          "trait": {
+            "name": "battle_might",
+            "affixes": {
+              "damage": 0.06
+            }
+          }
+        },
+        {
+          "name": "unshakable",
+          "column": 2,
+          "row": 5,
+          "level": 60,
+          "cost": 8,
+          "requires": [
+            "glacier_rush",
+            "greater_glacial_ward"
+          ],
+          "icon": "minecraft:obsidian",
+          "trait": {
+            "name": "unshakable",
+            "attributes": [
+              {
+                "attribute": "minecraft:knockback_resistance",
+                "amount": 0.15
+              }
+            ]
+          }
+        },
+        {
+          "name": "greater_ice_spikes",
+          "column": 0,
+          "row": 6,
+          "level": 80,
+          "cost": 8,
+          "requires": [
+            "battle_might"
+          ],
+          "upgrade": {
+            "ability": "ice_spikes",
+            "power": 3,
+            "cooldown": 0.2,
+            "stamina": 0.25
+          }
+        },
+        {
+          "name": "frozen_comet",
+          "column": 1,
+          "row": 6,
+          "level": 80,
+          "cost": 12,
+          "requires": [
+            "battle_might",
+            "unshakable"
+          ],
+          "ability": {
+            "name": "frozen_comet",
+            "stamina": 65
+          }
+        },
+        {
+          "name": "greater_absolute_zero",
+          "column": 2,
+          "row": 6,
+          "level": 80,
+          "cost": 8,
+          "requires": [
+            "unshakable"
+          ],
+          "upgrade": {
+            "ability": "absolute_zero",
+            "power": 3,
+            "cooldown": 0.2,
+            "stamina": 0.25
+          }
+        },
+        {
+          "name": "full_of_life",
+          "column": 0,
+          "row": 7,
+          "level": 105,
+          "cost": 10,
+          "requires": [
+            "greater_ice_spikes",
+            "frozen_comet"
+          ],
+          "icon": "minecraft:sweet_berries",
+          "trait": {
+            "name": "full_of_life",
+            "when": "healthy",
+            "affixes": {
+              "damage": 0.06
+            }
+          }
+        },
+        {
+          "name": "last_breath",
+          "column": 2,
+          "row": 7,
+          "level": 105,
+          "cost": 10,
+          "requires": [
+            "greater_absolute_zero",
+            "frozen_comet"
+          ],
+          "icon": "minecraft:totem_of_undying",
+          "trait": {
+            "name": "last_breath",
+            "affixes": {
+              "last_stand": 0.1
+            }
+          }
+        },
+        {
+          "name": "endless_winter",
+          "column": 1,
+          "row": 8,
+          "level": 130,
+          "cost": 32,
+          "requires": [
+            "full_of_life",
+            "last_breath"
+          ],
+          "ability": {
+            "name": "endless_winter",
+            "stamina": 110
+          }
+        }
+      ]
+    },
+    {
+      "name": "lightning",
+      "color": 13148415,
+      "icon": "minecraft:lightning_rod",
+      "stats": {
+        "agility": 5,
+        "precision": 2,
+        "vitality": -4,
+        "strength": -2
+      },
+      "traits": [
+        {
+          "name": "storm_blood",
+          "attributes": [
+            {
+              "attribute": "minecraft:movement_speed",
+              "amount": 0.04,
+              "operation": "add_multiplied_base"
+            }
+          ],
+          "immune": [
+            "minecraft:is_lightning"
+          ]
+        },
+        {
+          "name": "static_claws",
+          "level": 8,
+          "attributes": [
+            {
+              "attribute": "minecraft:attack_speed",
+              "amount": 0.06,
+              "operation": "add_multiplied_base"
+            }
+          ],
+          "affixes": {
+            "crit_chance": 0.04
+          }
+        },
+        {
+          "name": "eye_of_the_storm",
+          "level": 20,
+          "when": "high_up",
+          "affixes": {
+            "damage": 0.1,
+            "crit_damage": 0.2
+          }
+        },
+        {
+          "name": "short_circuit",
+          "weakness": true,
+          "when": "wet",
+          "attributes": [
+            {
+              "attribute": "minecraft:armor",
+              "amount": -0.3,
+              "operation": "add_multiplied_base"
+            },
+            {
+              "attribute": "minecraft:attack_speed",
+              "amount": -0.08,
+              "operation": "add_multiplied_base"
+            }
+          ]
+        },
+        {
+          "name": "thin_scales",
+          "weakness": true,
+          "extra_damage": {
+            "minecraft:is_explosion": 1.35
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": "arc_breath",
+          "stamina": 5
+        },
+        {
+          "name": "thunder_dash",
+          "level": 15,
+          "stamina": 25
+        },
+        {
+          "name": "storm_sovereign",
+          "level": 35,
+          "stamina": 70
+        }
+      ],
+      "tree": [
+        {
+          "name": "forked_bolt",
+          "column": 1,
+          "row": 0,
+          "level": 5,
+          "cost": 2,
+          "ability": {
+            "name": "forked_bolt",
+            "stamina": 25
+          }
+        },
+        {
+          "name": "quick_hands",
+          "column": 0,
+          "row": 1,
+          "level": 10,
+          "cost": 3,
+          "requires": [
+            "forked_bolt"
+          ],
+          "icon": "minecraft:golden_sword",
+          "trait": {
+            "name": "quick_hands",
+            "attributes": [
+              {
+                "attribute": "minecraft:attack_speed",
+                "amount": 0.08,
+                "operation": "add_multiplied_base"
+              }
+            ]
+          }
+        },
+        {
+          "name": "swift_feet",
+          "column": 2,
+          "row": 1,
+          "level": 10,
+          "cost": 3,
+          "requires": [
+            "forked_bolt"
+          ],
+          "icon": "minecraft:sugar",
+          "trait": {
+            "name": "swift_feet",
+            "attributes": [
+              {
+                "attribute": "minecraft:movement_speed",
+                "amount": 0.05,
+                "operation": "add_multiplied_base"
+              }
+            ]
+          }
+        },
+        {
+          "name": "greater_arc_breath",
+          "column": 0,
+          "row": 2,
+          "level": 20,
+          "cost": 4,
+          "requires": [
+            "quick_hands"
+          ],
+          "upgrade": {
+            "ability": "arc_breath",
+            "power": 3,
+            "cooldown": 0.2,
+            "stamina": 0.25
+          }
+        },
+        {
+          "name": "static_field",
+          "column": 1,
+          "row": 2,
+          "level": 20,
+          "cost": 5,
+          "requires": [
+            "quick_hands",
+            "swift_feet"
+          ],
+          "ability": {
+            "name": "static_field",
+            "stamina": 40
+          }
+        },
+        {
+          "name": "deep_reserves",
+          "column": 2,
+          "row": 2,
+          "level": 20,
+          "cost": 4,
+          "requires": [
+            "swift_feet"
+          ],
+          "icon": "minecraft:honey_bottle",
+          "trait": {
+            "name": "deep_reserves",
+            "stamina": 40
+          }
+        },
+        {
+          "name": "keen_instinct",
+          "column": 0,
+          "row": 3,
+          "level": 30,
+          "cost": 5,
+          "requires": [
+            "greater_arc_breath",
+            "static_field"
+          ],
+          "icon": "minecraft:spyglass",
+          "trait": {
+            "name": "keen_instinct",
+            "affixes": {
+              "crit_chance": 0.04
+            }
+          }
+        },
+        {
+          "name": "hearty",
+          "column": 2,
+          "row": 3,
+          "level": 30,
+          "cost": 5,
+          "requires": [
+            "deep_reserves",
+            "static_field"
+          ],
+          "icon": "minecraft:golden_apple",
+          "trait": {
+            "name": "hearty",
+            "attributes": [
+              {
+                "attribute": "minecraft:max_health",
+                "amount": 4
+              }
+            ]
+          }
+        },
+        {
+          "name": "thunderclap",
+          "column": 0,
+          "row": 4,
+          "level": 45,
+          "cost": 8,
+          "requires": [
+            "keen_instinct"
+          ],
+          "ability": {
+            "name": "thunderclap",
+            "stamina": 45
+          }
+        },
+        {
+          "name": "greater_thunder_dash",
+          "column": 1,
+          "row": 4,
+          "level": 45,
+          "cost": 6,
+          "requires": [
+            "keen_instinct",
+            "hearty"
+          ],
+          "upgrade": {
+            "ability": "thunder_dash",
+            "power": 3,
+            "cooldown": 0.2,
+            "stamina": 0.25
+          }
+        },
+        {
+          "name": "storm_rider",
+          "column": 2,
+          "row": 4,
+          "level": 45,
+          "cost": 8,
+          "requires": [
+            "hearty"
+          ],
+          "ability": {
+            "name": "storm_rider",
+            "stamina": 35
+          }
+        },
+        {
+          "name": "cruel_precision",
+          "column": 0,
+          "row": 5,
+          "level": 60,
+          "cost": 8,
+          "requires": [
+            "thunderclap",
+            "greater_thunder_dash"
+          ],
+          "icon": "minecraft:arrow",
+          "trait": {
+            "name": "cruel_precision",
+            "affixes": {
+              "crit_damage": 0.15
+            }
+          }
+        },
+        {
+          "name": "arrow_ward",
+          "column": 2,
+          "row": 5,
+          "level": 60,
+          "cost": 8,
+          "requires": [
+            "storm_rider",
+            "greater_thunder_dash"
+          ],
+          "icon": "minecraft:shield",
+          "trait": {
+            "name": "arrow_ward",
+            "affixes": {
+              "projectile_reduction": 0.1
+            }
+          }
+        },
+        {
+          "name": "greater_forked_bolt",
+          "column": 0,
+          "row": 6,
+          "level": 80,
+          "cost": 8,
+          "requires": [
+            "cruel_precision"
+          ],
+          "upgrade": {
+            "ability": "forked_bolt",
+            "power": 3,
+            "cooldown": 0.2,
+            "stamina": 0.25
+          }
+        },
+        {
+          "name": "skyfall_spear",
+          "column": 1,
+          "row": 6,
+          "level": 80,
+          "cost": 12,
+          "requires": [
+            "cruel_precision",
+            "arrow_ward"
+          ],
+          "ability": {
+            "name": "skyfall_spear",
+            "stamina": 65
+          }
+        },
+        {
+          "name": "greater_storm_sovereign",
+          "column": 2,
+          "row": 6,
+          "level": 80,
+          "cost": 8,
+          "requires": [
+            "arrow_ward"
+          ],
+          "upgrade": {
+            "ability": "storm_sovereign",
+            "power": 3,
+            "cooldown": 0.2,
+            "stamina": 0.25
+          }
+        },
+        {
+          "name": "battle_might",
+          "column": 0,
+          "row": 7,
+          "level": 105,
+          "cost": 10,
+          "requires": [
+            "greater_forked_bolt",
+            "skyfall_spear"
+          ],
+          "icon": "minecraft:diamond_sword",
+          "trait": {
+            "name": "battle_might",
+            "affixes": {
+              "damage": 0.06
+            }
+          }
+        },
+        {
+          "name": "second_wind",
+          "column": 2,
+          "row": 7,
+          "level": 105,
+          "cost": 10,
+          "requires": [
+            "greater_storm_sovereign",
+            "skyfall_spear"
+          ],
+          "icon": "minecraft:ghast_tear",
+          "trait": {
+            "name": "second_wind",
+            "when": "wounded",
+            "health_per_second": 0.5
+          }
+        },
+        {
+          "name": "wrath_of_the_tempest",
+          "column": 1,
+          "row": 8,
+          "level": 130,
+          "cost": 32,
+          "requires": [
+            "battle_might",
+            "second_wind"
+          ],
+          "ability": {
+            "name": "wrath_of_the_tempest",
+            "stamina": 115
+          }
+        }
+      ]
+    }
+  ],
+  "death_gift": "elemental_energy"
+}

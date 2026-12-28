@@ -1,0 +1,473 @@
+{
+  "order": 20,
+  "rarity": "rare",
+  "color": 10124000,
+  "icon": "minecraft:spider_eye",
+  "trial": "in_darkness",
+  "affinity": {
+    "armor": "voidwalker",
+    "artifact": "eye_of_the_abyss",
+    "realm": "umbral_expanse"
+  },
+  "forms": [
+    {
+      "name": "dark_elf",
+      "stats": {
+        "strength": 4,
+        "precision": 3,
+        "vitality": -3,
+        "agility": 6
+      },
+      "looks": [
+        "elf_ears"
+      ],
+      "skin": "dark_elf"
+    },
+    {
+      "name": "shade_elf",
+      "stats": {
+        "strength": 7,
+        "precision": 5,
+        "vitality": -2,
+        "agility": 10,
+        "wisdom": 2
+      },
+      "looks": [
+        "elf_ears"
+      ],
+      "skin": "dark_elf",
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "forgotten_crypt": 2
+        },
+        "trial": 25,
+        "items": [
+          {
+            "item": "relicbound:night_essence",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "eclipse_elf",
+      "stats": {
+        "strength": 11,
+        "precision": 8,
+        "vitality": -1,
+        "agility": 14,
+        "wisdom": 4,
+        "luck": 2
+      },
+      "looks": [
+        "elf_ears",
+        "rune_marks"
+      ],
+      "skin": "dark_elf",
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:abyssal_watcher": 1
+        },
+        "trial": 70,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:night_essence",
+            "count": 8
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "dark_sight",
+      "effects": {
+        "minecraft:night_vision": 0
+      }
+    },
+    {
+      "name": "ambusher",
+      "level": 5,
+      "when": "darkness",
+      "affixes": {
+        "damage": 0.08,
+        "crit_damage": 0.15
+      }
+    },
+    {
+      "name": "poisoned_blades",
+      "stage": 1,
+      "affixes": {
+        "venom": 0.12
+      }
+    },
+    {
+      "name": "one_with_shadow",
+      "stage": 2,
+      "when": "darkness",
+      "attributes": [
+        {
+          "attribute": "minecraft:sneaking_speed",
+          "amount": 0.4
+        }
+      ],
+      "affixes": {
+        "damage_reduction": 0.12
+      }
+    },
+    {
+      "name": "pale_eyes",
+      "weakness": true,
+      "when": "sunlight",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": -0.04,
+          "operation": "add_multiplied_base"
+        }
+      ],
+      "affixes": {
+        "damage": -0.12
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "name": "shadow_veil",
+      "stamina": 35
+    },
+    {
+      "name": "venom_fan",
+      "stage": 1,
+      "level": 15,
+      "stamina": 30
+    },
+    {
+      "name": "dance_of_shadows",
+      "stage": 2,
+      "level": 35,
+      "stamina": 50
+    }
+  ],
+  "tree": [
+    {
+      "name": "shadow_bolt",
+      "column": 1,
+      "row": 0,
+      "level": 5,
+      "cost": 2,
+      "ability": {
+        "name": "shadow_bolt",
+        "stamina": 20
+      }
+    },
+    {
+      "name": "venomous_touch",
+      "column": 0,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "shadow_bolt"
+      ],
+      "icon": "minecraft:spider_eye",
+      "trait": {
+        "name": "venomous_touch",
+        "affixes": {
+          "venom": 0.1
+        }
+      }
+    },
+    {
+      "name": "swift_feet",
+      "column": 2,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "shadow_bolt"
+      ],
+      "icon": "minecraft:sugar",
+      "trait": {
+        "name": "swift_feet",
+        "attributes": [
+          {
+            "attribute": "minecraft:movement_speed",
+            "amount": 0.05,
+            "operation": "add_multiplied_base"
+          }
+        ]
+      }
+    },
+    {
+      "name": "greater_shadow_veil",
+      "column": 0,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "venomous_touch"
+      ],
+      "upgrade": {
+        "ability": "shadow_veil",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "web_of_night",
+      "column": 1,
+      "row": 2,
+      "level": 20,
+      "cost": 5,
+      "requires": [
+        "venomous_touch",
+        "swift_feet"
+      ],
+      "ability": {
+        "name": "web_of_night",
+        "stamina": 35
+      }
+    },
+    {
+      "name": "deep_reserves",
+      "column": 2,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "swift_feet"
+      ],
+      "icon": "minecraft:honey_bottle",
+      "trait": {
+        "name": "deep_reserves",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "cruel_precision",
+      "column": 0,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "greater_shadow_veil",
+        "web_of_night"
+      ],
+      "icon": "minecraft:arrow",
+      "trait": {
+        "name": "cruel_precision",
+        "affixes": {
+          "crit_damage": 0.15
+        }
+      }
+    },
+    {
+      "name": "arrow_ward",
+      "column": 2,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "deep_reserves",
+        "web_of_night"
+      ],
+      "icon": "minecraft:shield",
+      "trait": {
+        "name": "arrow_ward",
+        "affixes": {
+          "projectile_reduction": 0.1
+        }
+      }
+    },
+    {
+      "name": "umbral_blades",
+      "column": 0,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "cruel_precision"
+      ],
+      "ability": {
+        "name": "umbral_blades",
+        "stamina": 45
+      }
+    },
+    {
+      "name": "greater_venom_fan",
+      "column": 1,
+      "row": 4,
+      "level": 45,
+      "cost": 6,
+      "requires": [
+        "cruel_precision",
+        "arrow_ward"
+      ],
+      "upgrade": {
+        "ability": "venom_fan",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "living_shadow",
+      "column": 2,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "arrow_ward"
+      ],
+      "ability": {
+        "name": "living_shadow",
+        "stamina": 35
+      }
+    },
+    {
+      "name": "night_prowler",
+      "column": 0,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "umbral_blades",
+        "greater_venom_fan"
+      ],
+      "icon": "minecraft:ender_eye",
+      "trait": {
+        "name": "night_prowler",
+        "affixes": {
+          "night_hunter": 0.1
+        }
+      }
+    },
+    {
+      "name": "hearty",
+      "column": 2,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "living_shadow",
+        "greater_venom_fan"
+      ],
+      "icon": "minecraft:golden_apple",
+      "trait": {
+        "name": "hearty",
+        "attributes": [
+          {
+            "attribute": "minecraft:max_health",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "greater_shadow_bolt",
+      "column": 0,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "night_prowler"
+      ],
+      "upgrade": {
+        "ability": "shadow_bolt",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "spider_queens_kiss",
+      "column": 1,
+      "row": 6,
+      "level": 80,
+      "cost": 12,
+      "requires": [
+        "night_prowler",
+        "hearty"
+      ],
+      "ability": {
+        "name": "spider_queens_kiss",
+        "stamina": 60
+      }
+    },
+    {
+      "name": "greater_dance_of_shadows",
+      "column": 2,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "hearty"
+      ],
+      "upgrade": {
+        "ability": "dance_of_shadows",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "killing_blow",
+      "column": 0,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_shadow_bolt",
+        "spider_queens_kiss"
+      ],
+      "icon": "minecraft:netherite_axe",
+      "trait": {
+        "name": "killing_blow",
+        "affixes": {
+          "executioner": 1
+        }
+      }
+    },
+    {
+      "name": "second_wind",
+      "column": 2,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_dance_of_shadows",
+        "spider_queens_kiss"
+      ],
+      "icon": "minecraft:ghast_tear",
+      "trait": {
+        "name": "second_wind",
+        "when": "wounded",
+        "health_per_second": 0.5
+      }
+    },
+    {
+      "name": "eternal_eclipse",
+      "column": 1,
+      "row": 8,
+      "level": 130,
+      "cost": 32,
+      "requires": [
+        "killing_blow",
+        "second_wind"
+      ],
+      "ability": {
+        "name": "eternal_eclipse",
+        "stamina": 105
+      }
+    }
+  ],
+  "death_gift": "shadow_rebirth"
+}

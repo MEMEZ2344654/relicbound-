@@ -1,0 +1,8 @@
+{
+  "model": {
+    "type": "relicbound:primordial",
+    "base": "relicbound:item/primordial_lightning",
+    "element": "lightning"
+  },
+  "oversized_in_gui": false
+}

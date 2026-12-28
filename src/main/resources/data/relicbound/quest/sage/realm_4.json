@@ -1,0 +1,29 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "slay",
+  "target": "relicbound:the_unmade",
+  "needs": {
+    "min_level": 35,
+    "village_level": 3
+  },
+  "story": true,
+  "requires": "relicbound:sage/realm_3",
+  "rewards": {
+    "xp": 2500,
+    "emeralds": 50,
+    "reputation": 60,
+    "prosperity": 60,
+    "gear": 4,
+    "items": [
+      {
+        "item": "relicbound:fate_rune",
+        "count": 4
+      },
+      {
+        "item": "minecraft:enchanted_golden_apple"
+      }
+    ]
+  }
+}

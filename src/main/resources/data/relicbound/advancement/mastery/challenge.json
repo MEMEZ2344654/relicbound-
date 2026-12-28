@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:mastery/combo",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:target"
+    },
+    "title": {
+      "translate": "advancements.relicbound.mastery.challenge.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.mastery.challenge.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

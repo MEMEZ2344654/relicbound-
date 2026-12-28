@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": "relicbound:soul_fragment",
+    "A": "minecraft:amethyst_block",
+    "E": "minecraft:ender_pearl"
+  },
+  "pattern": [
+    " F ",
+    "FAF",
+    " E "
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:spirit_crystal"
+  }
+}

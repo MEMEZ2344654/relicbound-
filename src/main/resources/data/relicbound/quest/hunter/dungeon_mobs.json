@@ -1,0 +1,24 @@
+{
+  "givers": [
+    "hunter"
+  ],
+  "type": "slay",
+  "target": "#relicbound:dungeon_mobs",
+  "min_count": 12,
+  "max_count": 20,
+  "needs": {
+    "min_level": 5,
+    "village_level": 3
+  },
+  "rewards": {
+    "xp": 180,
+    "emeralds": 8,
+    "reputation": 14,
+    "prosperity": 16,
+    "items": [
+      {
+        "item": "relicbound:rusted_key"
+      }
+    ]
+  }
+}

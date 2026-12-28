@@ -1,0 +1,282 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "relicbound:block/cursed_monolith_tyrant_spent",
+    "t": "relicbound:block/cursed_monolith_tyrant_spent"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        3,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#t",
+          "uv": [
+            0,
+            13,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#t",
+          "uv": [
+            0,
+            13,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#t",
+          "uv": [
+            0,
+            13,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#t",
+          "uv": [
+            0,
+            13,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#t",
+          "uv": [
+            4,
+            0,
+            12,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#t",
+          "uv": [
+            0,
+            0,
+            10,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        3,
+        3
+      ],
+      "to": [
+        13,
+        16,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#t",
+          "uv": [
+            3,
+            2,
+            13,
+            15
+          ]
+        },
+        "east": {
+          "texture": "#t",
+          "uv": [
+            3,
+            2,
+            13,
+            15
+          ]
+        },
+        "south": {
+          "texture": "#t",
+          "uv": [
+            3,
+            2,
+            13,
+            15
+          ]
+        },
+        "west": {
+          "texture": "#t",
+          "uv": [
+            3,
+            2,
+            13,
+            15
+          ]
+        },
+        "up": {
+          "texture": "#t",
+          "uv": [
+            4,
+            0,
+            12,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#t",
+          "uv": [
+            0,
+            0,
+            10,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        16,
+        4
+      ],
+      "to": [
+        12,
+        21,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#t",
+          "uv": [
+            4,
+            0,
+            12,
+            5
+          ]
+        },
+        "east": {
+          "texture": "#t",
+          "uv": [
+            4,
+            0,
+            12,
+            5
+          ]
+        },
+        "south": {
+          "texture": "#t",
+          "uv": [
+            4,
+            0,
+            12,
+            5
+          ]
+        },
+        "west": {
+          "texture": "#t",
+          "uv": [
+            4,
+            0,
+            12,
+            5
+          ]
+        },
+        "up": {
+          "texture": "#t",
+          "uv": [
+            4,
+            0,
+            12,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#t",
+          "uv": [
+            0,
+            0,
+            10,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        21,
+        6
+      ],
+      "to": [
+        10,
+        24,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#t",
+          "uv": [
+            6,
+            0,
+            10,
+            3
+          ]
+        },
+        "east": {
+          "texture": "#t",
+          "uv": [
+            6,
+            0,
+            10,
+            3
+          ]
+        },
+        "south": {
+          "texture": "#t",
+          "uv": [
+            6,
+            0,
+            10,
+            3
+          ]
+        },
+        "west": {
+          "texture": "#t",
+          "uv": [
+            6,
+            0,
+            10,
+            3
+          ]
+        },
+        "up": {
+          "texture": "#t",
+          "uv": [
+            4,
+            0,
+            12,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#t",
+          "uv": [
+            0,
+            0,
+            10,
+            10
+          ]
+        }
+      }
+    }
+  ]
+}

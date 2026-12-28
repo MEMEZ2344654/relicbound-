@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:gold_ingot",
+    "B": "minecraft:glowstone_dust",
+    "S": "minecraft:amethyst_shard"
+  },
+  "pattern": [
+    "ABA",
+    "BSB",
+    "ABA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:light_essence"
+  }
+}

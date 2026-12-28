@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 1.0,
+  "group": "zephyrite_ingot",
+  "ingredient": "relicbound:raw_zephyrite",
+  "result": {
+    "id": "relicbound:zephyrite_ingot"
+  }
+}

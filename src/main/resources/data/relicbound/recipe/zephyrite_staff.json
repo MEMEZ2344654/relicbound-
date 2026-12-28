@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "M": "relicbound:zephyrite_ingot",
+    "S": "relicbound:runesteel_ingot",
+    "G": "minecraft:amethyst_shard"
+  },
+  "pattern": [
+    " GM",
+    " SG",
+    "S  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:zephyrite_staff"
+  }
+}

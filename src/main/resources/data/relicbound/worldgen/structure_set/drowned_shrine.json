@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 773120945,
+    "spacing": 80,
+    "separation": 40
+  },
+  "structures": [
+    {
+      "structure": "relicbound:drowned_shrine",
+      "weight": 1
+    }
+  ]
+}

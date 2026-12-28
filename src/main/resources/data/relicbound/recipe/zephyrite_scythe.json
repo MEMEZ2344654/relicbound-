@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "M": "relicbound:zephyrite_ingot",
+    "S": "relicbound:runesteel_ingot"
+  },
+  "pattern": [
+    "MMM",
+    "  S",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:zephyrite_scythe"
+  }
+}

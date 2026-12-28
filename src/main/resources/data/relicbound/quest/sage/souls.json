@@ -1,0 +1,23 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "gather",
+  "target": "relicbound:soul_fragment",
+  "min_count": 3,
+  "max_count": 6,
+  "needs": {
+    "village_level": 4
+  },
+  "rewards": {
+    "xp": 140,
+    "emeralds": 8,
+    "reputation": 10,
+    "prosperity": 12,
+    "items": [
+      {
+        "item": "relicbound:lesser_resurrection_scroll"
+      }
+    ]
+  }
+}

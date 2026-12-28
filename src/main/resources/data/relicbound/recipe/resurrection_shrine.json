@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "relicbound:runesteel_ingot",
+    "C": "relicbound:spirit_crystal",
+    "D": "minecraft:polished_deepslate",
+    "G": "minecraft:gold_block"
+  },
+  "pattern": [
+    "RCR",
+    "DGD",
+    "DDD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:resurrection_shrine"
+  }
+}

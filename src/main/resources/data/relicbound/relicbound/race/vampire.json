@@ -1,0 +1,480 @@
+{
+  "order": 100,
+  "rarity": "epic",
+  "color": 13641792,
+  "icon": "minecraft:redstone",
+  "trial": "at_night",
+  "shop_prices": 0.1,
+  "affinity": {
+    "armor": "umbral_sovereign",
+    "artifact": "crimson_chalice",
+    "realm": "umbral_expanse"
+  },
+  "forms": [
+    {
+      "name": "vampire",
+      "stats": {
+        "strength": 5,
+        "vitality": 2,
+        "agility": 5,
+        "wisdom": 2
+      },
+      "skin": "vampire"
+    },
+    {
+      "name": "noble_vampire",
+      "stats": {
+        "strength": 9,
+        "precision": 1,
+        "vitality": 4,
+        "agility": 8,
+        "wisdom": 4,
+        "luck": 1
+      },
+      "looks": [
+        "bat_wings"
+      ],
+      "skin": "vampire",
+      "flight": 12,
+      "requirements": {
+        "level": 15,
+        "dungeons": {
+          "forgotten_crypt": 2
+        },
+        "trial": 30,
+        "items": [
+          {
+            "item": "relicbound:night_essence",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "name": "vampire_lord",
+      "stats": {
+        "strength": 14,
+        "precision": 2,
+        "vitality": 7,
+        "agility": 12,
+        "wisdom": 7,
+        "luck": 3
+      },
+      "looks": [
+        "great_bat_wings"
+      ],
+      "skin": "vampire",
+      "flight": 25,
+      "requirements": {
+        "level": 35,
+        "bosses": {
+          "relicbound:bloodthorn_tyrant": 2
+        },
+        "trial": 80,
+        "items": [
+          {
+            "item": "relicbound:ascension_core",
+            "count": 1
+          },
+          {
+            "item": "relicbound:night_essence",
+            "count": 10
+          }
+        ]
+      }
+    }
+  ],
+  "traits": [
+    {
+      "name": "blood_thirst",
+      "affixes": {
+        "life_steal": 0.03
+      }
+    },
+    {
+      "name": "children_of_the_night",
+      "level": 5,
+      "when": "night",
+      "affixes": {
+        "damage": 0.08
+      },
+      "effects": {
+        "minecraft:night_vision": 0
+      },
+      "health_per_second": 0.15
+    },
+    {
+      "name": "cold_grace",
+      "stage": 1,
+      "when": "night",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.06,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:safe_fall_distance",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "name": "lord_of_the_night",
+      "stage": 2,
+      "affixes": {
+        "crit_chance": 0.06,
+        "crit_damage": 0.2
+      }
+    },
+    {
+      "name": "sun_curse",
+      "weakness": true,
+      "when": "sunlight",
+      "affixes": {
+        "damage": -0.12
+      },
+      "extra_damage": {
+        "minecraft:is_fire": 1.25
+      },
+      "burns": true
+    }
+  ],
+  "abilities": [
+    {
+      "name": "blood_drain",
+      "stamina": 25
+    },
+    {
+      "name": "bat_form",
+      "stage": 1,
+      "level": 15,
+      "stamina": 30
+    },
+    {
+      "name": "crimson_night",
+      "stage": 2,
+      "level": 35,
+      "stamina": 70
+    }
+  ],
+  "tree": [
+    {
+      "name": "blood_lance",
+      "column": 1,
+      "row": 0,
+      "level": 5,
+      "cost": 2,
+      "ability": {
+        "name": "blood_lance",
+        "stamina": 20
+      }
+    },
+    {
+      "name": "blood_tithe",
+      "column": 0,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "blood_lance"
+      ],
+      "icon": "minecraft:redstone",
+      "trait": {
+        "name": "blood_tithe",
+        "affixes": {
+          "life_steal": 0.02
+        }
+      }
+    },
+    {
+      "name": "swift_feet",
+      "column": 2,
+      "row": 1,
+      "level": 10,
+      "cost": 3,
+      "requires": [
+        "blood_lance"
+      ],
+      "icon": "minecraft:sugar",
+      "trait": {
+        "name": "swift_feet",
+        "attributes": [
+          {
+            "attribute": "minecraft:movement_speed",
+            "amount": 0.05,
+            "operation": "add_multiplied_base"
+          }
+        ]
+      }
+    },
+    {
+      "name": "greater_blood_drain",
+      "column": 0,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "blood_tithe"
+      ],
+      "upgrade": {
+        "ability": "blood_drain",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "swarm_of_bats",
+      "column": 1,
+      "row": 2,
+      "level": 20,
+      "cost": 5,
+      "requires": [
+        "blood_tithe",
+        "swift_feet"
+      ],
+      "ability": {
+        "name": "swarm_of_bats",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "deep_reserves",
+      "column": 2,
+      "row": 2,
+      "level": 20,
+      "cost": 4,
+      "requires": [
+        "swift_feet"
+      ],
+      "icon": "minecraft:honey_bottle",
+      "trait": {
+        "name": "deep_reserves",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "quick_hands",
+      "column": 0,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "greater_blood_drain",
+        "swarm_of_bats"
+      ],
+      "icon": "minecraft:golden_sword",
+      "trait": {
+        "name": "quick_hands",
+        "attributes": [
+          {
+            "attribute": "minecraft:attack_speed",
+            "amount": 0.08,
+            "operation": "add_multiplied_base"
+          }
+        ]
+      }
+    },
+    {
+      "name": "hearty",
+      "column": 2,
+      "row": 3,
+      "level": 30,
+      "cost": 5,
+      "requires": [
+        "deep_reserves",
+        "swarm_of_bats"
+      ],
+      "icon": "minecraft:golden_apple",
+      "trait": {
+        "name": "hearty",
+        "attributes": [
+          {
+            "attribute": "minecraft:max_health",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "mesmerize",
+      "column": 0,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "quick_hands"
+      ],
+      "ability": {
+        "name": "mesmerize",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "greater_bat_form",
+      "column": 1,
+      "row": 4,
+      "level": 45,
+      "cost": 6,
+      "requires": [
+        "quick_hands",
+        "hearty"
+      ],
+      "upgrade": {
+        "ability": "bat_form",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "mist_walk",
+      "column": 2,
+      "row": 4,
+      "level": 45,
+      "cost": 8,
+      "requires": [
+        "hearty"
+      ],
+      "ability": {
+        "name": "mist_walk",
+        "stamina": 40
+      }
+    },
+    {
+      "name": "cruel_precision",
+      "column": 0,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "mesmerize",
+        "greater_bat_form"
+      ],
+      "icon": "minecraft:arrow",
+      "trait": {
+        "name": "cruel_precision",
+        "affixes": {
+          "crit_damage": 0.15
+        }
+      }
+    },
+    {
+      "name": "arrow_ward",
+      "column": 2,
+      "row": 5,
+      "level": 60,
+      "cost": 8,
+      "requires": [
+        "mist_walk",
+        "greater_bat_form"
+      ],
+      "icon": "minecraft:shield",
+      "trait": {
+        "name": "arrow_ward",
+        "affixes": {
+          "projectile_reduction": 0.1
+        }
+      }
+    },
+    {
+      "name": "greater_blood_lance",
+      "column": 0,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "cruel_precision"
+      ],
+      "upgrade": {
+        "ability": "blood_lance",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "blood_moon",
+      "column": 1,
+      "row": 6,
+      "level": 80,
+      "cost": 12,
+      "requires": [
+        "cruel_precision",
+        "arrow_ward"
+      ],
+      "ability": {
+        "name": "blood_moon",
+        "stamina": 65
+      }
+    },
+    {
+      "name": "greater_crimson_night",
+      "column": 2,
+      "row": 6,
+      "level": 80,
+      "cost": 8,
+      "requires": [
+        "arrow_ward"
+      ],
+      "upgrade": {
+        "ability": "crimson_night",
+        "power": 3,
+        "cooldown": 0.2,
+        "stamina": 0.25
+      }
+    },
+    {
+      "name": "battle_might",
+      "column": 0,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_blood_lance",
+        "blood_moon"
+      ],
+      "icon": "minecraft:diamond_sword",
+      "trait": {
+        "name": "battle_might",
+        "affixes": {
+          "damage": 0.06
+        }
+      }
+    },
+    {
+      "name": "second_wind",
+      "column": 2,
+      "row": 7,
+      "level": 105,
+      "cost": 10,
+      "requires": [
+        "greater_crimson_night",
+        "blood_moon"
+      ],
+      "icon": "minecraft:ghast_tear",
+      "trait": {
+        "name": "second_wind",
+        "when": "wounded",
+        "health_per_second": 0.5
+      }
+    },
+    {
+      "name": "lord_of_crimson",
+      "column": 1,
+      "row": 8,
+      "level": 130,
+      "cost": 32,
+      "requires": [
+        "battle_might",
+        "second_wind"
+      ],
+      "ability": {
+        "name": "lord_of_crimson",
+        "stamina": 110
+      }
+    }
+  ],
+  "death_gift": "blood_call"
+}

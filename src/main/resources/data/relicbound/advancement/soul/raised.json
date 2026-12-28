@@ -1,0 +1,21 @@
+{
+  "parent": "relicbound:soul/soul_found",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "relicbound:resurrection_scroll"
+    },
+    "title": {
+      "translate": "advancements.relicbound.soul.raised.title"
+    },
+    "description": {
+      "translate": "advancements.relicbound.soul.raised.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

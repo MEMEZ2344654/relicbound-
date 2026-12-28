@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": "relicbound:soul_fragment",
+    "P": "minecraft:paper",
+    "G": "minecraft:golden_apple"
+  },
+  "pattern": [
+    " F ",
+    "PGP",
+    " F "
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:lesser_resurrection_scroll"
+  }
+}

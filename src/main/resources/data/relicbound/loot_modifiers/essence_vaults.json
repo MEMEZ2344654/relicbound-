@@ -1,0 +1,10 @@
+{
+  "type": "relicbound:artifact_drop",
+  "conditions": [],
+  "tables": [
+    "dungeon/vault/"
+  ],
+  "chance": 0.8,
+  "items": "relicbound:race_essences",
+  "max_count": 3
+}

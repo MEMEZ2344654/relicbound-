@@ -1,0 +1,24 @@
+{
+  "givers": [
+    "steward",
+    "merchant"
+  ],
+  "type": "gather",
+  "target": "minecraft:gold_ingot",
+  "min_count": 10,
+  "max_count": 16,
+  "weight": 30,
+  "rewards": {
+    "xp": 200,
+    "reputation": 22,
+    "prosperity": 30,
+    "items": [
+      {
+        "item": "relicbound:flame_essence"
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:dragonborn"
+  }
+}

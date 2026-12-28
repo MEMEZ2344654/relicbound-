@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "M": "relicbound:runesteel_ingot",
+    "S": "minecraft:stick",
+    "G": "minecraft:amethyst_shard"
+  },
+  "pattern": [
+    " GM",
+    " SG",
+    "S  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:runesteel_staff"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "relicbound:gear_drop",
+  "conditions": [],
+  "tables": [
+    "chests/"
+  ],
+  "chance": 0.35,
+  "pools": [
+    {
+      "items": "relicbound:loot/common",
+      "weight": 3
+    },
+    {
+      "items": "relicbound:loot/fine",
+      "weight": 1
+    }
+  ]
+}

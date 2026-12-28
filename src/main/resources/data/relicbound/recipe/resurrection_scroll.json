@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": "relicbound:soul_fragment",
+    "L": "relicbound:light_essence",
+    "S": "relicbound:lesser_resurrection_scroll",
+    "E": "minecraft:diamond"
+  },
+  "pattern": [
+    "FLF",
+    "SES",
+    "FLF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:resurrection_scroll"
+  }
+}

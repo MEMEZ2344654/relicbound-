@@ -1,0 +1,24 @@
+{
+  "givers": [
+    "sage"
+  ],
+  "type": "gather",
+  "target": "minecraft:amethyst_shard",
+  "min_count": 12,
+  "max_count": 20,
+  "weight": 30,
+  "rewards": {
+    "xp": 130,
+    "emeralds": 5,
+    "reputation": 12,
+    "prosperity": 10,
+    "items": [
+      {
+        "item": "relicbound:fey_essence"
+      }
+    ]
+  },
+  "needs": {
+    "race": "relicbound:spirit"
+  }
+}

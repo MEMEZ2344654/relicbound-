@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "M": "relicbound:runesteel_ingot",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    " MM",
+    "MMM",
+    "SM "
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:runesteel_greatsword"
+  }
+}

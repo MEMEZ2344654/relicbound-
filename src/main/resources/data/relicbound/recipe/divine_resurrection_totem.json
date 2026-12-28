@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "relicbound:phoenix_feather",
+    "L": "relicbound:light_essence",
+    "S": "relicbound:resurrection_scroll",
+    "T": "minecraft:totem_of_undying"
+  },
+  "pattern": [
+    "PLP",
+    "STS",
+    "PLP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "relicbound:divine_resurrection_totem"
+  }
+}
